@@ -1,11 +1,43 @@
 {
- "generado": "2026-12-05T17:22+01:00",
+ "generado": "2026-12-05T17:43+01:00",
  "semanas": [
   "2026-12-14",
   "2026-12-21"
  ],
  "atribucion": "Open Data BCN (Ajuntament de Barcelona), CC BY 4.0",
  "eventos": [
+  {
+   "n": 25,
+   "categoria": "exposicion",
+   "inicio": "2026-10-29",
+   "fin": "2027-01-31",
+   "hora": {
+    "es": "Mar–dom, 11–20:30 h; 24 y 31 dic, 11–17 h; cerrado 25 y 26 dic",
+    "en": "Tue–Sun, 11 am–8:30 pm; 24 & 31 Dec, 11 am–5 pm; closed 25–26 Dec"
+   },
+   "lugar": {
+    "es": "Centre d'Arts Santa Mònica",
+    "en": "Centre d'Arts Santa Mònica"
+   },
+   "direccion": {
+    "es": "La Rambla, 7",
+    "en": "La Rambla, 7"
+   },
+   "precio": {
+    "es": "Gratis",
+    "en": "Free"
+   },
+   "url": "https://www.santamonica.cat/en/el-santa-monica/actualitat/programacio-2026",
+   "es": {
+    "titulo": "Boom Crash Candy Crush",
+    "descripcion": "Una veintena de obras, muchas interactivas, sobre cómo los videojuegos, las pantallas y las plataformas moldean lo que hacemos con el cuerpo y con el tiempo. Está al final de la Rambla, a un paso del mar."
+   },
+   "en": {
+    "titulo": "Boom Crash Candy Crush",
+    "descripcion": "Around twenty works, many of them interactive, on how video games, screens and platforms shape what we do with our bodies and our time. You'll find it at the bottom of the Rambla, a short walk from the sea."
+   },
+   "id": "2026-12-21-25"
+  },
   {
    "n": 31,
    "categoria": "exposicion",
@@ -37,6 +69,70 @@
     "descripcion": "Goya's Disasters of War etchings set against Gottfried Helnwein's series of the same name, two centuries later. A hard-hitting show on violence and childhood, a short walk from the Picasso Museum."
    },
    "id": "2026-12-14-31"
+  },
+  {
+   "n": 28,
+   "categoria": "exposicion",
+   "inicio": "2026-11-20",
+   "fin": "2027-03-07",
+   "hora": {
+    "es": "Mar–dom, 10–19 h; 24 dic, 10–14 h; cerrado lunes y 25 dic",
+    "en": "Tue–Sun, 10 am–7 pm; 24 Dec, 10 am–2 pm; closed Mondays and 25 Dec"
+   },
+   "lugar": {
+    "es": "Museu Picasso",
+    "en": "Museu Picasso"
+   },
+   "direccion": {
+    "es": "C/ de Montcada, 15-23",
+    "en": "C/ de Montcada, 15-23"
+   },
+   "precio": {
+    "es": "14 € online, 15 € en taquilla (colección + exposición)",
+    "en": "€14 online, €15 at the door (collection + exhibition)"
+   },
+   "url": "https://museupicassobcn.cat/en/whats-on/exhibition/picasso-and-architecture",
+   "es": {
+    "titulo": "Picasso y la arquitectura",
+    "descripcion": "Cómo Picasso pensó el espacio, la ciudad y los interiores, y cómo su obra marcó a arquitectos como Le Corbusier. Forma parte del año de Barcelona como Capital Mundial de la Arquitectura, y con la entrada ves también la colección del museo."
+   },
+   "en": {
+    "titulo": "Picasso and architecture",
+    "descripcion": "How Picasso thought about space, the city and interiors, and how his work shaped architects such as Le Corbusier. Part of Barcelona's year as World Capital of Architecture, and your ticket also gets you into the museum's collection."
+   },
+   "id": "2026-12-21-28"
+  },
+  {
+   "n": 30,
+   "categoria": "exposicion",
+   "inicio": "2026-11-30",
+   "fin": "2027-01-31",
+   "hora": {
+    "es": "Zonas comunes, 9–22 h",
+    "en": "Common areas, 9 am–10 pm"
+   },
+   "lugar": {
+    "es": "Palau de la Música Catalana",
+    "en": "Palau de la Música Catalana"
+   },
+   "direccion": {
+    "es": "C/ Palau de la Música, 4-6",
+    "en": "C/ Palau de la Música, 4-6"
+   },
+   "precio": {
+    "es": "Gratis en zonas comunes; salas interiores con entrada de concierto o visita",
+    "en": "Free in common areas; inner halls with a concert or tour ticket"
+   },
+   "url": "https://www.palaumusica.cat/en/lluis-cera_1621168",
+   "es": {
+    "titulo": "Lluís Cera: «Espai per a un acord»",
+    "descripcion": "Quince esculturas de mármol, granito, bronce, hierro y madera que el barcelonés Lluís Cera creó para el Palau de la Música, repartidas por la plaza, el vestíbulo y algunas salas. Una excusa para asomarte al edificio modernista aunque no vayas a un concierto."
+   },
+   "en": {
+    "titulo": "Lluís Cera: «Espai per a un acord»",
+    "descripcion": "Fifteen sculptures in marble, granite, bronze, iron and wood that Barcelona artist Lluís Cera made for the Palau de la Música, spread across the square, the foyer and some of the halls. A good excuse to peek inside the modernista building even without a concert ticket."
+   },
+   "id": "2026-12-21-30"
   },
   {
    "n": 1,
@@ -327,38 +423,6 @@
    "id": "2026-12-14-19"
   },
   {
-   "n": 1,
-   "categoria": "fiestas",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-21",
-   "hora": {
-    "es": "Pases en inglés: 19:30, 20:15 y 21:00 (10 min)",
-    "en": "English sessions: 7:30 pm, 8:15 pm and 9 pm (10 min)"
-   },
-   "lugar": {
-    "es": "Sagrada Família, fachada del Nacimiento",
-    "en": "Sagrada Família, Nativity façade"
-   },
-   "direccion": {
-    "es": "C/ de Provença, 450",
-    "en": "C/ de Provença, 450"
-   },
-   "precio": {
-    "es": "Entrada libre",
-    "en": "Free"
-   },
-   "url": "https://sagradafamilia.org/nadal",
-   "es": {
-    "titulo": "La fachada del Nacimiento se ilumina por Navidad",
-    "descripcion": "Durante tres noches, luz y música recorren los grupos escultóricos de la fachada del Nacimiento mientras una narración explica las escenas que Gaudí imaginó. Cada pase dura diez minutos y hay sesiones en inglés, así que cualquiera puede seguir la historia."
-   },
-   "en": {
-    "titulo": "The Nativity façade lights up for Christmas",
-    "descripcion": "For three evenings, light and music sweep across the sculptures of the Nativity façade while a narration walks you through the scenes Gaudí imagined. Each show lasts ten minutes and there are sessions in English, so you can follow the whole story."
-   },
-   "id": "2026-12-21-1"
-  },
-  {
    "n": 22,
    "categoria": "musica",
    "inicio": "2026-12-20",
@@ -391,6 +455,38 @@
    "id": "2026-12-14-22"
   },
   {
+   "n": 8,
+   "categoria": "fiestas",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "hora": {
+    "es": "18:00",
+    "en": "6 pm"
+   },
+   "lugar": {
+    "es": "Torre del Suro (Taller Sant Camil), Guinardó",
+    "en": "Torre del Suro (Taller Sant Camil), Guinardó"
+   },
+   "direccion": {
+    "es": "C/ d'Ercilla, 57 (acceso por el Passatge Ercilla / Garriga Roca)",
+    "en": "C/ d'Ercilla, 57 (entrance via Passatge Ercilla / Garriga Roca)"
+   },
+   "precio": {
+    "es": "Gratis, sin inscripción",
+    "en": "Free, no booking needed"
+   },
+   "url": "https://www.pessebrevivent.cat/inici",
+   "es": {
+    "titulo": "Belén viviente en la Torre del Suro",
+    "descripcion": "La 33.ª edición de un belén viviente inclusivo, hecho por las personas del Taller Sant Camil. Recorres a pie escenas bíblicas y oficios antiguos repartidos por el jardín y el bosque de una torre modernista que solo abre al público para esta ocasión."
+   },
+   "en": {
+    "titulo": "Living nativity at the Torre del Suro",
+    "descripcion": "The 33rd edition of an inclusive living nativity, created by the people of the Taller Sant Camil. You stroll past biblical scenes and old trades set out in the garden and woods of a modernista tower that opens to the public only for this occasion."
+   },
+   "id": "2026-12-21-8"
+  },
+  {
    "n": 4,
    "categoria": "musica",
    "inicio": "2026-12-21",
@@ -421,6 +517,166 @@
     "descripcion": "Tenor Reinoud van Mechelen leads his ensemble A Nocte Temporis and four young soloists through Bach, Handel and Rameau at the Fundació Salvat Christmas concert. Bright baroque music under the Palau's famous stained-glass skylight."
    },
    "id": "2026-12-21-4"
+  },
+  {
+   "n": 3,
+   "categoria": "musica",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "hora": {
+    "es": "19:00 y 20:30",
+    "en": "7 pm and 8:30 pm"
+   },
+   "lugar": {
+    "es": "Jamboree",
+    "en": "Jamboree"
+   },
+   "direccion": {
+    "es": "Plaça Reial, 18",
+    "en": "Plaça Reial, 18"
+   },
+   "precio": {
+    "es": "25 €",
+    "en": "€25"
+   },
+   "url": "https://jamboreejazz.com/evento/viatge-pel-jazz-una-experiencia-des-de-louis-armstrong-a-rosalia-3/",
+   "es": {
+    "titulo": "De Louis Armstrong a Rosalía, en clave de jazz",
+    "descripcion": "Canciones de siempre y éxitos recientes, de «Georgia on My Mind» a Rosalía, reinventados como jazz en el Jamboree, en plena Plaça Reial. Quiénes tocan es un secreto hasta que suben al escenario."
+   },
+   "en": {
+    "titulo": "From Louis Armstrong to Rosalía, played as jazz",
+    "descripcion": "Timeless standards and recent hits, from «Georgia on My Mind» to Rosalía, reworked as jazz at the Jamboree, right on Plaça Reial. Who is playing stays a secret until the band walks on stage."
+   },
+   "id": "2026-12-21-3"
+  },
+  {
+   "n": 2,
+   "categoria": "musica",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "hora": {
+    "es": "20:00",
+    "en": "8 pm"
+   },
+   "lugar": {
+    "es": "Teatre Apolo",
+    "en": "Teatre Apolo"
+   },
+   "direccion": {
+    "es": "Av. del Paral·lel, 59",
+    "en": "Av. del Paral·lel, 59"
+   },
+   "precio": {
+    "es": "Desde 50 €",
+    "en": "From €50"
+   },
+   "url": "https://teatreapolo.com/cartelera/diego-el-cigala-aurora/",
+   "es": {
+    "titulo": "Diego El Cigala presenta «Aurora»",
+    "descripcion": "El Cigala sale de gira por el mundo por primera vez en veinte años con su nuevo disco, «Aurora». Noventa minutos de flamenco con guitarra, cajón, piano, contrabajo y baile, con escapadas al bolero y al son cubano."
+   },
+   "en": {
+    "titulo": "Diego El Cigala brings «Aurora» to Barcelona",
+    "descripcion": "Diego El Cigala is on his first world tour in twenty years, presenting his new album «Aurora». Ninety minutes of flamenco with guitar, cajón, piano, double bass and dance, plus a few turns into bolero and Cuban son."
+   },
+   "id": "2026-12-21-2"
+  },
+  {
+   "n": 13,
+   "categoria": "musica",
+   "inicio": "2026-12-23",
+   "fin": "2026-12-23",
+   "hora": {
+    "es": "20:30",
+    "en": "8:30 pm"
+   },
+   "lugar": {
+    "es": "Palau de la Música Catalana",
+    "en": "Palau de la Música Catalana"
+   },
+   "direccion": {
+    "es": "C/ Palau de la Música, 4-6",
+    "en": "C/ Palau de la Música, 4-6"
+   },
+   "precio": {
+    "es": "De 26 a 52 €",
+    "en": "€26–52"
+   },
+   "url": "https://www.palaumusica.cat/en/sant-andreu-jazz-band_1616261",
+   "es": {
+    "titulo": "Sant Andreu Jazz Band: 20 años",
+    "descripcion": "La big band juvenil que dirige Joan Chamorro celebra sus veinte años recorriendo la historia de las grandes orquestas de jazz, del swing en adelante. Con Èlia Bastida al violín entre los invitados."
+   },
+   "en": {
+    "titulo": "Sant Andreu Jazz Band turns 20",
+    "descripcion": "Joan Chamorro's youth big band marks its 20th anniversary with a journey through the great jazz orchestras, from swing onwards. Violinist Èlia Bastida is among the guests."
+   },
+   "id": "2026-12-21-13"
+  },
+  {
+   "n": 16,
+   "categoria": "musica",
+   "inicio": "2026-12-25",
+   "fin": "2026-12-26",
+   "hora": {
+    "es": "19:00",
+    "en": "7 pm"
+   },
+   "lugar": {
+    "es": "Plaça de Catalunya (Festival de Navidad)",
+    "en": "Plaça de Catalunya (Christmas festival)"
+   },
+   "direccion": {
+    "es": "Plaça de Catalunya",
+    "en": "Plaça de Catalunya"
+   },
+   "precio": {
+    "es": "Gratis",
+    "en": "Free"
+   },
+   "url": "https://www.barcelona.cat/nadal/ca/nadal-la-placa-de-catalunya",
+   "es": {
+    "titulo": "Hip Horns Brass Collective en Plaça de Catalunya",
+    "descripcion": "Una brass band de tres generaciones de músicos barceloneses que mezcla funk, rap y el sonido de las bandas de Nueva Orleans. Una hora de concierto al aire libre en el escenario navideño de la plaza, para sacudirte el frío."
+   },
+   "en": {
+    "titulo": "Hip Horns Brass Collective at Plaça de Catalunya",
+    "descripcion": "A brass band spanning three generations of Barcelona musicians, mixing funk, rap and the New Orleans brass sound. An hour-long open-air concert on the square's Christmas stage, the perfect way to shake off the cold."
+   },
+   "id": "2026-12-21-16"
+  },
+  {
+   "n": 17,
+   "categoria": "musica",
+   "inicio": "2026-12-26",
+   "fin": "2026-12-26",
+   "hora": {
+    "es": "19:00",
+    "en": "7 pm"
+   },
+   "lugar": {
+    "es": "Palau de la Música Catalana",
+    "en": "Palau de la Música Catalana"
+   },
+   "direccion": {
+    "es": "C/ Palau de la Música, 4-6",
+    "en": "C/ Palau de la Música, 4-6"
+   },
+   "precio": {
+    "es": "De 28 a 78 €",
+    "en": "€28–78"
+   },
+   "url": "https://www.palaumusica.cat/en/sant-esteve-concert_1623843",
+   "es": {
+    "titulo": "Concierto de Sant Esteve con el Orfeó Català",
+    "descripcion": "El 26 de diciembre es fiesta en Cataluña, y el Palau la celebra juntando a todos los coros del Orfeó Català. Villancicos catalanes, Bach y el estreno de una cantata dedicada a la paz."
+   },
+   "en": {
+    "titulo": "Sant Esteve concert with the Orfeó Català",
+    "descripcion": "26 December is a holiday in Catalonia, and the Palau celebrates it by bringing together all the Orfeó Català choirs. Catalan carols, Bach and the premiere of a new cantata about peace."
+   },
+   "id": "2026-12-21-17"
   }
  ]
 }
