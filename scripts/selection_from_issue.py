@@ -15,13 +15,15 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "RTMYBCN/rtmy-agenda"
 
 
-def gh(*args):
-    return subprocess.run(["gh", *args, "-R", REPO], check=True, capture_output=True, text=True).stdout
+def gh_api(path, *args):
+    """API REST de GitHub vía gh (GraphQL no está disponible en las sesiones de Claude)."""
+    return subprocess.run(["gh", "api", path, *args], check=True, capture_output=True, text=True).stdout
 
 
 def main():
-    issues = json.loads(gh("issue", "list", "--label", "agenda-semanal", "--state", "open",
-                           "--json", "number,title,body,url", "--limit", "10"))
+    raw = json.loads(gh_api(f"repos/{REPO}/issues?labels=agenda-semanal&state=open&per_page=10"))
+    issues = [{"number": i["number"], "title": i["title"], "body": i.get("body") or "", "url": i["html_url"]}
+              for i in raw if "pull_request" not in i]
     week = sys.argv[1] if len(sys.argv) > 1 else None
     issue = None
     for it in issues:

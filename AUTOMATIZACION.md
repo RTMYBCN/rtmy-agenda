@@ -26,7 +26,7 @@ Repositorio: RTMYBCN/rtmy-agenda · Web: /esp/agenda-barcelona y /eng/whats-on-b
 2. `python3 scripts/selection_from_issue.py` → lee las casillas marcadas en el issue abierto con etiqueta
    `agenda-semanal`, guarda `data/selections/<lunes>.json` y muestra los datos de cada evento elegido.
    - Si no hay ninguna casilla marcada: comenta en el issue "No se ha marcado ningún evento; esta semana no se
-     publica nada nuevo." y termina (no cierres el issue).
+     publica nada nuevo." (con `gh api .../issues/<n>/comments`) y termina (no cierres el issue).
 3. Para cada evento elegido: busca en la web (varias búsquedas si hace falta) y confirma fecha, hora, lugar, precio y
    un enlace oficial https para "Más info y entradas". Anota la fuente.
 4. Escribe `data/cards/<lunes>.json` con este formato (usa `data/cards/2026-12-14.json` como modelo exacto):
@@ -38,8 +38,10 @@ Repositorio: RTMYBCN/rtmy-agenda · Web: /esp/agenda-barcelona y /eng/whats-on-b
 6. `python3 scripts/build_events.py` → regenera `docs/events.json` (junta las semanas validadas y quita lo pasado).
 7. `git add data docs && git commit -m "Agenda: publica semana <lunes>"` y `git push` a `main`.
    El push dispara el email de confirmación a info@ricetomeetyou.fun.
-8. Comenta en el issue un resumen (publicados, fuera y por qué) y ciérralo:
-   `gh issue comment <n> -R RTMYBCN/rtmy-agenda --body-file ...` y `gh issue close <n> -R RTMYBCN/rtmy-agenda`.
+8. Comenta en el issue un resumen (publicados, fuera y por qué) y ciérralo. **Usa solo la API REST** (los comandos
+   `gh issue ...` usan GraphQL, que no está disponible en las sesiones de Claude):
+   `gh api repos/RTMYBCN/rtmy-agenda/issues/<n>/comments -F body=@/tmp/resumen.md`
+   `gh api -X PATCH repos/RTMYBCN/rtmy-agenda/issues/<n> -f state=closed`
 
 ## Si algo falla
 No publiques nada a medias. Comenta en el issue qué ha fallado y en qué paso, y termina.
