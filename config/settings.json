@@ -1,6 +1,10 @@
 {
   "sources": [
-    {"name": "agenda-diaria-ampliada", "method": "datastore", "resource_id": "ffa6d773-7998-4e0f-8e98-c80abce7126f"}
+    {
+      "name": "agenda-diaria-ampliada",
+      "method": "datastore",
+      "resource_id": "ffa6d773-7998-4e0f-8e98-c80abce7126f"
+    }
   ],
-  "week_start_override": "2026-12-14"
+  "week_start_override": null
 }

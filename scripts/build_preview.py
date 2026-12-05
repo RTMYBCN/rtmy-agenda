@@ -15,6 +15,8 @@ def main():
     css = (ROOT / "docs" / "agenda.css").read_text(encoding="utf-8")
     js = (ROOT / "docs" / "agenda.js").read_text(encoding="utf-8")
     data = (ROOT / "docs" / "events.json").read_text(encoding="utf-8")
+    glob = Path("/mnt/user-data/uploads/NUEVA WEB/css-global-marca.css")
+    gcss = f"<style>{glob.read_text(encoding='utf-8')}</style>" if glob.exists() else ""
     for lang in ("es", "en"):
         block = (ROOT / "squarespace" / f"agenda-{lang}.html").read_text(encoding="utf-8")
         block = block.replace(f'<link rel="stylesheet" href="{BASE}agenda.css">', f"<style>{css}</style>")
@@ -24,7 +26,7 @@ def main():
         block = block.replace(f"{BASE}img/paella.webp", data_uri(ROOT / "docs/img/paella.webp"))
         page = ('<!DOCTYPE html><html lang="' + lang + '"><head><meta charset="utf-8">'
                 '<meta name="viewport" content="width=device-width,initial-scale=1">'
-                f"<title>Vista previa agenda {lang.upper()}</title><style>body{{margin:0;background:#FBF7EE}}</style></head><body>"
+                f"<title>Vista previa agenda {lang.upper()}</title>" + gcss + "<style>body{margin:0;background:#FBF7EE}</style></head><body>"
                 + block + "</body></html>")
         out = ROOT / "preview" / f"agenda-{lang}.html"
         out.write_text(page, encoding="utf-8")

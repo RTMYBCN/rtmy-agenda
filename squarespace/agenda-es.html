@@ -1,10 +1,75 @@
-<!-- =========================================================
-     RTMY · AGENDA DE BARCELONA (ES) — Bloque de código de Squarespace
-     Pegar entero en un bloque "Código" (modo HTML) de la página /esp/agenda-barcelona
-     ========================================================= -->
-
-<!-- ================= TEXTOS (edita solo esta parte) ================= -->
+<!-- ═══════════════════════════════════════════════════════════════════
+     RTMY · AGENDA DE BARCELONA · ESPAÑOL
+     URL destino: /esp/agenda-barcelona
+     Misma cabecera, menú móvil y pie que el resto de la web (copiados de
+     taller-paella-es.html; scripts de contacto-es.html). Requiere css-global-marca.css en la inyección global.
+     Las fichas se cargan solas desde https://rtmybcn.github.io/rtmy-agenda/events.json
+     Para cambiar textos o enlaces: edita TEXTOS, ENLACES o AGENDA abajo.
+     ═══════════════════════════════════════════════════════════════════ -->
 <script>
+const TEXTOS = {
+  lang_banner_texto: "¿Prefieres verlo en español? Ya lo estás viendo.",
+
+  nav_taller: "Taller",
+  nav_restaurante: "Restaurante",
+  nav_carta: "Carta",
+  nav_team_building: "Team Building",
+  nav_tienda: "Tienda",
+  nav_blog: "Blog",
+  nav_nosotros: "Nosotros",
+  nav_contacto: "Contacto",
+  btn_reserva: "Reserva tu sitio",
+
+  pie_desc: "Un taller de paella y restaurante de arroces en el corazón del Raval, Barcelona.",
+  pie_nav_h4: "Navegación",
+  pie_contacto_h4: "Contacto",
+  pie_legal_h4: "Legal",
+  legal_aviso: "Aviso legal",
+  legal_privacidad: "Política de privacidad",
+  legal_cookies: "Política de cookies",
+  legal_condiciones: "Condiciones de reserva",
+  copyright: "© 2026 Rice To Meet You. Todos los derechos reservados.",
+  odr_texto: "Resolución de disputas online:",
+  odr_link_texto: "plataforma ODR de la UE",
+
+  nav_agenda: "Agenda",
+  agenda_eyebrow: "Agenda semanal · se actualiza cada jueves",
+  agenda_h1_keyword: "Qué hacer en Barcelona",
+  agenda_h1_lema: "esta semana",
+  agenda_intro: "Conciertos, exposiciones y fiestas de calle que se disfrutan sin hablar el idioma. Cada jueves elegimos los planes de la semana siguiente y comprobamos fechas y precios en la web de cada organizador.",
+  agenda_aviso: "Fechas, horarios y precios comprobados en la web de cada organizador el día de la publicación. Pueden cambiar: confírmalos antes de ir. Datos de base: Open Data BCN (Ajuntament de Barcelona), licencia CC BY 4.0. Última actualización:"
+};
+
+const ENLACES = {
+  home: "/",
+  taller: "/esp/taller-de-paella-barcelona",
+  restaurante: "/esp/restaurante-paella-barcelona",
+  carta: "/esp/carta-arroces-tapas-raval-barcelona",
+  team_building: "/esp/team-building-paella-barcelona",
+  taller_privado: "/esp/taller-paella-privado-barcelona",
+  regala_taller: "/esp/regala-un-taller-de-paella-barcelona",
+  tienda: "/esp/tienda",
+  blog: "/esp/blog",
+  nosotros: "/esp/sobre-rice-to-meet-you",
+  contacto: "/esp/contacto",
+  version_en: "/eng/whats-on-barcelona",
+  google_resenas: "https://www.google.com/search?q=Rice+to+meet+you+Barcelona+Lleialtat+16",
+  mapa: "https://maps.app.goo.gl/Cd9M5CNjuwfcCVm38",
+  aviso_legal: "/esp/aviso-legal",
+  privacidad: "/esp/politica-de-privacidad",
+  cookies: "/esp/politica-de-cookies",
+  condiciones_reserva: "/esp/condiciones-de-reserva",
+  telefono: "tel:+34645116730",
+  email: "mailto:info@ricetomeetyou.fun",
+  odr: "https://ec.europa.eu/consumers/odr",
+  agenda: "/esp/agenda-barcelona"
+};
+
+const IMAGENES = {
+  logo: "https://images.squarespace-cdn.com/content/v1/696b7b1880b15d23702804cb/686e4f63-3330-47c7-bced-e44b604df689/rtmy-logo-seal-color.png?format=100w"
+};
+
+/* Textos de las fichas de la agenda */
 window.RTMY_AGENDA = {
   "idioma": "es",
   "datos": "https://rtmybcn.github.io/rtmy-agenda/",
@@ -28,7 +93,7 @@ window.RTMY_AGENDA = {
     "titulo": "Haces tu propia paella. La de verdad.",
     "texto": "En nuestro taller de El Raval cocinas tu paella de principio a fin, con copa de cava de bienvenida, una tapa, dos vinos y postre. Sin experiencia previa, en español o en inglés. 69 € por persona.",
     "boton": "Reserva tu sitio",
-    "url": "https://www.ricetomeetyou.fun/esp/taller-de-paella-barcelona#rtmy-reservar"
+    "url": "/esp/taller-de-paella-barcelona#rtmy-reservar"
   },
   "sticker": true,
   "vacio": "Estamos preparando la agenda de la próxima semana. Vuelve el jueves.",
@@ -36,17 +101,228 @@ window.RTMY_AGENDA = {
 };
 </script>
 
+<div class="rtmy-page">
+
+<div class="rtmy-lang-banner" id="rtmyLangBanner">
+  <span data-txt="lang_banner_texto">¿Prefieres verlo en español? Ya lo estás viendo.</span>
+  <a data-enlace="version_en" href="/eng/whats-on-barcelona">See it in English</a>
+  <button onclick="document.getElementById('rtmyLangBanner').classList.remove('rtmy-visible')" aria-label="Cerrar">×</button>
+</div>
+
+<nav class="rtmy-nav" id="rtmyNav">
+  <div class="rtmy-nav-inner">
+    <a data-enlace="home" href="/" class="rtmy-brand">
+      <img data-img="logo" src="https://images.squarespace-cdn.com/content/v1/696b7b1880b15d23702804cb/686e4f63-3330-47c7-bced-e44b604df689/rtmy-logo-seal-color.png?format=100w" alt="Rice To Meet You">
+      <span class="rtmy-brand-name">Rice To<br>Meet You</span>
+    </a>
+    <ul class="rtmy-nav-links">
+      <li><a data-enlace="taller" data-txt="nav_taller" href="/esp/taller-de-paella-barcelona">Taller</a></li>
+      <li><a data-enlace="restaurante" data-txt="nav_restaurante" href="/esp/restaurante-paella-barcelona">Restaurante</a></li>
+      <li><a data-enlace="carta" data-txt="nav_carta" href="/esp/carta-arroces-tapas-raval-barcelona">Carta</a></li>
+      <li><a data-enlace="team_building" data-txt="nav_team_building" href="/esp/team-building-paella-barcelona">Team Building</a></li>
+      <li><a data-enlace="tienda" data-txt="nav_tienda" href="/esp/tienda">Tienda</a></li>
+    </ul>
+    <div class="rtmy-nav-right">
+      <div class="rtmy-lang-switch">
+        <strong>ES</strong> · <a data-enlace="version_en" href="/eng/whats-on-barcelona" style="color: var(--rtmy-ink-500)">EN</a>
+      </div>
+      <a data-txt="btn_reserva" href="#rtmy-reservar" class="rtmy-btn-book">Reserva tu sitio</a>
+      <button class="rtmy-hamburger" id="rtmyHamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="rtmyMobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Panel de menú móvil -->
+<aside class="rtmy-mobile-menu" id="rtmyMobileMenu" aria-hidden="true">
+  <div class="rtmy-mobile-menu-inner">
+    <ul>
+      <li><a data-enlace="taller" data-txt="nav_taller" href="/esp/taller-de-paella-barcelona">Taller</a></li>
+      <li><a data-enlace="restaurante" data-txt="nav_restaurante" href="/esp/restaurante-paella-barcelona">Restaurante</a></li>
+      <li><a data-enlace="carta" data-txt="nav_carta" href="/esp/carta-arroces-tapas-raval-barcelona">Carta</a></li>
+      <li><a data-enlace="team_building" data-txt="nav_team_building" href="/esp/team-building-paella-barcelona">Team building</a></li>
+      <li><a data-enlace="tienda" data-txt="nav_tienda" href="/esp/tienda">Tienda</a></li>
+      <li><a data-enlace="agenda" data-txt="nav_agenda" href="/esp/agenda-barcelona">Agenda</a></li>
+      <li><a data-enlace="blog" data-txt="nav_blog" href="/esp/blog">Blog</a></li>
+      <li><a data-enlace="nosotros" data-txt="nav_nosotros" href="/esp/sobre-rice-to-meet-you">Nosotros</a></li>
+    </ul>
+    <div class="rtmy-mobile-lang">
+      <strong>ES</strong> · <a data-enlace="version_en" href="/eng/whats-on-barcelona" style="color: var(--rtmy-ink-500)">EN</a>
+    </div>
+    <div class="rtmy-mobile-menu-cta">
+      <a data-txt="btn_reserva" href="#rtmy-reservar" class="rtmy-btn-book">Reserva tu sitio</a>
+    </div>
+  </div>
+</aside>
+
+<!-- AGENDA -->
 <div id="rtmy-agenda" lang="es">
   <header class="ag-hero ag-wrap">
-    <p class="ag-eyebrow">Agenda semanal · se actualiza cada jueves</p>
-    <h1><span class="keyword">Qué hacer en Barcelona</span> <span class="lema">esta semana</span></h1>
-    <p class="ag-intro">Conciertos, exposiciones y fiestas de calle que se disfrutan sin hablar el idioma. Cada jueves elegimos los planes de la semana siguiente y comprobamos fechas y precios en la web de cada organizador.</p>
+    <p class="ag-eyebrow" data-txt="agenda_eyebrow">Agenda semanal · se actualiza cada jueves</p>
+    <h1><span class="keyword" data-txt="agenda_h1_keyword">Qué hacer en Barcelona</span> <span class="lema" data-txt="agenda_h1_lema">esta semana</span></h1>
+    <p class="ag-intro" data-txt="agenda_intro">Conciertos, exposiciones y fiestas de calle que se disfrutan sin hablar el idioma. Cada jueves elegimos los planes de la semana siguiente y comprobamos fechas y precios en la web de cada organizador.</p>
     <img class="ag-sticker" src="https://rtmybcn.github.io/rtmy-agenda/img/paella.webp" alt="Ilustración de una paella, sello de Rice to Meet You" width="150" height="150">
   </header>
-<!-- ================= FIN TEXTOS (de aquí hacia abajo, no tocar) ================= -->
-
   <div class="ag-wrap" data-ag-lista aria-live="polite"></div>
-  <footer class="ag-wrap ag-foot"><p>Fechas, horarios y precios comprobados en la web de cada organizador el día de la publicación. Pueden cambiar: confírmalos antes de ir. Datos de base: Open Data BCN (Ajuntament de Barcelona), licencia CC BY 4.0. Última actualización: <span data-ag-actualizado></span>.</p></footer>
+  <div class="ag-wrap ag-foot"><p><span data-txt="agenda_aviso">Fechas, horarios y precios comprobados en la web de cada organizador el día de la publicación. Pueden cambiar: confírmalos antes de ir. Datos de base: Open Data BCN (Ajuntament de Barcelona), licencia CC BY 4.0. Última actualización:</span> <span data-ag-actualizado></span>.</p></div>
 </div>
+
+<!-- FOOTER -->
+<footer class="rtmy-pie">
+  <div class="rtmy-pie-inner">
+    <div class="rtmy-pie-col rtmy-pie-brand">
+      <div class="rtmy-brand-mark">
+        <img data-img="logo" src="https://images.squarespace-cdn.com/content/v1/696b7b1880b15d23702804cb/686e4f63-3330-47c7-bced-e44b604df689/rtmy-logo-seal-color.png?format=100w" alt="">
+        <span class="rtmy-brand-line">Rice To<br>Meet You</span>
+      </div>
+      <p data-txt="pie_desc">Un taller de paella y restaurante de arroces en el corazón del Raval, Barcelona.</p>
+    </div>
+
+    <div class="rtmy-pie-col">
+      <h4 data-txt="pie_nav_h4">Navegación</h4>
+      <ul>
+        <li><a data-enlace="taller" data-txt="nav_taller" href="/esp/taller-de-paella-barcelona">Taller de paella</a></li>
+        <li><a data-enlace="restaurante" data-txt="nav_restaurante" href="/esp/restaurante-paella-barcelona">Restaurante</a></li>
+        <li><a data-enlace="carta" data-txt="nav_carta" href="/esp/carta-arroces-tapas-raval-barcelona">Carta</a></li>
+        <li><a data-enlace="team_building" data-txt="nav_team_building" href="/esp/team-building-paella-barcelona">Team building</a></li>
+        <li><a data-enlace="tienda" data-txt="nav_tienda" href="/esp/tienda">Tienda</a></li>
+        <li><a data-enlace="agenda" data-txt="nav_agenda" href="/esp/agenda-barcelona">Agenda</a></li>
+        <li><a data-enlace="blog" data-txt="nav_blog" href="/esp/blog">Blog</a></li>
+        <li><a data-enlace="nosotros" data-txt="nav_nosotros" href="/esp/sobre-rice-to-meet-you">Nosotros</a></li>
+              <li><a data-enlace="contacto" data-txt="nav_contacto" href="/esp/contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="rtmy-pie-col">
+      <h4 data-txt="pie_contacto_h4">Contacto</h4>
+      <p>
+        Carrer de la Lleialtat 16<br>
+        08001 Barcelona · El Raval
+      </p>
+      <p style="margin-top: 0.75rem;">
+        <a data-enlace="telefono" href="tel:+34645116730">+34 645 116 730</a><br>
+        <a data-enlace="email" href="mailto:info@ricetomeetyou.fun">info@ricetomeetyou.fun</a>
+      </p>
+    </div>
+
+    <!-- PENDIENTE: revisar textos legales con asesor legal antes de publicar -->
+    <div class="rtmy-pie-col">
+      <h4 data-txt="pie_legal_h4">Legal</h4>
+      <ul>
+        <li><a data-enlace="aviso_legal" data-txt="legal_aviso" href="/esp/aviso-legal">Aviso legal</a></li>
+        <li><a data-enlace="privacidad" data-txt="legal_privacidad" href="/esp/politica-de-privacidad">Política de privacidad</a></li>
+        <li><a data-enlace="cookies" data-txt="legal_cookies" href="/esp/politica-de-cookies">Política de cookies</a></li>
+        <li><a data-enlace="condiciones_reserva" data-txt="legal_condiciones" href="/esp/condiciones-de-reserva">Condiciones de reserva</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rtmy-pie-bottom">
+    <p data-txt="copyright">© 2026 Rice To Meet You. Todos los derechos reservados.</p>
+    <p>
+      <span data-txt="odr_texto">Resolución de disputas online:</span>
+      <a data-enlace="odr" href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener" data-txt="odr_link_texto">plataforma ODR de la UE</a>
+    </p>
+  </div>
+</footer>
+
+</div><!-- /.rtmy-page -->
+
+<!-- ═══ APLICACIÓN DE TEXTOS, ENLACES E IMÁGENES — NO EDITAR ═══ -->
+<script>
+(function() {
+  document.querySelectorAll('[data-txt]').forEach(function(el) {
+    var t = TEXTOS[el.dataset.txt];
+    if (t !== undefined) el.innerHTML = t;
+  });
+  document.querySelectorAll('[data-enlace]').forEach(function(el) {
+    var u = ENLACES[el.dataset.enlace];
+    if (u !== undefined) el.setAttribute('href', u);
+  });
+  document.querySelectorAll('[data-img]').forEach(function(el) {
+    var src = IMAGENES[el.dataset.img];
+    if (src === undefined) return;
+    if (el.tagName === 'SOURCE' || el.tagName === 'IMG') {
+      if (el.hasAttribute('data-src')) el.setAttribute('data-src', src);
+      else el.setAttribute('src', src);
+    }
+  });
+})();
+</script>
+
+<!-- ═══ COMPORTAMIENTO DE PÁGINA (idioma, nav, menú) — NO EDITAR ═══ -->
+<script>
+// Sugerencia de idioma: si el navegador no es ES, ofrecer EN
+(function() {
+  var lang = (navigator.language || 'es').toLowerCase();
+  if (!lang.startsWith('es') && !sessionStorage.getItem('rtmyLangBannerDismissed')) {
+    document.getElementById('rtmyLangBanner').classList.add('rtmy-visible');
+  }
+  document.querySelector('#rtmyLangBanner button')?.addEventListener('click', function() {
+    sessionStorage.setItem('rtmyLangBannerDismissed', '1');
+  });
+})();
+
+(function() {
+  var nav = document.getElementById('rtmyNav');
+  if (nav) {
+    var ticking = false;
+    function updateNav() {
+      nav.classList.toggle('rtmy-scrolled', window.scrollY > 20);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function() {
+      if (!ticking) {
+        requestAnimationFrame(updateNav);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateNav();
+  }
+
+  var hamburger = document.getElementById('rtmyHamburger');
+  var mobileMenu = document.getElementById('rtmyMobileMenu');
+  if (hamburger && mobileMenu) {
+    function toggleMenu(open) {
+      var isOpen = open === undefined ? !mobileMenu.classList.contains('rtmy-open') : open;
+      mobileMenu.classList.toggle('rtmy-open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      mobileMenu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    }
+    hamburger.addEventListener('click', function() { toggleMenu(); });
+    mobileMenu.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function() { toggleMenu(false); });
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('rtmy-open')) toggleMenu(false);
+    });
+  }
+})();
+</script>
+
 <link rel="stylesheet" href="https://rtmybcn.github.io/rtmy-agenda/agenda.css">
 <script src="https://rtmybcn.github.io/rtmy-agenda/agenda.js" defer></script>
+
+<!-- ═══ DATOS ESTRUCTURADOS BREADCRUMB ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://www.ricetomeetyou.fun/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Qué hacer en Barcelona esta semana",
+      "item": "https://www.ricetomeetyou.fun/esp/agenda-barcelona"
+    }
+  ]
+}
+</script>

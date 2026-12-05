@@ -1,0 +1,21 @@
+name: Aviso de agenda publicada
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/events.json"
+
+jobs:
+  aviso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Email de confirmación
+        env:
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: python scripts/notify.py mail-published

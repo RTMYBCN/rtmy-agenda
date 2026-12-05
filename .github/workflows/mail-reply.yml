@@ -1,0 +1,25 @@
+name: Viernes · leer respuesta por email
+
+on:
+  schedule:
+    - cron: "15 7 * * 5"   # viernes 07:15 UTC (08:15 en Barcelona en invierno, 09:15 en verano), antes de la tarea de las 09:42
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pasar la respuesta del email al issue
+        env:
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/read_mail_reply.py
