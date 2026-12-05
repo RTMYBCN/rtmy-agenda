@@ -36,14 +36,25 @@ def main():
         sys.exit(2)
 
     marcados = sorted({int(n) for n in re.findall(r"^- \[[xX]\] \*\*(\d+)\*\*", issue["body"], re.M)})
+    origen = "casillas"
+    # Alternativa: un comentario de Leo con los números ("1, 4, 7" o "1 4 7"). Manda el último que haya.
+    comentarios = json.loads(gh_api(f"repos/{REPO}/issues/{issue['number']}/comments?per_page=100"))
+    for c in reversed(comentarios):
+        if c.get("user", {}).get("type") == "Bot":
+            continue
+        texto = (c.get("body") or "").strip()
+        if re.fullmatch(r"[\d\s,;.y\-]+", texto) and re.search(r"\d", texto):
+            marcados = sorted({int(n) for n in re.findall(r"\d+", texto)})
+            origen = "comentario"
+            break
     sl = json.loads((ROOT / "data" / "shortlists" / f"{week}.json").read_text(encoding="utf-8"))
     elegidos = [e for e in sl["eventos"] if e["n"] in marcados]
-    sel = {"semana": week, "issue": issue["number"], "issue_url": issue["url"], "seleccionados": marcados}
+    sel = {"semana": week, "issue": issue["number"], "issue_url": issue["url"], "origen": origen, "seleccionados": marcados}
     (ROOT / "data" / "selections").mkdir(parents=True, exist_ok=True)
     (ROOT / "data" / "selections" / f"{week}.json").write_text(json.dumps(sel, ensure_ascii=False, indent=1), encoding="utf-8")
     campos = ("n", "nombre", "inicio", "fin", "dias", "lugar", "direccion", "distrito", "precios", "horario",
               "descripcion", "enlaces", "categorias", "grupo", "pases")
-    print(json.dumps({"semana": week, "issue": issue["number"], "seleccionados": marcados,
+    print(json.dumps({"semana": week, "issue": issue["number"], "origen": origen, "seleccionados": marcados,
                       "eventos": [{k: e.get(k) for k in campos} for e in elegidos]}, ensure_ascii=False, indent=1))
 
 

@@ -70,6 +70,8 @@ def issue_body(week):
         f"## Agenda de Barcelona · semana del {ws.day} {MESES[ws.month-1]} al {we.day} {MESES[we.month-1]}",
         "",
         "**Marca los eventos que quieres publicar** y deja el resto sin marcar. "
+        "Si las casillas no te dejan marcar (por ejemplo, desde el móvil), escribe un **comentario solo con los números**, "
+        "por ejemplo `1, 4, 7, 12`: el comentario manda sobre las casillas. "
         "El viernes por la mañana se comprueban, se hacen las fichas ES/EN y se publican. "
         "Lo que no se pueda verificar queda fuera.",
         "",
@@ -105,7 +107,7 @@ def mail_shortlist(week, url):
 <h2 style="color:#741C1C;margin:0 0 8px">Agenda de Barcelona · {ws.day}–{we.day} {MESES[we.month-1]}</h2>
 <p>Hay <b>{len(d['eventos'])} propuestas</b> (de {d['stats']['total']} eventos de esa semana). Marca las que quieras publicar:</p>
 <p><a href="{url}" style="display:inline-block;background:#741C1C;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Elegir eventos en GitHub</a></p>
-<p style="color:#7A6A63">Tienes hasta el viernes por la mañana. Lo que marques se comprueba, se traduce y se publica solo.</p>
+<p style="color:#7A6A63">Si no puedes marcar las casillas, deja un comentario solo con los números (por ejemplo: 1, 4, 7). Tienes hasta el viernes por la mañana. Lo que marques se comprueba, se traduce y se publica solo.</p>
 <ol style="padding-left:18px;line-height:1.5">{filas}</ol></div>"""
     txt = f"Elige los eventos de la semana del {ws.day} al {we.day} {MESES[we.month-1]}: {url}\n"
     send(subject, body, txt)
