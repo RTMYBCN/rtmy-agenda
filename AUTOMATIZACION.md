@@ -24,7 +24,8 @@ Repositorio: RTMYBCN/rtmy-agenda · Web: /esp/agenda-barcelona y /eng/whats-on-b
 ## Pasos
 1. Prepara el repositorio (clonado en el directorio de trabajo) y comprueba `gh auth status`.
 2. `python3 scripts/selection_from_issue.py` → lee las casillas marcadas en el issue abierto con etiqueta
-   `agenda-semanal` (si hay un comentario solo con números, o uno de "Selección recibida por email:", manda ese), guarda `data/selections/<lunes>.json` y muestra los datos de cada evento elegido.
+   `agenda-semanal`. **Si hay varias selecciones (casillas, comentarios con números, "Selección recibida por email:"),
+   manda la más reciente, sin combinarlas**: es la que el script devuelve. No hagas intersecciones ni uniones. Guarda `data/selections/<lunes>.json` y muestra los datos de cada evento elegido.
    - Si no hay ninguna casilla marcada: comenta en el issue "No se ha marcado ningún evento; esta semana no se
      publica nada nuevo." (con `gh api .../issues/<n>/comments`) y termina (no cierres el issue).
 3. Para cada evento elegido: busca en la web (varias búsquedas si hace falta) y confirma fecha, hora, lugar, precio y

@@ -9,6 +9,7 @@ Se ejecuta en GitHub Actions (el buzón no es accesible desde las sesiones de Cl
 Uso: python scripts/read_mail_reply.py   (necesita SMTP_PASSWORD y GH_TOKEN en el entorno)
 """
 import email
+import email.utils
 import imaplib
 import json
 import os
@@ -22,6 +23,8 @@ from email.utils import parsedate_to_datetime
 REPO = "RTMYBCN/rtmy-agenda"
 USER = os.environ.get("SMTP_USER", "info@ricetomeetyou.fun")
 PREFIX = "Selección recibida por email:"
+# Solo se aceptan respuestas enviadas desde estos dominios (separados por comas en MAIL_ALLOWED_DOMAINS)
+PERMITIDOS = {d.strip().lower() for d in os.environ.get("MAIL_ALLOWED_DOMAINS", "ricetomeetyou.fun").split(",") if d.strip()}
 CORTES = re.compile(r"^(>|El .+ escribió:|On .+ wrote:|-----|De: |From: |Enviado desde|Sent from)", re.I)
 
 
@@ -76,9 +79,15 @@ def main():
             continue
         if fecha < abierto:
             continue
+        remitente = email.utils.parseaddr(msg.get("From", ""))[1].lower()
+        dominio = remitente.rsplit("@", 1)[-1]
+        if dominio not in PERMITIDOS:
+            print(f"Ignorada respuesta de un remitente no autorizado ({dominio})")
+            continue
         nums = numeros_de_respuesta(texto_plano(msg))
         if nums and (mejor is None or fecha > mejor[0]):
             mejor = (fecha, nums)
+            print(f"Respuesta válida de …@{dominio} ({fecha:%d/%m %H:%M})")
     imap.logout()
 
     if not mejor:
