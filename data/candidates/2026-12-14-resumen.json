@@ -1,0 +1,14 @@
+{
+  "semana": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "datasets": {
+    "agenda-diaria": {
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "agenda-cultural": {
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}
