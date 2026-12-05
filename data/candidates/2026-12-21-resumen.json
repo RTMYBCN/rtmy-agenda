@@ -1,0 +1,16 @@
+{
+  "semana": [
+    "2026-12-21",
+    "2026-12-27"
+  ],
+  "datasets": {
+    "agenda-diaria-ampliada": {
+      "url": "https://opendata-ajuntament.barcelona.cat/data/api/3/action/datastore_search?limit=1000&resource_id=ffa6d773-7998-4e0f-8e98-c80abce7126f",
+      "bytes": 0,
+      "total_registros": 83658,
+      "sin_fecha_detectada": 840,
+      "en_semana": 15824
+    }
+  },
+  "eventos_unicos": 916
+}
