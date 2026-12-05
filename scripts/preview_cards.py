@@ -29,7 +29,7 @@ def ficha(f, lang):
   <div class="body">
     <span class="cat">{html.escape(cat)}</span>
     <h3>{html.escape(t['titulo'])}</h3>
-    <p class="meta"><b>{html.escape(rango(f, meses))}</b> · {html.escape(f['hora'])}<br>{html.escape(f['lugar'])} · {html.escape(f['precio'][lang])}</p>
+    <p class="meta"><b>{html.escape(rango(f, meses))}</b> · {html.escape(f['hora'][lang])}<br>{html.escape(f['lugar'][lang])} · {html.escape(f['precio'][lang])}</p>
     <p>{html.escape(t['descripcion'])}</p>
     <a href="{html.escape(f['url'])}">{cta} →</a>
   </div></article>"""
