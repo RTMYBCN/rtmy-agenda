@@ -35,7 +35,9 @@
     var cat = (T.categorias || {})[e.categoria] || e.categoria;
     var cuando = e.categoria === "exposicion" ? (et.hasta + " " + fecha(e.fin, { day: "numeric", month: "short" }))
       : e.inicio === e.fin ? fecha(e.inicio, { weekday: "short", day: "numeric", month: "short" }) : rango(e);
+    var ilu = (T.catSrc && T.catSrc[e.categoria]) || (BASE + "img/cat-" + e.categoria + ".webp");
     return '<article class="ag-card ag-reveal">' +
+      '<img class="ag-ilu" src="' + esc(ilu) + '" alt="" width="64" height="64" loading="lazy">' +
       '<div class="ag-top"><span class="ag-when">' + esc(cuando) + '</span><span class="ag-cat">' + esc(cat) + "</span></div>" +
       "<h3>" + esc(t.titulo) + "</h3>" +
       '<ul class="ag-meta">' +

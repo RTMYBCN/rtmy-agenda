@@ -24,12 +24,15 @@
 #rtmy-agenda .ag-day { padding: 28px 0 8px; border-top: 1px solid var(--arena-200); }
 #rtmy-agenda h2 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.12; color: var(--tinta-900); margin: 0 0 18px; }
 #rtmy-agenda h2 small { font-family: "Space Mono", monospace; font-size: 13px; letter-spacing: .08em; color: var(--granate); margin-left: 10px; }
-#rtmy-agenda .ag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin-bottom: 20px; }
+#rtmy-agenda .ag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px 18px; margin-bottom: 20px; padding-top: 14px; }
 
 /* Ficha */
-#rtmy-agenda .ag-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+#rtmy-agenda .ag-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; padding-right: 64px; }
+#rtmy-agenda .ag-ilu { position: absolute; top: -16px; right: 14px; width: 68px; height: 68px; object-fit: contain; transform: rotate(7deg); pointer-events: none; }
+#rtmy-agenda .ag-grid > .ag-card:nth-child(even) .ag-ilu { transform: rotate(-6deg); }
+#rtmy-agenda h3 { padding-right: 40px; }
 #rtmy-agenda .ag-when { font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 17px; letter-spacing: .02em; color: var(--tinta-900); }
-#rtmy-agenda .ag-card { background: #fff; border: 1px solid var(--arena-200); border-radius: 14px; padding: 20px 20px 18px; display: flex; flex-direction: column; }
+#rtmy-agenda .ag-card { position: relative; background: #fff; border: 1px solid var(--arena-200); border-radius: 14px; padding: 20px 20px 18px; display: flex; flex-direction: column; }
 #rtmy-agenda .ag-cat { align-self: flex-start; font-family: "Space Mono", monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; background: var(--tinte); color: var(--granate); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
 #rtmy-agenda h3 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 21px; line-height: 1.12; margin: 0 0 10px; color: var(--granate); }
 #rtmy-agenda .ag-meta { list-style: none; margin: 0 0 12px; padding: 0; font-size: 14px; color: var(--tinta-700); }

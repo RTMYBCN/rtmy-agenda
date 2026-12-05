@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><defs><filter id="st" x="-25%" y="-25%" width="150%" height="150%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="14" result="d1"/><feFlood flood-color="#2E0018"/><feComposite in2="d1" operator="in" result="o"/>
+<feMorphology in="SourceAlpha" operator="dilate" radius="10" result="d2"/><feFlood flood-color="#fff"/><feComposite in2="d2" operator="in" result="w"/>
+<feMerge><feMergeNode in="o"/><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#st)" stroke="#2E0018" stroke-linecap="round" stroke-linejoin="round" fill="#fff"><g transform="translate(0,40)">
+<path d="M40,110 Q200,170 360,110" fill="none" stroke-width="8"/><path d="M45.1,111.9 L98.9,128.0 L49.0,197.4 Z" stroke-width="9"/><g fill="#2E0018" stroke="none"><circle cx="64.3" cy="137.8" r="5.5"/><circle cx="53.3" cy="154.8" r="4.5"/><circle cx="75.3" cy="154.8" r="4.5"/></g><path d="M109.1,130.3 L162.9,138.4 L124.1,214.3 Z" stroke-width="9"/><path d="M112.9,151.3 L153.2,157.4 M116.6,172.3 L143.5,176.4" fill="none" stroke-width="5"/><path d="M173.1,139.2 L226.9,139.2 L200.0,220.0 Z" stroke-width="9"/><g fill="#2E0018" stroke="none"><circle cx="200.0" cy="158.1" r="5.5"/><circle cx="189.0" cy="175.1" r="4.5"/><circle cx="211.0" cy="175.1" r="4.5"/></g><path d="M237.1,138.4 L290.9,130.3 L275.9,214.3 Z" stroke-width="9"/><path d="M246.8,157.4 L287.1,151.3 M256.5,176.4 L283.4,172.3" fill="none" stroke-width="5"/><path d="M301.1,128.0 L354.9,111.9 L351.0,197.4 Z" stroke-width="9"/><g fill="#2E0018" stroke="none"><circle cx="335.7" cy="137.8" r="5.5"/><circle cx="324.7" cy="154.8" r="4.5"/><circle cx="346.7" cy="154.8" r="4.5"/></g>
+<circle cx="40" cy="110" r="11" stroke-width="7"/><circle cx="360" cy="110" r="11" stroke-width="7"/>
+<path d="M200,10 l9,19 21,3 -15,14 4,21 -19,-10 -19,10 4,-21 -15,-14 21,-3 z" stroke-width="7"/>
+
+</g></g></svg>

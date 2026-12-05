@@ -19,7 +19,7 @@ def main():
         block = (ROOT / "squarespace" / f"agenda-{lang}.html").read_text(encoding="utf-8")
         block = block.replace(f'<link rel="stylesheet" href="{BASE}agenda.css">', f"<style>{css}</style>")
         shim = ("<script>window.fetch=function(){return Promise.resolve({ok:true,json:function(){return "
-                + data + ";}});};window.RTMY_AGENDA.stickerSrc=" + json.dumps(data_uri(ROOT / "docs/img/copa-cava.webp")) + ";</script>")
+                + data + ";}});};window.RTMY_AGENDA.stickerSrc=" + json.dumps(data_uri(ROOT / "docs/img/copa-cava.webp")) + ";window.RTMY_AGENDA.catSrc=" + json.dumps({c: data_uri(ROOT / f"docs/img/cat-{c}.webp") for c in ("musica","calle","fiestas","exposicion")}) + ";</script>")
         block = block.replace(f'<script src="{BASE}agenda.js" defer></script>', shim + f"<script>{js}</script>")
         block = block.replace(f"{BASE}img/paella.webp", data_uri(ROOT / "docs/img/paella.webp"))
         page = ('<!DOCTYPE html><html lang="' + lang + '"><head><meta charset="utf-8">'

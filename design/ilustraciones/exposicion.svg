@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"><defs><filter id="st" x="-25%" y="-25%" width="150%" height="150%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="14" result="d1"/><feFlood flood-color="#2E0018"/><feComposite in2="d1" operator="in" result="o"/>
+<feMorphology in="SourceAlpha" operator="dilate" radius="10" result="d2"/><feFlood flood-color="#fff"/><feComposite in2="d2" operator="in" result="w"/>
+<feMerge><feMergeNode in="o"/><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#st)" stroke="#2E0018" stroke-linecap="round" stroke-linejoin="round" fill="#fff"><g transform="translate(0,4)">
+<path d="M200,44 L200,360" stroke-width="10"/>
+<path d="M200,44 L120,364 M200,44 L280,364" fill="none" stroke-width="10"/>
+<rect x="92" y="268" width="216" height="16" rx="4" stroke-width="8"/>
+<rect x="84" y="80" width="232" height="186" rx="6" stroke-width="10"/>
+<rect x="104" y="100" width="192" height="146" rx="3" stroke-width="6"/>
+<circle cx="250" cy="138" r="18" stroke-width="6"/>
+<path d="M106,240 L158,170 L190,206 L222,160 L294,240" stroke-width="7"/>
+<g stroke-width="3"><line x1="150" y1="196" x2="138" y2="214"/><line x1="166" y1="200" x2="156" y2="220"/><line x1="226" y1="182" x2="214" y2="204"/><line x1="240" y1="190" x2="230" y2="214"/></g>
+<rect x="186" y="34" width="28" height="16" rx="5" stroke-width="7"/>
+</g></g></svg>
