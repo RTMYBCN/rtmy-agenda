@@ -1,0 +1,36 @@
+{
+  "_nota": "Criterio de preselección para la agenda RTMY (público visitante). Editable.",
+  "max_eventos": 30,
+  "max_exposiciones": 8,
+  "max_por_categoria": 7,
+  "duracion_max_dias": 7,
+  "exposicion_duracion_max_dias": 120,
+  "categorias_agenda": {
+    "Concerts": "Música",
+    "Música": "Música",
+    "Teatre": "Teatro",
+    "Humor": "Teatro",
+    "Dansa": "Danza",
+    "Balls i danses": "Danza",
+    "Cinema": "Cine",
+    "Cultura Popular": "Tradiciones",
+    "Nadal": "Tradiciones",
+    "Fires i mercats": "Mercados",
+    "Rutes i visites": "Visitas",
+    "Visites guiades ": "Visitas",
+    "Exposicions": "Exposiciones"
+  },
+  "categorias_excluidas": [
+    "Actes per nens i nenes", "Nens i nenes, actes per a", "Nens i nenes: activitats",
+    "Cursos i tallers", "Seminaris", "Taules rodones i col·loquis",
+    "Xerrades, col·loquis, taules rodones", "Col.loquis", "Jornades", "Trobades",
+    "Patis oberts", "Patis Escolars Oberts al Barri ", "Activitats als Centres Civics",
+    "Nadal al Centres Cívics", "Innovació", "Cinema i projeccions (circuit no comercial)"
+  ],
+  "puntos_distrito": {
+    "Ciutat Vella": 3,
+    "Eixample": 2,
+    "Gràcia": 1,
+    "Sants-Montjuïc": 1
+  }
+}
