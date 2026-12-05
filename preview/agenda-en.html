@@ -1,10 +1,2102 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vista previa agenda EN</title><style>body{margin:0;background:#FBF7EE}</style></head><body><!-- =========================================================
-     RTMY · AGENDA DE BARCELONA (EN) — Bloque de código de Squarespace
-     Pegar entero en un bloque "Código" (modo HTML) de la página /eng/whats-on-barcelona
-     ========================================================= -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vista previa agenda EN</title><style>/* ═══════════════════════════════════════════════════════════════════
+   RTMY · CSS GLOBAL DE MARCA
+   Pegar UNA SOLA VEZ en: Configuración → Avanzado → Inyección de código → Código de encabezado (sitio completo)
+   dentro de una etiqueta STYLE de apertura y cierre, o cargar como stylesheet.
+   (Nota: no escribas aquí la etiqueta de cierre real entre comillas angulares
+   — un comentario CSS no protege ese texto, y el navegador cerraría el
+   bloque de estilos en cuanto la "viera", por muy dentro de un comentario
+   que esté.)
 
-<!-- ================= TEXTOS (edita solo esta parte) ================= -->
+   Incluye: tokens de marca, tipografía (Anton + Poppins), y todos los
+   componentes reutilizables del design system RTMY (nav, hero, momento,
+   reseñas, FAQ, footer, botones, animaciones sutiles).
+
+   Todas las clases van prefijadas "rtmy-" para no colisionar con las
+   clases nativas de la plantilla de Squarespace. Los resets de elemento
+   (*, a, button, img) van agrupados en .rtmy-page para no afectar al
+   resto del sitio fuera de las páginas construidas con este sistema.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* Carga de fuentes (una sola vez, sitewide) */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ============ TOKENS RTMY ============ */
+:root {
+  --rtmy-burdeos: #741c1c;
+  --rtmy-burdeos-hover: #8a2424;
+  --rtmy-burdeos-deep: #5c1616;
+  --rtmy-burdeos-tint: #f6e2e0;
+  --rtmy-cream-000: #fbf7ee;
+  --rtmy-cream-100: #f6efdf;
+  --rtmy-cream-200: #efe4cc;
+  --rtmy-ink-900: #241512;
+  --rtmy-ink-700: #4a3630;
+  --rtmy-ink-500: #7a6a63;
+  --rtmy-white: #fff;
+  --rtmy-font-display: 'Anton', 'Impact', sans-serif;
+  --rtmy-font-body: 'Poppins', system-ui, sans-serif;
+  --rtmy-shadow-warm: 0 8px 32px -12px rgba(116, 28, 28, 0.15);
+  --rtmy-shadow-sticker: 3px 4px 0 rgba(36, 21, 18, 0.08);
+}
+
+/* ============ RESET & BASE — escopado a .rtmy-page ============ */
+.rtmy-page { box-sizing: border-box; }
+:where(.rtmy-page) *, :where(.rtmy-page) *::before, :where(.rtmy-page) *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.rtmy-page {
+  font-family: var(--rtmy-font-body);
+  color: var(--rtmy-ink-900);
+  background: var(--rtmy-cream-000);
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+:where(.rtmy-page) img { max-width: 100%; height: auto; display: block; }
+:where(.rtmy-page) a { color: inherit; text-decoration: none; }
+:where(.rtmy-page) button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* ============ TIPOGRAFÍA DISPLAY ============ */
+.rtmy-display {
+  font-family: var(--rtmy-font-display);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+h1.rtmy-display { font-size: clamp(3rem, 8vw, 6.5rem); }
+h1.rtmy-display .rtmy-keyword {
+  display: block;
+  font-family: var(--rtmy-font-body);
+  font-weight: 600;
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+  color: var(--rtmy-cream-100);
+  line-height: 1.4;
+}
+h1.rtmy-display .rtmy-lema { display: block; }
+h2.rtmy-display { font-size: clamp(2.25rem, 5vw, 4rem); }
+h3.rtmy-display { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+
+.rtmy-eyebrow {
+  font-family: var(--rtmy-font-body);
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rtmy-burdeos);
+}
+
+/* ============ BANNER IDIOMA ============ */
+.rtmy-lang-banner {
+  background: var(--rtmy-burdeos);
+  color: var(--rtmy-white);
+  font-size: 0.85rem;
+  padding: 0.6rem 1.5rem;
+  text-align: center;
+  display: none;
+}
+.rtmy-lang-banner.rtmy-visible { display: block; }
+.rtmy-lang-banner a { text-decoration: underline; font-weight: 500; margin: 0 0.5rem; }
+.rtmy-lang-banner button { color: var(--rtmy-white); opacity: 0.7; font-size: 1.2rem; padding: 0 0.5rem; }
+.rtmy-lang-banner button:hover { opacity: 1; }
+
+/* ============ NAV ============ */
+nav.rtmy-nav {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(251, 247, 238, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rtmy-cream-200);
+  padding: 0.9rem 1.5rem;
+  transition: background-color 320ms ease, box-shadow 320ms ease;
+}
+nav.rtmy-nav.rtmy-scrolled {
+  background: rgba(251, 247, 238, 0.98);
+  box-shadow: 0 4px 24px -12px rgba(36, 21, 18, 0.22);
+}
+.rtmy-nav-inner {
+  max-width: 1400px; width: 100%; margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 2rem;
+}
+.rtmy-brand { display: flex; align-items: center; gap: 0.75rem; }
+.rtmy-brand img { width: 44px; height: 44px; }
+.rtmy-brand-name {
+  font-family: var(--rtmy-font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  color: var(--rtmy-burdeos);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.rtmy-nav-links {
+  list-style: none; display: flex; gap: 2rem; justify-content: center;
+  margin: 0; padding: 0;
+}
+.rtmy-nav-links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--rtmy-ink-700);
+  padding: 0.4rem 0;
+  position: relative;
+  transition: color 0.15s;
+}
+.rtmy-nav-links a::after {
+  content: '';
+  position: absolute; left: 0; right: 0; bottom: -2px;
+  height: 2px; background: var(--rtmy-burdeos);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+.rtmy-nav-links a:hover { color: var(--rtmy-burdeos); }
+.rtmy-nav-links a:hover::after,
+.rtmy-nav-links a.rtmy-active::after { transform: scaleX(1); }
+.rtmy-nav-links a.rtmy-active { color: var(--rtmy-burdeos); font-weight: 600; }
+
+.rtmy-nav-right { display: flex; align-items: center; gap: 1.2rem; justify-self: end; }
+
+.rtmy-lang-switch {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rtmy-ink-500);
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 6px;
+}
+.rtmy-lang-switch strong { color: var(--rtmy-burdeos); font-weight: 600; }
+
+/* Hamburguesa (solo móvil) */
+.rtmy-hamburger {
+  display: none;
+  width: 44px; height: 44px;
+  flex-direction: column; align-items: center; justify-content: center;
+  gap: 5px;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+.rtmy-hamburger:hover { background: var(--rtmy-cream-100); }
+.rtmy-hamburger span {
+  display: block;
+  width: 22px; height: 2px;
+  background: var(--rtmy-burdeos);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+  transform-origin: center;
+}
+.rtmy-hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.rtmy-hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.rtmy-hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Panel móvil */
+.rtmy-mobile-menu {
+  position: fixed; inset: 0;
+  background: var(--rtmy-cream-000);
+  z-index: 35;
+  transform: translateX(100%);
+  transition: transform 320ms cubic-bezier(0.32, 0.72, 0, 1);
+  overflow-y: auto;
+  padding-top: 5rem;
+}
+.rtmy-mobile-menu.rtmy-open { transform: translateX(0); }
+.rtmy-mobile-menu-inner {
+  padding: 2rem 1.5rem 4rem;
+  max-width: 500px; margin: 0 auto;
+}
+.rtmy-mobile-menu ul { list-style: none; padding: 0; margin: 0 0 2.5rem; }
+.rtmy-mobile-menu li { border-bottom: 1px solid var(--rtmy-cream-200); }
+.rtmy-mobile-menu li a {
+  display: block;
+  padding: 1.1rem 0.25rem;
+  font-family: var(--rtmy-font-display);
+  font-size: 1.5rem;
+  color: var(--rtmy-ink-900);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: color 0.15s, padding-left 0.2s ease;
+}
+.rtmy-mobile-menu li a:hover { color: var(--rtmy-burdeos); padding-left: 0.5rem; }
+.rtmy-mobile-menu .rtmy-mobile-lang {
+  margin-top: 2rem;
+  padding: 1rem 0.25rem;
+  border-top: 1px solid var(--rtmy-cream-200);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rtmy-ink-500);
+}
+.rtmy-mobile-menu .rtmy-mobile-lang strong { color: var(--rtmy-burdeos); font-weight: 700; }
+.rtmy-mobile-menu-cta { margin-top: 1.5rem; }
+.rtmy-mobile-menu-cta .rtmy-btn-book { display: block; text-align: center; padding: 1.1rem; font-size: 1rem; }
+
+@media (max-width: 900px) {
+  .rtmy-nav-inner { grid-template-columns: auto auto; gap: 0.6rem; }
+  .rtmy-nav-links { display: none; }
+  .rtmy-lang-switch { display: none; }
+  .rtmy-hamburger { display: flex; }
+  .rtmy-nav-right { gap: 0.6rem; }
+  .rtmy-nav-right .rtmy-btn-book { padding: 0.6rem 1rem; font-size: 0.85rem; }
+}
+@media (min-width: 901px) {
+  .rtmy-mobile-menu { display: none; }
+}
+.rtmy-btn-book {
+  background: var(--rtmy-burdeos);
+  color: var(--rtmy-white);
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  transition: background 0.2s ease, transform 0.15s ease;
+  display: inline-block;
+}
+.rtmy-btn-book:hover { background: var(--rtmy-burdeos-hover); }
+.rtmy-btn-book:active { transform: scale(0.98); }
+
+/* Rating chip hero */
+.rtmy-hero-rating {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  margin-top: 1.5rem;
+  padding: 0.65rem 1.1rem;
+  background: rgba(36,21,18,0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.28);
+  border-radius: 999px;
+  color: var(--rtmy-white);
+  font-size: 0.85rem;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.5);
+  transition: background 0.15s;
+}
+.rtmy-hero-rating:hover { background: rgba(36,21,18,0.75); }
+.rtmy-hero-rating .rtmy-stars { letter-spacing: 0.1em; color: #ffd85c; text-shadow: 0 1px 4px rgba(0,0,0,0.6); }
+.rtmy-hero-rating strong { font-weight: 700; }
+.rtmy-hero-rating .rtmy-link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; opacity: 0.9; }
+
+/* ============ HERO ============ */
+.rtmy-hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex; align-items: flex-end;
+  overflow: hidden;
+  background: var(--rtmy-ink-900);
+}
+.rtmy-hero-video, .rtmy-hero-media {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+}
+.rtmy-hero-video {
+  object-fit: cover;
+  z-index: 0;
+}
+.rtmy-hero-media {
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+.rtmy-hero-video + .rtmy-hero-media { display: none; }
+@media (max-width: 767px) {
+  .rtmy-hero-video { display: none; }
+  .rtmy-hero-video + .rtmy-hero-media { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-hero-video { display: none; }
+  .rtmy-hero-video + .rtmy-hero-media { display: block; }
+}
+.rtmy-hero::after {
+  content: '';
+  position: absolute; inset: 0; z-index: 1;
+  background:
+    linear-gradient(180deg,
+      rgba(36,21,18,0.55) 0%,
+      rgba(36,21,18,0.25) 30%,
+      rgba(36,21,18,0.55) 55%,
+      rgba(36,21,18,0.92) 100%),
+    linear-gradient(90deg,
+      rgba(36,21,18,0.35) 0%,
+      rgba(36,21,18,0) 55%);
+  pointer-events: none;
+}
+.rtmy-hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--rtmy-white);
+  padding: 3rem 1.5rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+.rtmy-hero-eyebrow {
+  color: var(--rtmy-cream-100);
+  opacity: 0.9;
+  margin-bottom: 1rem;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+}
+.rtmy-hero h1 {
+  color: var(--rtmy-white);
+  margin-bottom: 1.25rem;
+  max-width: 15ch;
+  text-shadow: 0 3px 24px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.4);
+}
+.rtmy-hero-sub {
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  font-weight: 400;
+  color: var(--rtmy-white);
+  max-width: 44ch;
+  margin-bottom: 2.5rem;
+  line-height: 1.5;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.7), 0 1px 3px rgba(0,0,0,0.5);
+}
+.rtmy-hero-facts {
+  display: flex; flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+.rtmy-fact-chip {
+  background: rgba(36,21,18,0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.28);
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--rtmy-white);
+}
+.rtmy-hero .rtmy-btn-book {
+  padding: 1.05rem 2rem;
+  font-size: 1rem;
+  box-shadow: 0 6px 20px -4px rgba(116, 28, 28, 0.5);
+}
+
+/* ============ INTRO ============ */
+.rtmy-intro {
+  padding: 5rem 1.5rem 3rem;
+  text-align: center;
+  max-width: 850px; margin: 0 auto;
+}
+.rtmy-intro p {
+  font-family: var(--rtmy-font-display);
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  line-height: 1.1;
+  color: var(--rtmy-burdeos);
+  text-transform: uppercase;
+}
+.rtmy-intro .rtmy-paren {
+  font-family: var(--rtmy-font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--rtmy-ink-500);
+  text-transform: none;
+  display: block;
+  margin-top: 1.5rem;
+  line-height: 1.5;
+}
+
+/* ============ MOMENTO (SECCIÓN NARRATIVA) ============ */
+.rtmy-momento {
+  padding: 4rem 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.rtmy-momento-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .rtmy-momento-inner { grid-template-columns: 1fr 1fr; gap: 5rem; }
+  .rtmy-momento-inner.rtmy-reverse { direction: rtl; }
+  .rtmy-momento-inner.rtmy-reverse > * { direction: ltr; }
+}
+.rtmy-momento-text {
+  padding: 1rem 0;
+}
+.rtmy-momento-num {
+  font-family: var(--rtmy-font-display);
+  font-size: 4.5rem;
+  color: var(--rtmy-cream-200);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.rtmy-momento h2,
+.rtmy-momento h3 {
+  color: var(--rtmy-burdeos);
+  margin-bottom: 1.5rem;
+}
+.rtmy-pasos-h2 {
+  color: var(--rtmy-burdeos);
+  max-width: 900px;
+  margin: 0 auto 1.5rem;
+  padding: 0 1.5rem;
+}
+.rtmy-momento p.rtmy-body {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--rtmy-ink-700);
+  margin-bottom: 1.5rem;
+  max-width: 42ch;
+}
+.rtmy-al-margen {
+  font-family: var(--rtmy-font-body);
+  font-size: 0.85rem;
+  color: var(--rtmy-ink-500);
+  border-left: 2px solid var(--rtmy-burdeos);
+  padding: 0.35rem 0 0.35rem 1rem;
+  margin-top: 2rem;
+  font-style: italic;
+  max-width: 38ch;
+}
+.rtmy-al-margen strong {
+  font-style: normal;
+  color: var(--rtmy-burdeos);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--rtmy-font-body);
+}
+.rtmy-momento-media {
+  position: relative;
+}
+.rtmy-momento-media img.rtmy-foto {
+  border-radius: 4px;
+  box-shadow: var(--rtmy-shadow-warm);
+  width: 100%;
+}
+.rtmy-momento-media .rtmy-ilus {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  z-index: 3;
+  filter: drop-shadow(var(--rtmy-shadow-sticker));
+}
+.rtmy-momento-media .rtmy-ilus.rtmy-top-left { top: -30px; left: -30px; transform: rotate(-8deg); }
+.rtmy-momento-media .rtmy-ilus.rtmy-top-right { top: -30px; right: -20px; transform: rotate(12deg); }
+.rtmy-momento-media .rtmy-ilus.rtmy-bottom-right { bottom: -30px; right: -30px; transform: rotate(6deg); }
+.rtmy-momento-media .rtmy-ilus.rtmy-bottom-left { bottom: -30px; left: -20px; transform: rotate(-10deg); }
+@media (max-width: 899px) {
+  .rtmy-momento-media .rtmy-ilus { width: 80px; height: 80px; }
+  .rtmy-momento-media .rtmy-ilus.rtmy-top-left { top: -20px; left: -10px; }
+  .rtmy-momento-media .rtmy-ilus.rtmy-top-right { top: -20px; right: -10px; }
+  .rtmy-momento-media .rtmy-ilus.rtmy-bottom-right { bottom: -20px; right: -10px; }
+  .rtmy-momento-media .rtmy-ilus.rtmy-bottom-left { bottom: -20px; left: -10px; }
+}
+
+/* Reseña intercalada (componente reutilizable, no usado en esta página) */
+.rtmy-review {
+  margin-top: 2.5rem;
+  padding: 1.5rem 0 1.5rem 1.5rem;
+  border-left: 3px solid var(--rtmy-burdeos);
+  max-width: 44ch;
+}
+.rtmy-review .rtmy-stars {
+  color: var(--rtmy-burdeos);
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.5rem;
+}
+.rtmy-review q {
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--rtmy-ink-700);
+  quotes: '"' '"';
+  display: block;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+.rtmy-review .rtmy-who {
+  font-size: 0.8rem;
+  color: var(--rtmy-ink-500);
+  letter-spacing: 0.02em;
+}
+
+/* ============ MOMENTO FUEGO (efecto calor) ============ */
+.rtmy-momento.rtmy-fuego { background: var(--rtmy-cream-100); max-width: 100%; padding: 5rem 1.5rem; }
+.rtmy-momento.rtmy-fuego .rtmy-momento-inner { max-width: 1400px; margin: 0 auto; }
+.rtmy-momento.rtmy-fuego .rtmy-momento-num { color: rgba(116, 28, 28, 0.15); }
+.rtmy-foto-fuego {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  box-shadow: var(--rtmy-shadow-warm);
+  isolation: isolate;
+}
+.rtmy-foto-fuego img { display: block; width: 100%; }
+.rtmy-foto-fuego::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center 65%, rgba(255, 130, 40, 0.22) 0%, transparent 55%);
+  z-index: 2;
+  animation: rtmy-calor-pulse 4s ease-in-out infinite;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+}
+.rtmy-foto-fuego::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(116, 28, 28, 0.12) 100%);
+  z-index: 3;
+  pointer-events: none;
+  animation: rtmy-calor-shimmer 5s ease-in-out infinite;
+}
+@keyframes rtmy-calor-pulse {
+  0%, 100% { opacity: 0.75; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+@keyframes rtmy-calor-shimmer {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 0.9; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-foto-fuego::before, .rtmy-foto-fuego::after { animation: none; }
+}
+
+/* ============ DATOS DE PRECIO (componente "a la mesa") ============ */
+.rtmy-mesa-datos {
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 8px;
+  padding: 1.75rem 1.5rem;
+  margin-top: 2rem;
+  max-width: 44ch;
+}
+.rtmy-mesa-datos .rtmy-precio {
+  font-family: var(--rtmy-font-display);
+  font-size: 3rem;
+  color: var(--rtmy-burdeos);
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+.rtmy-mesa-datos .rtmy-precio small {
+  font-family: var(--rtmy-font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--rtmy-ink-500);
+  text-transform: none;
+  letter-spacing: 0;
+  display: inline-block;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+.rtmy-mesa-datos .rtmy-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--rtmy-burdeos);
+  text-transform: uppercase;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+.rtmy-mesa-datos ul.rtmy-incluye {
+  list-style: none;
+  font-size: 0.92rem;
+  color: var(--rtmy-ink-700);
+}
+.rtmy-mesa-datos ul.rtmy-incluye li {
+  padding: 0.35rem 0 0.35rem 1.25rem;
+  position: relative;
+  line-height: 1.4;
+}
+.rtmy-mesa-datos ul.rtmy-incluye li::before {
+  content: '·';
+  position: absolute;
+  left: 0.35rem;
+  color: var(--rtmy-burdeos);
+  font-weight: 700;
+  font-size: 1.3rem;
+  line-height: 1;
+  top: 0.3rem;
+}
+
+/* ============ SECCIÓN RESEÑAS DESTACADAS ============ */
+.rtmy-resenas {
+  background: var(--rtmy-cream-100);
+  padding: 5rem 1.5rem;
+}
+.rtmy-resenas-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+.rtmy-resenas-header {
+  margin-bottom: 3rem;
+}
+.rtmy-resenas-header .rtmy-rating-big {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+  font-family: var(--rtmy-font-display);
+}
+.rtmy-resenas-header .rtmy-rating-big .rtmy-num {
+  font-size: clamp(2.25rem, 8vw, 3.5rem);
+  color: var(--rtmy-burdeos);
+  line-height: 1;
+}
+.rtmy-resenas-header .rtmy-rating-big .rtmy-stars {
+  color: var(--rtmy-burdeos);
+  font-size: clamp(1.05rem, 3.5vw, 1.5rem);
+  letter-spacing: 0.15em;
+  line-height: 1;
+}
+.rtmy-resenas-header .rtmy-rating-big .rtmy-count {
+  font-family: var(--rtmy-font-body);
+  font-size: clamp(0.8rem, 2.2vw, 0.95rem);
+  color: var(--rtmy-ink-500);
+  font-weight: 500;
+  text-transform: none;
+}
+.rtmy-resenas-header h2 {
+  color: var(--rtmy-burdeos);
+  max-width: 22ch;
+  margin: 0 auto;
+}
+.rtmy-resenas-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  text-align: left;
+  margin-bottom: 3rem;
+}
+@media (min-width: 900px) {
+  .rtmy-resenas-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+}
+.rtmy-resena-card {
+  background: var(--rtmy-white);
+  border-radius: 8px;
+  padding: 1.75rem 1.5rem;
+  border: 1px solid var(--rtmy-cream-200);
+  display: flex; flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.rtmy-resena-card:hover { transform: translateY(-3px); box-shadow: var(--rtmy-shadow-warm); }
+.rtmy-resena-card .rtmy-stars-row {
+  color: var(--rtmy-burdeos);
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+.rtmy-resena-card q {
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--rtmy-ink-900);
+  quotes: '"' '"';
+  display: block;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+  font-style: italic;
+}
+.rtmy-resena-card .rtmy-who {
+  font-size: 0.82rem;
+  color: var(--rtmy-ink-500);
+  letter-spacing: 0.02em;
+  border-top: 1px solid var(--rtmy-cream-200);
+  padding-top: 0.85rem;
+}
+.rtmy-resena-card .rtmy-who strong { color: var(--rtmy-ink-700); font-weight: 600; }
+.rtmy-btn-outline {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.9rem 1.75rem;
+  background: transparent;
+  color: var(--rtmy-burdeos);
+  border: 1.5px solid var(--rtmy-burdeos);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.15s, color 0.15s;
+}
+.rtmy-btn-outline:hover { background: var(--rtmy-burdeos); color: var(--rtmy-white); }
+.rtmy-btn-outline .rtmy-arrow { display: inline-block; transition: transform 0.15s; }
+.rtmy-btn-outline:hover .rtmy-arrow { transform: translateX(3px); }
+
+/* ============ PARA QUIÉN / WHO IT'S FOR ============ */
+.rtmy-para-quien {
+  padding: 6rem 1.5rem;
+  background: var(--rtmy-burdeos);
+  color: var(--rtmy-cream-100);
+  text-align: center;
+}
+.rtmy-para-quien h2 {
+  color: var(--rtmy-white);
+  margin-bottom: 2rem;
+}
+.rtmy-para-quien p {
+  max-width: 60ch;
+  margin: 0 auto;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.9);
+}
+.rtmy-para-quien p + p { margin-top: 1.5rem; }
+.rtmy-para-quien a {
+  color: var(--rtmy-cream-100);
+  text-decoration: underline;
+}
+.rtmy-para-quien a:hover { color: var(--rtmy-white); }
+
+/* ============ SEO COPY BLOCK — generic light section for narrative
+   SEO paragraphs (added 2026-07-26, paella workshop EN reoptimization) ============ */
+.rtmy-seo-block {
+  padding: 4.5rem 1.5rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.rtmy-seo-block h2 {
+  color: var(--rtmy-burdeos);
+  margin-bottom: 1.5rem;
+}
+.rtmy-seo-block p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--rtmy-ink-700);
+  margin-bottom: 1.25rem;
+}
+.rtmy-seo-block p:last-child { margin-bottom: 0; }
+.rtmy-seo-block a { color: var(--rtmy-burdeos); font-weight: 600; text-decoration: underline; }
+.rtmy-seo-block a:hover { color: var(--rtmy-ink-900); }
+
+/* ============ FAQ ============ */
+.rtmy-faq-section {
+  padding: 5rem 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.rtmy-faq-section h2 {
+  color: var(--rtmy-burdeos);
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.rtmy-faq-item {
+  border-bottom: 1px solid var(--rtmy-cream-200);
+}
+.rtmy-faq-item summary {
+  padding: 1.5rem 0.5rem 1.5rem 0;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--rtmy-ink-900);
+  cursor: pointer;
+  list-style: none;
+  display: flex; justify-content: space-between; align-items: center;
+  transition: color 0.2s;
+}
+.rtmy-faq-item summary::-webkit-details-marker { display: none; }
+.rtmy-faq-item summary::after {
+  content: '+';
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: 1.5rem;
+  transition: transform 0.2s;
+  line-height: 1;
+}
+.rtmy-faq-item[open] summary::after { transform: rotate(45deg); }
+.rtmy-faq-item summary:hover { color: var(--rtmy-burdeos); }
+.rtmy-faq-item .rtmy-answer {
+  padding: 0 0.5rem 1.5rem 0;
+  color: var(--rtmy-ink-700);
+  line-height: 1.65;
+  font-size: 0.98rem;
+}
+.rtmy-faq-item[open] > .rtmy-answer {
+  animation: rtmy-faq-open 380ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+@keyframes rtmy-faq-open {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-faq-item[open] > .rtmy-answer { animation: none; }
+}
+.rtmy-faq-map-btn {
+  display: inline-block;
+  margin-top: 0.6rem;
+  color: var(--rtmy-burdeos);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--rtmy-burdeos);
+}
+.rtmy-faq-map-btn:hover { opacity: 0.75; }
+
+/* ============ INFO PRÁCTICA ============ */
+.rtmy-info-practica {
+  background: var(--rtmy-cream-100);
+  padding: 5rem 1.5rem;
+}
+.rtmy-info-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 700px) {
+  .rtmy-info-inner { grid-template-columns: repeat(3, 1fr); }
+}
+.rtmy-info-block h3 {
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: 1.35rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+.rtmy-info-block p, .rtmy-info-block li {
+  color: var(--rtmy-ink-700);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+.rtmy-info-block ul { list-style: none; }
+.rtmy-info-block li { padding: 0.25rem 0; }
+
+/* ============ CTA FINAL (componente reutilizable) ============ */
+.rtmy-cta-final {
+  text-align: center;
+  padding: 6rem 1.5rem;
+  background: var(--rtmy-cream-000);
+}
+.rtmy-cta-final h2 {
+  color: var(--rtmy-burdeos);
+  margin-bottom: 1.5rem;
+  max-width: 18ch;
+  margin-left: auto; margin-right: auto;
+}
+.rtmy-cta-final p {
+  font-size: 1.1rem;
+  color: var(--rtmy-ink-500);
+  max-width: 40ch;
+  margin: 0 auto 2.5rem;
+}
+.rtmy-cta-final .rtmy-btn-book {
+  padding: 1.25rem 2.5rem;
+  font-size: 1.1rem;
+  box-shadow: 0 6px 20px -4px rgba(116, 28, 28, 0.4);
+}
+
+/* ============ RESERVA (Acuity Scheduling) ============ */
+.rtmy-reserva {
+  background: var(--rtmy-cream-000);
+  padding: 5rem 1.5rem 6rem;
+  border-top: 1px solid var(--rtmy-cream-200);
+}
+.rtmy-reserva-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.rtmy-reserva-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.rtmy-reserva-header h2 {
+  color: var(--rtmy-burdeos);
+  margin-bottom: 1rem;
+  max-width: 18ch;
+  margin-left: auto; margin-right: auto;
+}
+.rtmy-reserva-header p {
+  color: var(--rtmy-ink-500);
+  font-size: 1.05rem;
+  max-width: 45ch;
+  margin: 0 auto;
+}
+.rtmy-reserva-widget {
+  background: var(--rtmy-white);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 800px;
+  box-shadow: var(--rtmy-shadow-warm);
+  overflow: hidden;
+}
+.rtmy-reserva-widget iframe {
+  width: 100%;
+  min-height: 780px;
+  border: 0;
+  display: block;
+}
+.rtmy-reserva-placeholder {
+  min-height: 400px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 3rem 2rem;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--rtmy-cream-100),
+    var(--rtmy-cream-100) 12px,
+    var(--rtmy-cream-000) 12px,
+    var(--rtmy-cream-000) 24px
+  );
+  border-radius: 8px;
+  border: 2px dashed var(--rtmy-cream-200);
+}
+.rtmy-reserva-placeholder h3 {
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.03em;
+}
+.rtmy-reserva-placeholder p {
+  color: var(--rtmy-ink-500);
+  font-family: 'Poppins', monospace;
+  font-size: 0.9rem;
+  max-width: 55ch;
+  line-height: 1.6;
+}
+.rtmy-reserva-placeholder code {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  background: var(--rtmy-cream-200);
+  border-radius: 4px;
+  color: var(--rtmy-burdeos);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.82rem;
+  margin: 0 0.15rem;
+}
+
+/* ============ ANIMACIONES SUTILES ============ */
+/* [1] Entrada de secciones al hacer scroll (reiniciable) */
+.rtmy-momento-inner,
+.rtmy-resenas-inner,
+.rtmy-para-quien > div,
+.rtmy-reserva-inner,
+.rtmy-carta-inner,
+.rtmy-seo-block {
+  opacity: 0;
+  transform: translateY(28px);
+  will-change: transform, opacity;
+}
+.rtmy-momento-inner.rtmy-in-view,
+.rtmy-resenas-inner.rtmy-in-view,
+.rtmy-para-quien > div.rtmy-in-view,
+.rtmy-reserva-inner.rtmy-in-view,
+.rtmy-carta-inner.rtmy-in-view,
+.rtmy-seo-block.rtmy-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 780ms cubic-bezier(0.23, 1, 0.32, 1),
+              transform 780ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* [2] Ilustraciones-pegatina: entrada con pop y rotación */
+.rtmy-momento-media .rtmy-ilus {
+  opacity: 0;
+  transform: scale(0.55) rotate(0deg);
+}
+.rtmy-momento-inner.rtmy-in-view .rtmy-ilus {
+  opacity: 1;
+  transition: opacity 700ms ease-out 320ms,
+              transform 900ms cubic-bezier(0.34, 1.56, 0.64, 1) 320ms;
+}
+.rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-top-left    { transform: scale(1) rotate(-8deg); }
+.rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-top-right   { transform: scale(1) rotate(12deg); }
+.rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-bottom-right{ transform: scale(1) rotate(6deg); }
+.rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-bottom-left { transform: scale(1) rotate(-10deg); }
+
+/* [3] Hero: entrada escalonada al cargar (una vez por sesión) */
+.rtmy-hero h1,
+.rtmy-hero-sub,
+.rtmy-hero-facts,
+.rtmy-hero-ctas,
+.rtmy-hero-rating {
+  opacity: 0;
+  transform: translateY(18px);
+}
+.rtmy-hero.rtmy-hero-ready h1            { transition: opacity 640ms cubic-bezier(0.23, 1, 0.32, 1) 60ms,  transform 640ms cubic-bezier(0.23, 1, 0.32, 1) 60ms; }
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-sub    { transition: opacity 640ms cubic-bezier(0.23, 1, 0.32, 1) 180ms, transform 640ms cubic-bezier(0.23, 1, 0.32, 1) 180ms; }
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-facts  { transition: opacity 640ms cubic-bezier(0.23, 1, 0.32, 1) 280ms, transform 640ms cubic-bezier(0.23, 1, 0.32, 1) 280ms; }
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-ctas   { transition: opacity 640ms cubic-bezier(0.23, 1, 0.32, 1) 360ms, transform 640ms cubic-bezier(0.23, 1, 0.32, 1) 360ms; }
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-rating { transition: opacity 640ms cubic-bezier(0.23, 1, 0.32, 1) 440ms, transform 640ms cubic-bezier(0.23, 1, 0.32, 1) 440ms; }
+.rtmy-hero.rtmy-hero-ready h1,
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-sub,
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-facts,
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-ctas,
+.rtmy-hero.rtmy-hero-ready .rtmy-hero-rating {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* [4] Hero: zoom lento en el fondo (vídeo o imagen poster) */
+.rtmy-hero-video, .rtmy-hero-media {
+  animation: rtmy-hero-zoom 22s ease-in-out infinite alternate;
+}
+@keyframes rtmy-hero-zoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.06); }
+}
+
+/* [5] Rail de progreso de lectura — barra fija que avanza con el scroll */
+#rtmyProgressRail {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: var(--rtmy-burdeos-800);
+  z-index: 999;
+  transition: width 80ms linear;
+  pointer-events: none;
+}
+
+/* [6] Reseñas: entrada escalonada por tarjeta (reutiliza .rtmy-in-view del bloque padre) */
+.rtmy-resena-card {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.rtmy-resenas-inner.rtmy-in-view .rtmy-resena-card {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 620ms cubic-bezier(0.23, 1, 0.32, 1),
+              transform 620ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.rtmy-resenas-inner.rtmy-in-view .rtmy-resena-card:nth-child(1) { transition-delay: 0ms; }
+.rtmy-resenas-inner.rtmy-in-view .rtmy-resena-card:nth-child(2) { transition-delay: 90ms; }
+.rtmy-resenas-inner.rtmy-in-view .rtmy-resena-card:nth-child(3) { transition-delay: 180ms; }
+
+/* [7] CTA principal del hero: leve atracción al cursor — solo desktop con puntero fino */
+@media (hover: hover) and (pointer: fine) {
+  .rtmy-hero .rtmy-btn-book { transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1), background 0.15s; }
+}
+
+/* Reducción de movimiento: aplicar siempre estados finales, sin transición */
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-momento-inner,
+  .rtmy-resenas-inner,
+  .rtmy-para-quien > div,
+  .rtmy-reserva-inner,
+  .rtmy-carta-inner,
+  .rtmy-momento-media .rtmy-ilus,
+  .rtmy-hero h1,
+  .rtmy-hero-sub,
+  .rtmy-hero-facts,
+  .rtmy-hero-ctas,
+  .rtmy-hero-rating,
+  .rtmy-resena-card {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-top-left    { transform: rotate(-8deg) !important; }
+  .rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-top-right   { transform: rotate(12deg) !important; }
+  .rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-bottom-right{ transform: rotate(6deg) !important; }
+  .rtmy-momento-inner.rtmy-in-view .rtmy-ilus.rtmy-bottom-left { transform: rotate(-10deg) !important; }
+  .rtmy-hero-video, .rtmy-hero-media { animation: none !important; }
+  #rtmyProgressRail { transition: none !important; }
+}
+
+/* ============ FOOTER ============ */
+footer.rtmy-pie {
+  background: var(--rtmy-ink-900);
+  color: rgba(246, 239, 223, 0.7);
+  padding: 4rem 1.5rem 1.5rem;
+  font-size: 0.9rem;
+}
+.rtmy-pie-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(246, 239, 223, 0.12);
+}
+@media (min-width: 700px) {
+  .rtmy-pie-inner { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 3rem; }
+}
+.rtmy-pie-col h4 {
+  font-family: var(--rtmy-font-display);
+  font-size: 1.05rem;
+  color: var(--rtmy-cream-100);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+  font-weight: 400;
+}
+.rtmy-pie-col ul { list-style: none; padding: 0; margin: 0; }
+.rtmy-pie-col li { padding: 0.3rem 0; }
+.rtmy-pie-col a {
+  color: rgba(246, 239, 223, 0.7);
+  transition: color 0.15s;
+}
+.rtmy-pie-col a:hover { color: var(--rtmy-cream-100); }
+.rtmy-pie-col p { line-height: 1.6; }
+.rtmy-pie-brand .rtmy-brand-mark {
+  display: flex; align-items: center; gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.rtmy-pie-brand .rtmy-brand-mark img {
+  width: 42px; height: 42px;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+}
+.rtmy-pie-brand .rtmy-brand-line {
+  font-family: var(--rtmy-font-display);
+  font-size: 1.2rem;
+  color: var(--rtmy-cream-100);
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.rtmy-pie-brand p { max-width: 32ch; }
+
+.rtmy-pie-bottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
+  font-size: 0.78rem;
+  color: rgba(246, 239, 223, 0.5);
+}
+.rtmy-pie-bottom a { color: rgba(246, 239, 223, 0.65); text-decoration: underline; }
+.rtmy-pie-bottom a:hover { color: var(--rtmy-cream-100); }
+
+/* ============ STICKY MOBILE CTA ============ */
+.rtmy-mobile-cta {
+  position: fixed;
+  bottom: 1rem; left: 1rem; right: 1rem;
+  z-index: 30;
+  display: none;
+}
+@media (max-width: 700px) {
+  .rtmy-mobile-cta {
+    display: flex;
+    justify-content: center;
+  }
+  .rtmy-mobile-cta .rtmy-btn-book {
+    width: 100%;
+    padding: 1.1rem;
+    font-size: 1rem;
+    box-shadow: 0 8px 24px -6px rgba(116, 28, 28, 0.5);
+  }
+  nav.rtmy-nav .rtmy-btn-book { display: none; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   HOME — componentes propios de la página de inicio
+   Añadido julio 2026. El resto del archivo no ha cambiado.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ---- Hero: dos CTAs ---- */
+.rtmy-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+.rtmy-btn-ghost {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  color: var(--rtmy-white);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(36, 21, 18, 0.35);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+.rtmy-btn-ghost:hover {
+  background: rgba(36, 21, 18, 0.6);
+  border-color: rgba(255, 255, 255, 0.85);
+}
+.rtmy-btn-ghost:active { transform: scale(0.98); }
+
+/* ---- Ilustración-pegatina suelta (marcador de sección) ----
+   Las ilustraciones dibujadas a mano hacen de marcador tipo "pegatina de
+   receta". Sin animación propia: el presupuesto de movimiento de la página
+   ya está gastado en las entradas de sección. Se ocultan en móvil. */
+.rtmy-ilus-suelta {
+  position: absolute;
+  width: 110px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+@media (max-width: 900px) {
+  .rtmy-ilus-suelta { display: none; }
+}
+
+/* ---- Los 4 pasos ---- */
+.rtmy-pasos {
+  position: relative;
+  padding: 5rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.rtmy-pasos .rtmy-ilus-suelta {
+  top: 1.5rem;
+  right: 0.5rem;
+  transform: rotate(11deg);
+}
+.rtmy-pasos-header {
+  text-align: center;
+  max-width: 60ch;
+  margin: 0 auto 3rem;
+}
+.rtmy-pasos-header h2 { color: var(--rtmy-burdeos); }
+.rtmy-pasos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.rtmy-paso {
+  position: relative;
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 14px;
+  padding: 2rem 1.5rem 1.75rem;
+  box-shadow: 0 2px 0 rgba(36, 21, 18, 0.06);
+}
+.rtmy-paso .rtmy-paso-num {
+  display: inline-block;
+  font-family: var(--rtmy-font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  color: var(--rtmy-burdeos);
+  opacity: 0.55;
+  margin-bottom: 0.75rem;
+}
+.rtmy-paso h3 {
+  font-family: var(--rtmy-font-display);
+  text-transform: uppercase;
+  font-size: 1.15rem;
+  line-height: 1.15;
+  color: var(--rtmy-burdeos);
+  margin-bottom: 0.75rem;
+}
+.rtmy-paso p {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--rtmy-ink-700);
+}
+.rtmy-pasos-cta { text-align: center; margin-top: 2.5rem; }
+
+/* ---- Los tres caminos ---- */
+.rtmy-caminos {
+  padding: 5rem 1.5rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.rtmy-caminos-header { text-align: center; margin-bottom: 3rem; }
+.rtmy-caminos-header h2 { color: var(--rtmy-burdeos); }
+.rtmy-caminos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+.rtmy-camino {
+  display: flex;
+  flex-direction: column;
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.25s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.25s ease;
+}
+.rtmy-camino:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(36, 21, 18, 0.14);
+}
+.rtmy-camino img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+.rtmy-camino-body {
+  padding: 1.75rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.rtmy-camino h3 {
+  font-family: var(--rtmy-font-display);
+  text-transform: uppercase;
+  font-size: 1.3rem;
+  line-height: 1.1;
+  color: var(--rtmy-burdeos);
+  margin-bottom: 0.75rem;
+}
+.rtmy-camino p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--rtmy-ink-700);
+  margin-bottom: 1rem;
+}
+.rtmy-camino-dato {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--rtmy-ink-500);
+  padding-top: 1rem;
+  margin-top: auto;
+  border-top: 1px solid var(--rtmy-cream-200);
+  margin-bottom: 1.1rem;
+}
+.rtmy-camino .rtmy-btn-book { align-self: flex-start; }
+
+/* ---- Pegatina en la sección de FAQ ---- */
+.rtmy-faq-section { position: relative; }
+.rtmy-faq-section .rtmy-ilus-suelta {
+  top: 2.5rem;
+  right: -3.5rem;
+  transform: rotate(-9deg);
+  width: 95px;
+}
+
+/* ---- Ubicación ---- */
+.rtmy-ubicacion {
+  padding: 5rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.rtmy-ubicacion-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.rtmy-ubicacion h2 { color: var(--rtmy-burdeos); margin-bottom: 1.25rem; }
+.rtmy-ubicacion p.rtmy-body {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--rtmy-ink-700);
+  max-width: 46ch;
+  margin-bottom: 2rem;
+}
+.rtmy-ubicacion img {
+  width: 100%;
+  border-radius: 16px;
+  display: block;
+}
+.rtmy-datos-lista { list-style: none; padding: 0; margin: 0 0 2rem; }
+.rtmy-datos-lista li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rtmy-cream-200);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.rtmy-datos-lista li strong {
+  flex: 0 0 8.5rem;
+  color: var(--rtmy-burdeos);
+  font-weight: 600;
+}
+.rtmy-datos-lista li span { color: var(--rtmy-ink-700); }
+
+/* ---- Animaciones de entrada de las secciones nuevas ---- */
+.rtmy-pasos-grid,
+.rtmy-caminos-grid,
+.rtmy-ubicacion-inner {
+  opacity: 0;
+  transform: translateY(28px);
+  will-change: transform, opacity;
+}
+.rtmy-pasos-grid.rtmy-in-view,
+.rtmy-caminos-grid.rtmy-in-view,
+.rtmy-ubicacion-inner.rtmy-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 780ms cubic-bezier(0.23, 1, 0.32, 1),
+              transform 780ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-pasos-grid,
+  .rtmy-caminos-grid,
+  .rtmy-ubicacion-inner {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .rtmy-camino:hover { transform: none; }
+}
+
+/* ---- Escritorio ---- */
+@media (min-width: 900px) {
+  .rtmy-ubicacion-inner { grid-template-columns: 1.05fr 0.95fr; gap: 4rem; }
+  .rtmy-pasos-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   TEAM BUILDING — componentes propios de la página de team building
+   Añadido julio 2026. El resto del archivo no ha cambiado.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ---- Empresas que confían (logo wall) ---- */
+.rtmy-trust-logos {
+  background: var(--rtmy-cream-100);
+  padding: 2.75rem 1.5rem;
+}
+.rtmy-trust-logos__label {
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rtmy-ink-500);
+  margin-bottom: 2rem;
+}
+.rtmy-trust-logos__grid {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1140px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem 2rem;
+}
+.rtmy-trust-logos__grid img {
+  height: 40px;
+  max-width: 140px;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+@media (min-width: 768px) {
+  .rtmy-trust-logos { padding: 3.5rem 2rem; }
+  .rtmy-trust-logos__grid { gap: 2rem 3rem; }
+  .rtmy-trust-logos__grid img { height: 52px; max-width: 160px; }
+}
+.rtmy-trust-logos__grid img:hover,
+.rtmy-trust-logos__grid img:focus-visible {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-trust-logos__grid img { transition: none; }
+}
+
+/* ---- Tres formatos ---- */
+.rtmy-formatos {
+  padding: 5rem 1.5rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.rtmy-formatos-header { text-align: center; max-width: 60ch; margin: 0 auto 3rem; }
+.rtmy-formatos-header h2 { color: var(--rtmy-burdeos); margin-bottom: 1rem; }
+.rtmy-formatos-header p { color: var(--rtmy-ink-500); font-size: 1.05rem; line-height: 1.6; }
+.rtmy-formatos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.rtmy-formato-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.25s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.25s ease;
+}
+.rtmy-formato-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(36, 21, 18, 0.14); }
+.rtmy-formato-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.rtmy-formato-body { padding: 1.75rem 1.5rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+.rtmy-formato-card h3 {
+  font-family: var(--rtmy-font-display);
+  text-transform: uppercase;
+  font-size: 1.3rem;
+  line-height: 1.1;
+  color: var(--rtmy-burdeos);
+  margin-bottom: 0.35rem;
+}
+.rtmy-formato-tagline { font-size: 0.95rem; font-style: italic; color: var(--rtmy-ink-500); margin-bottom: 0.85rem; }
+.rtmy-formato-mood {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rtmy-burdeos);
+  opacity: 0.7;
+  margin-bottom: 1.25rem;
+}
+.rtmy-formato-card p.rtmy-body { font-size: 0.98rem; line-height: 1.6; color: var(--rtmy-ink-700); margin-bottom: 1.25rem; max-width: none; }
+.rtmy-formato-card .rtmy-camino-dato { margin-bottom: 1.25rem; }
+.rtmy-formato-card .rtmy-mesa-datos { margin-top: auto; max-width: none; }
+
+/* ---- Cómo funciona: 5 pasos (variante de .rtmy-pasos-grid a 4 columnas) ---- */
+@media (min-width: 900px) {
+  .rtmy-pasos-grid.rtmy-pasos-5 { grid-template-columns: repeat(5, 1fr); }
+}
+
+/* ---- Formulario de solicitud (variante de .rtmy-reserva sin widget de Acuity) ---- */
+.rtmy-form-nativo {
+  min-height: 320px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 3rem 2rem;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--rtmy-cream-100),
+    var(--rtmy-cream-100) 12px,
+    var(--rtmy-cream-000) 12px,
+    var(--rtmy-cream-000) 24px
+  );
+  border-radius: 8px;
+  border: 2px dashed var(--rtmy-cream-200);
+}
+.rtmy-form-nativo h3 {
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.03em;
+}
+.rtmy-form-nativo p {
+  color: var(--rtmy-ink-500);
+  font-size: 0.9rem;
+  max-width: 55ch;
+  line-height: 1.6;
+}
+
+/* ---- Animaciones de entrada ---- */
+.rtmy-formatos-grid,
+.rtmy-trust-logos__grid {
+  opacity: 0;
+  transform: translateY(28px);
+  will-change: transform, opacity;
+}
+.rtmy-formatos-grid.rtmy-in-view,
+.rtmy-trust-logos__grid.rtmy-in-view {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 780ms cubic-bezier(0.23, 1, 0.32, 1),
+              transform 780ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .rtmy-formatos-grid, .rtmy-trust-logos__grid { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .rtmy-formato-card:hover { transform: none; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   PÁGINAS LEGALES — aviso legal, privacidad, cookies, condiciones
+   Añadido julio 2026. El resto del archivo no ha cambiado.
+   Sin hero de vídeo ni animaciones de scroll: es un documento que se
+   lee, no una página de conversión — carga simple y directa.
+   ══════════════════════════════════════════════════════════════════ */
+
+.rtmy-legal-hero {
+  padding: 7rem 1.5rem 2.5rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.rtmy-legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--rtmy-ink-500);
+  margin-bottom: 2rem;
+  transition: color 0.15s;
+}
+.rtmy-legal-back:hover { color: var(--rtmy-burdeos); }
+.rtmy-legal-hero h1.rtmy-display {
+  color: var(--rtmy-burdeos);
+  font-size: clamp(2.25rem, 6vw, 3.25rem);
+  margin-bottom: 0.9rem;
+}
+.rtmy-legal-updated {
+  font-size: 0.85rem;
+  color: var(--rtmy-ink-500);
+}
+
+.rtmy-legal-content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.5rem 6rem;
+}
+.rtmy-legal-content > p {
+  color: var(--rtmy-ink-700);
+  line-height: 1.7;
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+}
+.rtmy-legal-titular {
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 12px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+.rtmy-legal-titular dl {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) 1fr;
+  gap: 0.6rem 1.25rem;
+  margin: 0;
+}
+.rtmy-legal-titular dt {
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--rtmy-burdeos);
+}
+.rtmy-legal-titular dd {
+  margin: 0;
+  color: var(--rtmy-ink-700);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.rtmy-legal-titular dd a { color: var(--rtmy-ink-700); text-decoration: underline; text-underline-offset: 2px; }
+.rtmy-legal-titular dd a:hover { color: var(--rtmy-burdeos); }
+@media (max-width: 560px) {
+  .rtmy-legal-titular dl { grid-template-columns: 1fr; }
+  .rtmy-legal-titular dt { margin-top: 0.75rem; }
+  .rtmy-legal-titular dt:first-child { margin-top: 0; }
+}
+.rtmy-legal-note {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--rtmy-ink-500);
+  margin-bottom: 2.5rem;
+}
+.rtmy-legal-content h2 {
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  margin: 2.5rem 0 1rem;
+}
+.rtmy-legal-content h2:first-of-type { margin-top: 0; }
+.rtmy-legal-content p {
+  color: var(--rtmy-ink-700);
+  line-height: 1.7;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.rtmy-legal-content a { color: var(--rtmy-burdeos); text-decoration: underline; text-underline-offset: 2px; }
+.rtmy-legal-content a:hover { color: var(--rtmy-burdeos-hover); }
+.rtmy-legal-content h3 {
+  font-family: var(--rtmy-font-body);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--rtmy-ink-900);
+  margin: 1.5rem 0 0.5rem;
+}
+.rtmy-legal-content h2 + h3 { margin-top: 0; }
+.rtmy-legal-content ul {
+  margin: 0 0 1.25rem 1.25rem;
+  padding: 0;
+}
+.rtmy-legal-content ul li {
+  color: var(--rtmy-ink-700);
+  line-height: 1.7;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+.rtmy-legal-content ul li strong { color: var(--rtmy-ink-900); }
+
+/* ══════════════════════════════════════════════════════════════════
+   CARTA — MENÚ DINÁMICO (página /esp/carta-arroces-tapas-raval-barcelona
+   y /eng/rice-tapas-menu-raval-barcelona). Lee un Google Sheet publicado
+   como CSV — ver carta-restaurante-es.html / -en.html y carta-contenidos.md.
+   ══════════════════════════════════════════════════════════════════ */
+.rtmy-carta-intro {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 0.5rem;
+  text-align: center;
+}
+.rtmy-carta-intro .rtmy-eyebrow { display: block; margin-bottom: 1rem; }
+.rtmy-carta-intro h2 { color: var(--rtmy-burdeos); margin-bottom: 1.25rem; }
+.rtmy-carta-intro p { color: var(--rtmy-ink-700); font-size: 1.05rem; line-height: 1.65; }
+.rtmy-carta-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--rtmy-ink-500);
+  margin: 1.5rem 0 0 1.5rem;
+}
+.rtmy-carta-volver:hover { color: var(--rtmy-burdeos); }
+
+.rtmy-carta {
+  padding: 2rem 1.5rem 6rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.rtmy-carta-categoria { margin-bottom: 3rem; }
+.rtmy-carta-categoria:last-child { margin-bottom: 0; }
+.rtmy-carta-categoria h2 {
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: 1.5rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--rtmy-cream-200);
+}
+.rtmy-carta-plato {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px dashed var(--rtmy-cream-200);
+}
+.rtmy-carta-plato:last-child { border-bottom: none; }
+.rtmy-carta-plato-info { flex: 1; }
+.rtmy-carta-plato-nombre {
+  font-weight: 600;
+  color: var(--rtmy-ink-900);
+  font-size: 1.05rem;
+}
+.rtmy-carta-plato-subtitulo1,
+.rtmy-carta-plato-subtitulo2 {
+  font-weight: 500;
+  color: var(--rtmy-ink-700);
+  font-size: 0.92rem;
+  line-height: 1.4;
+  margin-top: 0.2rem;
+}
+.rtmy-carta-plato-desc {
+  color: var(--rtmy-ink-500);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 0.3rem;
+}
+.rtmy-carta-plato-alergenos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.6rem;
+}
+.rtmy-carta-tag {
+  background: var(--rtmy-cream-100);
+  color: var(--rtmy-ink-500);
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--rtmy-cream-200);
+  white-space: nowrap;
+}
+.rtmy-carta-plato-precio {
+  font-family: var(--rtmy-font-display);
+  color: var(--rtmy-burdeos);
+  font-size: 1.2rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.rtmy-carta-nota {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rtmy-cream-200);
+  font-size: 0.85rem;
+  color: var(--rtmy-ink-500);
+  line-height: 1.6;
+}
+.rtmy-carta-loading,
+.rtmy-carta-empty {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  color: var(--rtmy-ink-500);
+  font-size: 0.95rem;
+}
+@media (max-width: 480px) {
+  .rtmy-carta-plato { flex-direction: column; gap: 0.35rem; }
+  .rtmy-carta-plato-precio { align-self: flex-start; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   CARTA DE MESA (QR) — página sin SEO, sin nav/footer del sitio,
+   pensada para escanear en mesa. Ver carta-mesa-qr.html.
+   ══════════════════════════════════════════════════════════════════ */
+.rtmy-mesa-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(251, 247, 238, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rtmy-cream-200);
+  padding: 0.85rem 1.25rem;
+}
+.rtmy-mesa-header-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.rtmy-mesa-brand { display: flex; align-items: center; gap: 0.6rem; }
+.rtmy-mesa-brand img { width: 36px; height: 36px; flex-shrink: 0; }
+.rtmy-mesa-brand span {
+  font-family: var(--rtmy-font-display);
+  font-size: 0.95rem;
+  color: var(--rtmy-burdeos);
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+.rtmy-lang-toggle {
+  display: inline-flex;
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  border-radius: 999px;
+  padding: 3px;
+  flex-shrink: 0;
+}
+.rtmy-lang-toggle button {
+  border: none;
+  background: transparent;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  font-family: var(--rtmy-font-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--rtmy-ink-500);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.rtmy-lang-toggle button.rtmy-active {
+  background: var(--rtmy-burdeos);
+  color: var(--rtmy-white);
+}
+.rtmy-mesa-titulo {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2.25rem 1.25rem 0.25rem;
+  text-align: center;
+}
+.rtmy-mesa-titulo .rtmy-eyebrow { display: block; margin-bottom: 0.5rem; }
+.rtmy-mesa-titulo h1 { color: var(--rtmy-burdeos); }
+.rtmy-mesa-footer {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  text-align: center;
+  color: var(--rtmy-ink-500);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.rtmy-mesa-page .rtmy-carta { max-width: 700px; padding-top: 1.5rem; }
+
+/* ============ NAV DE CATEGORÍAS DE LA CARTA (sticky, generado por JS) ============ */
+.rtmy-carta-nav {
+  position: sticky;
+  z-index: 30;
+  background: var(--rtmy-cream-000);
+  border-bottom: 1px solid var(--rtmy-cream-200);
+  padding: 0.7rem 1.25rem;
+  display: none;
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.rtmy-carta-nav::-webkit-scrollbar { display: none; }
+.rtmy-carta-nav.rtmy-visible { display: block; }
+.rtmy-carta-nav-chip {
+  display: inline-block;
+  padding: 0.5rem 1.05rem;
+  margin-right: 0.5rem;
+  border-radius: 999px;
+  background: var(--rtmy-cream-100);
+  border: 1px solid var(--rtmy-cream-200);
+  color: var(--rtmy-ink-700);
+  font-family: var(--rtmy-font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.rtmy-carta-nav-chip:last-child { margin-right: 0; }
+.rtmy-carta-nav-chip:hover { border-color: var(--rtmy-burdeos); }
+.rtmy-carta-nav-chip.rtmy-active {
+  background: var(--rtmy-burdeos);
+  border-color: var(--rtmy-burdeos);
+  color: var(--rtmy-white);
+}
+.rtmy-mesa-page .rtmy-carta-nav { padding: 0.6rem 1.25rem; }
+
+/* ============ REGALA UN TALLER (bono regalo) ============ */
+h1.rtmy-display .rtmy-lema-sub {
+  display: block;
+  font-family: var(--rtmy-font-body);
+  text-transform: none;
+  font-weight: 400;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  letter-spacing: 0;
+  opacity: 0.85;
+  margin-top: 0.5rem;
+}
+
+.rtmy-hero-link-secundario {
+  display: inline-block;
+  margin: 0 0 2rem 1.25rem;
+  color: var(--rtmy-cream-100);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+  transition: opacity 0.15s;
+}
+.rtmy-hero-link-secundario:hover { opacity: 0.75; }
+@media (max-width: 640px) {
+  .rtmy-hero-link-secundario { display: block; margin: -1rem 0 2rem; }
+}
+
+.rtmy-link-inline {
+  display: inline-block;
+  color: var(--rtmy-burdeos);
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: opacity 0.15s;
+}
+.rtmy-link-inline:hover { opacity: 0.7; }
+
+.rtmy-momento-galeria-extra {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 1400px;
+  margin: -1.5rem auto 4rem;
+  padding: 0 1.5rem;
+}
+.rtmy-momento-galeria-extra figure {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--rtmy-shadow-md, 0 4px 12px rgba(36,21,18,0.10));
+}
+.rtmy-momento-galeria-extra img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+@media (max-width: 700px) {
+  .rtmy-momento-galeria-extra { grid-template-columns: 1fr; margin-top: 0; }
+  .rtmy-momento-galeria-extra img { height: 260px; }
+}
+
+/* ============ RESERVA EN MÓVIL: formulario a todo el ancho ============ */
+@media (max-width: 767px) {
+  .rtmy-reserva:has(.rtmy-reserva-widget) {
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .rtmy-reserva:has(.rtmy-reserva-widget) .rtmy-reserva-header {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .rtmy-reserva-widget {
+    padding: 0;
+    border-width: 1px 0;
+    border-radius: 0;
+  }
+}
+</style><style>body{margin:0;background:#FBF7EE}</style></head><body><!-- ═══════════════════════════════════════════════════════════════════
+     RTMY · AGENDA DE BARCELONA · INGLÉS
+     URL destino: /eng/whats-on-barcelona
+     Misma cabecera, menú móvil y pie que el resto de la web (copiados de
+     taller-paella-en.html; scripts de contacto-en.html). Requiere css-global-marca.css en la inyección global.
+     Las fichas se cargan solas desde https://rtmybcn.github.io/rtmy-agenda/events.json
+     Para cambiar textos o enlaces: edita TEXTOS, ENLACES o AGENDA abajo.
+     ═══════════════════════════════════════════════════════════════════ -->
 <script>
+const TEXTOS = {
+  lang_banner_texto: "Would you rather see this in Spanish?",
+
+  nav_taller: "Workshop",
+  nav_restaurante: "Restaurant",
+  nav_carta: "Menu",
+  nav_team_building: "Team Building",
+  nav_tienda: "Shop",
+  nav_blog: "Blog",
+  nav_nosotros: "About",
+  nav_contacto: "Contact",
+  btn_reserva: "Book your spot",
+
+  pie_desc: "A paella workshop and rice restaurant in the heart of El Raval, Barcelona.",
+  pie_nav_h4: "Navigation",
+  pie_contacto_h4: "Contact",
+  pie_legal_h4: "Legal",
+  legal_aviso: "Legal notice",
+  legal_privacidad: "Privacy policy",
+  legal_cookies: "Cookie policy",
+  legal_condiciones: "Booking terms",
+  copyright: "© 2026 Rice To Meet You. All rights reserved.",
+  odr_texto: "Online dispute resolution:",
+  odr_link_texto: "EU ODR platform",
+
+  nav_agenda: "What's on",
+  agenda_eyebrow: "Weekly guide · updated every Thursday",
+  agenda_h1_keyword: "Things to do in Barcelona",
+  agenda_h1_lema: "this week",
+  agenda_intro: "Concerts, exhibitions and street festivities you can enjoy without speaking the language. Every Thursday we pick the following week's plans and check dates and prices on each organiser's website.",
+  agenda_aviso: "Dates, times and prices checked on each organiser's website on the day of publication. They can change, so please confirm before you go. Base data: Open Data BCN (Barcelona City Council), CC BY 4.0 licence. Last updated:"
+};
+
+const ENLACES = {
+  // Verificado contra el sitio en producción (ricetomeetyou.fun) el 2026-07-20.
+  home: "/eng/home",
+  taller: "/eng/paella-cooking-class-barcelona",
+  restaurante: "/eng/paella-restaurant-barcelona",
+  carta: "/eng/rice-tapas-menu-raval-barcelona",
+  team_building: "/eng/paella-team-building-barcelona",
+  private_class: "/eng/private-paella-class-barcelona",
+  regala_taller: "/eng/gift-a-paella-cooking-class-barcelona",
+  tienda: "/eng/shop",
+  blog: "/eng/blog",
+  nosotros: "/eng/about-rice-to-meet-you",
+  contacto: "/eng/contact",
+  version_es: "/esp/agenda-barcelona",
+  google_resenas: "https://www.google.com/search?q=Rice+to+meet+you+Barcelona+Lleialtat+16",
+  mapa: "https://maps.app.goo.gl/Cd9M5CNjuwfcCVm38",
+  aviso_legal: "/eng/legal-notice",
+  privacidad: "/eng/privacy-policy",
+  cookies: "/eng/cookie-policy",
+  condiciones_reserva: "/eng/booking-terms",
+  telefono: "tel:+34645116730",
+  email: "mailto:info@ricetomeetyou.fun",
+  odr: "https://ec.europa.eu/consumers/odr",
+  agenda: "/eng/whats-on-barcelona"
+};
+
+const IMAGENES = {
+  logo: "https://images.squarespace-cdn.com/content/v1/696b7b1880b15d23702804cb/686e4f63-3330-47c7-bced-e44b604df689/rtmy-logo-seal-color.png?format=100w"
+};
+
+/* Textos de las fichas de la agenda */
 window.RTMY_AGENDA = {
   "idioma": "en",
   "datos": "https://rtmybcn.github.io/rtmy-agenda/",
@@ -28,7 +2120,7 @@ window.RTMY_AGENDA = {
     "titulo": "You cook your own paella. The real one.",
     "texto": "At our workshop in El Raval you cook your paella from start to finish, with a welcome glass of cava, a tapa, two wines and dessert. No experience needed, in English or Spanish. €69 per person.",
     "boton": "Book your spot",
-    "url": "https://www.ricetomeetyou.fun/eng/paella-cooking-class-barcelona#rtmy-reservar"
+    "url": "/eng/paella-cooking-class-barcelona#rtmy-reservar"
   },
   "sticker": true,
   "vacio": "We're putting together next week's guide. Check back on Thursday.",
@@ -36,18 +2128,207 @@ window.RTMY_AGENDA = {
 };
 </script>
 
+<div class="rtmy-page">
+
+<div class="rtmy-lang-banner" id="rtmyLangBanner">
+  <span data-txt="lang_banner_texto">Would you rather see this in Spanish?</span>
+  <a data-enlace="version_es" href="/esp/agenda-barcelona">Ver en español</a>
+  <button onclick="document.getElementById('rtmyLangBanner').classList.remove('rtmy-visible')" aria-label="Close">×</button>
+</div>
+
+<nav class="rtmy-nav" id="rtmyNav">
+  <div class="rtmy-nav-inner">
+    <a data-enlace="home" href="/eng/home" class="rtmy-brand">
+      <img data-img="logo" src="https://images.squarespace-cdn.com/content/v1/696b7b1880b15d23702804cb/686e4f63-3330-47c7-bced-e44b604df689/rtmy-logo-seal-color.png?format=100w" alt="Rice To Meet You">
+      <span class="rtmy-brand-name">Rice To<br>Meet You</span>
+    </a>
+    <ul class="rtmy-nav-links">
+      <li><a data-enlace="taller" data-txt="nav_taller" href="/eng/paella-cooking-class-barcelona" class="rtmy-active">Workshop</a></li>
+      <li><a data-enlace="restaurante" data-txt="nav_restaurante" href="/eng/paella-restaurant-barcelona">Restaurant</a></li>
+      <li><a data-enlace="carta" data-txt="nav_carta" href="/eng/rice-tapas-menu-raval-barcelona">Menu</a></li>
+      <li><a data-enlace="team_building" data-txt="nav_team_building" href="/eng/paella-team-building-barcelona">Team Building</a></li>
+      <li><a data-enlace="tienda" data-txt="nav_tienda" href="/eng/shop">Shop</a></li>
+    </ul>
+    <div class="rtmy-nav-right">
+      <div class="rtmy-lang-switch">
+        <a data-enlace="version_es" href="/esp/agenda-barcelona" style="color: var(--rtmy-ink-500)">ES</a> · <strong>EN</strong>
+      </div>
+      <a data-txt="btn_reserva" href="#rtmy-reservar" class="rtmy-btn-book">Book your spot</a>
+      <button class="rtmy-hamburger" id="rtmyHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="rtmyMobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu panel -->
+<aside class="rtmy-mobile-menu" id="rtmyMobileMenu" aria-hidden="true">
+  <div class="rtmy-mobile-menu-inner">
+    <ul>
+      <li><a data-enlace="taller" data-txt="nav_taller" href="/eng/paella-cooking-class-barcelona">Workshop</a></li>
+      <li><a data-enlace="restaurante" data-txt="nav_restaurante" href="/eng/paella-restaurant-barcelona">Restaurant</a></li>
+      <li><a data-enlace="carta" data-txt="nav_carta" href="/eng/rice-tapas-menu-raval-barcelona">Menu</a></li>
+      <li><a data-enlace="team_building" data-txt="nav_team_building" href="/eng/paella-team-building-barcelona">Team building</a></li>
+      <li><a data-enlace="tienda" data-txt="nav_tienda" href="/eng/shop">Shop</a></li>
+      <li><a data-enlace="agenda" data-txt="nav_agenda" href="/eng/whats-on-barcelona">What's on</a></li>
+      <li><a data-enlace="blog" data-txt="nav_blog" href="/eng/blog">Blog</a></li>
+      <li><a data-enlace="nosotros" data-txt="nav_nosotros" href="/eng/about-rice-to-meet-you">About</a></li>
+    </ul>
+    <div class="rtmy-mobile-lang">
+      <a data-enlace="version_es" href="/esp/agenda-barcelona" style="color: var(--rtmy-ink-500)">ES</a> · <strong>EN</strong>
+    </div>
+    <div class="rtmy-mobile-menu-cta">
+      <a data-txt="btn_reserva" href="#rtmy-reservar" class="rtmy-btn-book">Book your spot</a>
+    </div>
+  </div>
+</aside>
+
+<!-- AGENDA -->
 <div id="rtmy-agenda" lang="en">
   <header class="ag-hero ag-wrap">
-    <p class="ag-eyebrow">Weekly guide · updated every Thursday</p>
-    <h1><span class="keyword">Things to do in Barcelona</span> <span class="lema">this week</span></h1>
-    <p class="ag-intro">Concerts, exhibitions and street festivities you can enjoy without speaking the language. Every Thursday we pick the following week's plans and check dates and prices on each organiser's website.</p>
+    <p class="ag-eyebrow" data-txt="agenda_eyebrow">Weekly guide · updated every Thursday</p>
+    <h1><span class="keyword" data-txt="agenda_h1_keyword">Things to do in Barcelona</span> <span class="lema" data-txt="agenda_h1_lema">this week</span></h1>
+    <p class="ag-intro" data-txt="agenda_intro">Concerts, exhibitions and street festivities you can enjoy without speaking the language. Every Thursday we pick the following week's plans and check dates and prices on each organiser's website.</p>
     <img class="ag-sticker" src="data:image/webp;base64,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" alt="Illustration of a paella pan, Rice to Meet You stamp" width="150" height="150">
   </header>
-<!-- ================= FIN TEXTOS (de aquí hacia abajo, no tocar) ================= -->
-
   <div class="ag-wrap" data-ag-lista aria-live="polite"></div>
-  <footer class="ag-wrap ag-foot"><p>Dates, times and prices checked on each organiser's website on the day of publication. They can change, so please confirm before you go. Base data: Open Data BCN (Barcelona City Council), CC BY 4.0 licence. Last updated: <span data-ag-actualizado></span>.</p></footer>
+  <div class="ag-wrap ag-foot"><p><span data-txt="agenda_aviso">Dates, times and prices checked on each organiser's website on the day of publication. They can change, so please confirm before you go. Base data: Open Data BCN (Barcelona City Council), CC BY 4.0 licence. Last updated:</span> <span data-ag-actualizado></span>.</p></div>
 </div>
+
+<!-- FOOTER -->
+<footer class="rtmy-pie">
+  <div class="rtmy-pie-inner">
+    <div class="rtmy-pie-col rtmy-pie-brand">
+      <div class="rtmy-brand-mark">
+        <img data-img="logo" src="https://images.squarespace-cdn.com/content/v1/696b7b1880b15d23702804cb/686e4f63-3330-47c7-bced-e44b604df689/rtmy-logo-seal-color.png?format=100w" alt="">
+        <span class="rtmy-brand-line">Rice To<br>Meet You</span>
+      </div>
+      <p data-txt="pie_desc">A paella workshop and rice restaurant in the heart of El Raval, Barcelona.</p>
+    </div>
+
+    <div class="rtmy-pie-col">
+      <h4 data-txt="pie_nav_h4">Navigation</h4>
+      <ul>
+        <li><a data-enlace="taller" data-txt="nav_taller" href="/eng/paella-cooking-class-barcelona">Workshop</a></li>
+        <li><a data-enlace="restaurante" data-txt="nav_restaurante" href="/eng/paella-restaurant-barcelona">Restaurant</a></li>
+        <li><a data-enlace="carta" data-txt="nav_carta" href="/eng/rice-tapas-menu-raval-barcelona">Menu</a></li>
+        <li><a data-enlace="team_building" data-txt="nav_team_building" href="/eng/paella-team-building-barcelona">Team building</a></li>
+        <li><a data-enlace="tienda" data-txt="nav_tienda" href="/eng/shop">Shop</a></li>
+        <li><a data-enlace="agenda" data-txt="nav_agenda" href="/eng/whats-on-barcelona">What's on</a></li>
+        <li><a data-enlace="blog" data-txt="nav_blog" href="/eng/blog">Blog</a></li>
+        <li><a data-enlace="nosotros" data-txt="nav_nosotros" href="/eng/about-rice-to-meet-you">About</a></li>
+              <li><a data-enlace="contacto" data-txt="nav_contacto" href="/eng/contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="rtmy-pie-col">
+      <h4 data-txt="pie_contacto_h4">Contact</h4>
+      <p>
+        Carrer de la Lleialtat 16<br>
+        08001 Barcelona · El Raval
+      </p>
+      <p style="margin-top: 0.75rem;">
+        <a data-enlace="telefono" href="tel:+34645116730">+34 645 116 730</a><br>
+        <a data-enlace="email" href="mailto:info@ricetomeetyou.fun">info@ricetomeetyou.fun</a>
+      </p>
+    </div>
+
+    <!-- PENDING: legal texts need attorney review before publishing -->
+    <div class="rtmy-pie-col">
+      <h4 data-txt="pie_legal_h4">Legal</h4>
+      <ul>
+        <li><a data-enlace="aviso_legal" data-txt="legal_aviso" href="/eng/legal-notice">Legal notice</a></li>
+        <li><a data-enlace="privacidad" data-txt="legal_privacidad" href="/eng/privacy-policy">Privacy policy</a></li>
+        <li><a data-enlace="cookies" data-txt="legal_cookies" href="/eng/cookie-policy">Cookie policy</a></li>
+        <li><a data-enlace="condiciones_reserva" data-txt="legal_condiciones" href="/eng/booking-terms">Booking terms</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rtmy-pie-bottom">
+    <p data-txt="copyright">© 2026 Rice To Meet You. All rights reserved.</p>
+    <p>
+      <span data-txt="odr_texto">Online dispute resolution:</span>
+      <a data-enlace="odr" href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener" data-txt="odr_link_texto">EU ODR platform</a>
+    </p>
+  </div>
+</footer>
+
+</div><!-- /.rtmy-page -->
+
+<!-- ═══ APLICACIÓN DE TEXTOS, ENLACES E IMÁGENES — NO EDITAR ═══ -->
+<script>
+(function() {
+  document.querySelectorAll('[data-txt]').forEach(function(el) {
+    var t = TEXTOS[el.dataset.txt];
+    if (t !== undefined) el.innerHTML = t;
+  });
+  document.querySelectorAll('[data-enlace]').forEach(function(el) {
+    var u = ENLACES[el.dataset.enlace];
+    if (u !== undefined) el.setAttribute('href', u);
+  });
+  document.querySelectorAll('[data-img]').forEach(function(el) {
+    var src = IMAGENES[el.dataset.img];
+    if (src === undefined) return;
+    if (el.tagName === 'SOURCE' || el.tagName === 'IMG') {
+      if (el.hasAttribute('data-src')) el.setAttribute('data-src', src);
+      else el.setAttribute('src', src);
+    }
+  });
+})();
+</script>
+
+<!-- ═══ COMPORTAMIENTO DE PÁGINA (idioma, nav, menú) — NO EDITAR ═══ -->
+<script>
+// Sugerencia de idioma: si el navegador no es ES, ofrecer EN
+(function() {
+  var lang = (navigator.language || 'en').toLowerCase();
+  if (!lang.startsWith('en') && !sessionStorage.getItem('rtmyLangBannerDismissed')) {
+    document.getElementById('rtmyLangBanner').classList.add('rtmy-visible');
+  }
+  document.querySelector('#rtmyLangBanner button')?.addEventListener('click', function() {
+    sessionStorage.setItem('rtmyLangBannerDismissed', '1');
+  });
+})();
+
+(function() {
+  var nav = document.getElementById('rtmyNav');
+  if (nav) {
+    var ticking = false;
+    function updateNav() {
+      nav.classList.toggle('rtmy-scrolled', window.scrollY > 20);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function() {
+      if (!ticking) {
+        requestAnimationFrame(updateNav);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateNav();
+  }
+
+  var hamburger = document.getElementById('rtmyHamburger');
+  var mobileMenu = document.getElementById('rtmyMobileMenu');
+  if (hamburger && mobileMenu) {
+    function toggleMenu(open) {
+      var isOpen = open === undefined ? !mobileMenu.classList.contains('rtmy-open') : open;
+      mobileMenu.classList.toggle('rtmy-open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      mobileMenu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    }
+    hamburger.addEventListener('click', function() { toggleMenu(); });
+    mobileMenu.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function() { toggleMenu(false); });
+    });
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('rtmy-open')) toggleMenu(false);
+    });
+  }
+})();
+</script>
+
 <style>/* RTMY · Agenda de Barcelona — estilos de la página (tokens del Brand Kit v1.0, 06/11/2026) */
 @import url("https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
 
@@ -120,7 +2401,7 @@ window.RTMY_AGENDA = {
 }
 </style>
 <script>window.fetch=function(){return Promise.resolve({ok:true,json:function(){return {
- "generado": "2026-12-05T16:02+01:00",
+ "generado": "2026-12-05T16:16+01:00",
  "semanas": [
   "2026-12-14"
  ],
@@ -301,7 +2582,7 @@ window.RTMY_AGENDA = {
    },
    "direccion": {
     "es": "Pcta. de l'Oca (17), C. del Tajo 71 (18), C. de Sardenya 273 y C. de Sant Jordi 6 (19)",
-    "en": "Pcta. de l'Oca (17), C. del Tajo 71 (18), C. de Sardenya 273 y C. de Sant Jordi 6 (19)"
+    "en": "Pcta. de l'Oca (17th), C. del Tajo 71 (18th), C. de Sardenya 273 and C. de Sant Jordi 6 (19th)"
    },
    "precio": {
     "es": "Gratis",
@@ -617,5 +2898,27 @@ window.RTMY_AGENDA = {
     .then(pintar)
     .catch(function () { lista.innerHTML = '<p class="ag-empty">' + esc(T.error) + "</p>"; });
 })();
+</script>
+
+<!-- ═══ DATOS ESTRUCTURADOS BREADCRUMB ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.ricetomeetyou.fun/eng/home"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Things to do in Barcelona this week",
+      "item": "https://www.ricetomeetyou.fun/eng/whats-on-barcelona"
+    }
+  ]
+}
 </script>
 </body></html>

@@ -1,48 +1,28 @@
-# Agenda de Barcelona — cómo implementarla en Squarespace
+# Agenda de Barcelona — implementación en Squarespace (v2: con cabecera, pie y enlaces)
 
-Se hace **una sola vez**. Después, la agenda se actualiza sola desde GitHub (`events.json`) sin tocar Squarespace.
+Las dos páginas ya existen (/esp/agenda-barcelona y /eng/whats-on-barcelona) con su SEO y hreflang.
+Solo hay que **sustituir su código** y **añadir el enlace global**.
 
-## Antes de empezar
-- GitHub Pages activo: https://rtmybcn.github.io/rtmy-agenda/events.json debe abrir y mostrar los eventos. ✅ (comprobado el 05/12/2026)
-- Archivos que vas a pegar (en el repositorio, carpeta `squarespace/`):
-  - `agenda-es.html` → página en castellano
-  - `agenda-en.html` → página en inglés
+## Paso 1 — Sustituir el código de la página en castellano
+1. Abre la página `/esp/agenda-barcelona` en el editor.
+2. Edita el bloque de Código, **borra todo** su contenido y pega **entero** `agenda-es.html` (versión nueva).
+3. Guarda.
 
-## Paso 1 — Crear la página en castellano
-1. En `ricetomeetyou.squarespace.com/config/pages`, crea una **página en blanco** donde tengáis las demás páginas en castellano (la misma ubicación que la del taller, que vive en `/esp/taller-de-paella-barcelona`).
-2. Engranaje ⚙️ de la página → **General**:
-   - Título de la página: `Agenda de Barcelona`
-   - Slug de URL: el que dé como resultado **`/esp/agenda-barcelona`** (igual que hicisteis con la página del taller).
-3. Pestaña **SEO**:
-   - Título SEO: `Qué hacer en Barcelona esta semana | Rice to Meet You`
-   - Descripción SEO: `Conciertos, exposiciones y fiestas de calle en Barcelona que se disfrutan sin hablar el idioma. Planes comprobados y actualizados cada jueves.`
-4. Guarda.
+## Paso 2 — Lo mismo en inglés
+`/eng/whats-on-barcelona` → pega entero `agenda-en.html` (versión nueva).
 
-## Paso 2 — Pegar el código (castellano)
-1. Edita la página → **Añadir bloque → Código**.
-2. Modo **HTML**. Pega el contenido **entero** de `agenda-es.html`.
-3. Desactiva "Mostrar código fuente" si aparece activado.
-4. Guarda y publica.
-5. Si la plantilla muestra el título de la página como encabezado, ocúltalo: el bloque ya incluye el H1 "Qué hacer en Barcelona esta semana" y la página debe tener **un solo H1**.
+Ahora las dos páginas tienen la misma cabecera, menú móvil y pie que el resto de la web.
+La cabecera se ha copiado de las páginas del taller (`taller-paella-es/en.html`).
 
-## Paso 3 — Repetir en inglés
-Igual que los pasos 1 y 2, con:
-- Slug resultante: **`/eng/whats-on-barcelona`**
-- Título SEO: `Things to do in Barcelona this week | Rice to Meet You`
-- Descripción SEO: `Concerts, exhibitions and street festivities in Barcelona you can enjoy without speaking the language. Checked plans, updated every Thursday.`
-- Código: `agenda-en.html`
+## Paso 3 — Enlace a la agenda desde todas las páginas
+1. Configuración → Avanzado → **Inyección de código** → recuadro **Pie de página (Footer)**.
+2. Al final de lo que ya haya, pega **entero** `enlace-agenda-global.html`.
+3. Guarda.
 
-## Paso 4 — Enlazar las dos versiones (hreflang)
-Vuestro hreflang se inyecta por JavaScript en la Inyección de código global. Añade el par nuevo con el mismo formato que los existentes:
-`/esp/agenda-barcelona` ↔ `/eng/whats-on-barcelona`
+Resultado: en todas las páginas con la plantilla de marca aparece "Agenda" (ES) / "What's on" (EN)
+en la columna **Navegación** del pie y en el **menú móvil**, justo antes de "Blog".
+La barra superior de escritorio no se toca (mantiene sus 5 enlaces).
 
-## Paso 5 — Comprobar (lo hago yo contigo)
-Cuando esté publicado, avísame y verifico con Chrome:
-1. Se cargan las 11 fichas en cada idioma.
-2. Hay un único H1 con la keyword.
-3. El schema `Event` aparece en el código renderizado (11 eventos).
-4. El botón "Reserva tu sitio / Book your spot" lleva a la reserva del taller.
-5. Vista en móvil.
-
-## Para cambiar textos más adelante
-Edita solo la sección entre `TEXTOS (edita solo esta parte)` y `FIN TEXTOS` del bloque de código. El resto no se toca.
+## Paso 4 — Comprobación
+Avísame y lo verifico en Chrome: cabecera y pie en la agenda, y el enlace en el pie y el menú móvil
+de otras páginas (home, taller, blog) en los dos idiomas.

@@ -1,0 +1,30 @@
+<!-- ═══════════════════════════════════════════════════════════════════
+     RTMY · ENLACE A LA AGENDA EN TODAS LAS PÁGINAS
+     Dónde: Configuración → Avanzado → Inyección de código → PIE DE PÁGINA (footer)
+     Qué hace: añade "Agenda" (ES) / "What's on" (EN) justo antes de "Blog"
+     en la columna Navegación del pie y en el menú móvil de cada página
+     que use la plantilla de marca (.rtmy-pie / #rtmyMobileMenu).
+     Si una página ya tiene el enlace escrito en su código, no lo duplica.
+     ═══════════════════════════════════════════════════════════════════ -->
+<script>
+(function () {
+  function addAgendaLink() {
+    var en = location.pathname.indexOf('/eng/') === 0 || document.documentElement.lang === 'en';
+    var href = en ? '/eng/whats-on-barcelona' : '/esp/agenda-barcelona';
+    var label = en ? "What's on" : 'Agenda';
+    document.querySelectorAll('.rtmy-pie ul, #rtmyMobileMenu ul').forEach(function (ul) {
+      if (ul.querySelector('a[href="' + href + '"]')) return;
+      var blog = ul.querySelector('a[data-enlace="blog"]');
+      if (!blog) return;
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = href;
+      a.textContent = label;
+      li.appendChild(a);
+      blog.parentNode.parentNode.insertBefore(li, blog.parentNode);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addAgendaLink);
+  else addAgendaLink();
+})();
+</script>
