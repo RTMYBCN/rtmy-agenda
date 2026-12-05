@@ -1,0 +1,159 @@
+"""Paso 1 — Descarga la agenda de Open Data BCN y filtra la semana objetivo.
+
+Solo usa la librería estándar de Python. Fase de prueba: además de los
+candidatos, guarda el esquema de campos y unos registros de muestra para
+poder ajustar el filtrado con datos reales.
+
+Salidas (en data/):
+  schema/<dataset>.json          campos detectados + 3 registros de muestra
+  candidates/<AAAA-MM-DD>.json   eventos que se solapan con la semana objetivo
+  candidates/<AAAA-MM-DD>-resumen.json  recuento por dataset
+"""
+
+import json
+import os
+import re
+import sys
+import urllib.request
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+CONFIG = json.loads((ROOT / "config" / "settings.json").read_text(encoding="utf-8"))
+
+CKAN = "https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id="
+UA = {"User-Agent": "rtmy-agenda/0.1 (+https://ricetomeetyou.fun)"}
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}")
+
+
+def get(url, timeout=300):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def target_week():
+    override = CONFIG.get("week_start_override")
+    if override:
+        start = date.fromisoformat(override)
+    else:
+        today = date.today()
+        start = today + timedelta(days=(7 - today.weekday()) or 7)  # próximo lunes
+    return start, start + timedelta(days=6)
+
+
+def json_resource(dataset):
+    meta = json.loads(get(CKAN + dataset, timeout=60))
+    resources = meta["result"]["resources"]
+    for res in resources:
+        if (res.get("format") or "").upper() == "JSON":
+            return res["url"]
+    raise RuntimeError(f"Sin recurso JSON en {dataset}: {[r.get('format') for r in resources]}")
+
+
+def records_of(payload):
+    if isinstance(payload, list):
+        return payload
+    for key in ("records", "result", "data", "items", "events"):
+        if isinstance(payload, dict) and isinstance(payload.get(key), list):
+            return payload[key]
+    raise RuntimeError(f"Estructura desconocida: claves {list(payload)[:20]}")
+
+
+def flatten(obj, prefix=""):
+    out = {}
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            out.update(flatten(v, f"{prefix}{k}."))
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj[:3]):
+            out.update(flatten(v, f"{prefix}{i}."))
+    else:
+        out[prefix[:-1]] = obj
+    return out
+
+
+def parse_d(value):
+    if isinstance(value, str) and DATE_RE.match(value):
+        try:
+            return datetime.fromisoformat(value[:10]).date()
+        except ValueError:
+            return None
+    return None
+
+
+def event_range(flat):
+    """Devuelve (inicio, fin) buscando campos de fecha por nombre."""
+    starts, ends = [], []
+    for k, v in flat.items():
+        d = parse_d(v)
+        if not d:
+            continue
+        name = k.lower()
+        if any(t in name for t in ("modif", "creat", "updat", "publi", "insert")):
+            continue  # fechas de gestión del registro, no del evento
+        tokens = [t for t in re.split(r"[._\-]", name) if t]
+        if any(t.startswith(("start", "inici", "begin")) or t == "from" for t in tokens):
+            starts.append(d)
+        elif any(t.startswith(("end", "final")) or t in ("fi", "until", "to") for t in tokens):
+            ends.append(d)
+    if not starts:
+        return None, None
+    s = min(starts)
+    e = max(ends) if ends else s
+    return s, e
+
+
+def main():
+    week_start, week_end = target_week()
+    print(f"Semana objetivo: {week_start} → {week_end}")
+    (DATA / "schema").mkdir(parents=True, exist_ok=True)
+    (DATA / "candidates").mkdir(parents=True, exist_ok=True)
+
+    resumen = {"semana": [str(week_start), str(week_end)], "datasets": {}}
+    candidatos = []
+
+    for dataset in CONFIG["datasets"]:
+        try:
+            url = json_resource(dataset)
+            print(f"[{dataset}] descargando {url}")
+            raw = get(url)
+            recs = records_of(json.loads(raw.decode("utf-8-sig")))
+        except Exception as exc:  # se registra y se sigue con el siguiente
+            print(f"[{dataset}] ERROR: {exc}", file=sys.stderr)
+            resumen["datasets"][dataset] = {"error": str(exc)}
+            continue
+
+        keys = sorted({k for r in recs[:500] for k in flatten(r)})
+        (DATA / "schema" / f"{dataset}.json").write_text(
+            json.dumps({"url": url, "total_registros": len(recs), "campos": keys,
+                        "muestra": recs[:3]}, ensure_ascii=False, indent=2),
+            encoding="utf-8")
+
+        sin_fecha = 0
+        en_semana = 0
+        for r in recs:
+            s, e = event_range(flatten(r))
+            if not s:
+                sin_fecha += 1
+                continue
+            if s <= week_end and e >= week_start:
+                en_semana += 1
+                candidatos.append({"dataset": dataset, "inicio": str(s), "fin": str(e), "registro": r})
+
+        resumen["datasets"][dataset] = {
+            "url": url, "bytes": len(raw), "total_registros": len(recs),
+            "sin_fecha_detectada": sin_fecha, "en_semana": en_semana,
+        }
+        print(f"[{dataset}] {len(recs)} registros · {en_semana} en semana · {sin_fecha} sin fecha")
+
+    tag = str(week_start)
+    (DATA / "candidates" / f"{tag}.json").write_text(
+        json.dumps(candidatos, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "candidates" / f"{tag}-resumen.json").write_text(
+        json.dumps(resumen, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

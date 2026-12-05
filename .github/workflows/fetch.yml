@@ -1,0 +1,34 @@
+name: Descarga semanal de eventos
+
+on:
+  schedule:
+    - cron: "0 6 * * 4"   # jueves 06:00 UTC (07:00 en Barcelona en invierno)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch.py"
+      - "config/settings.json"
+      - ".github/workflows/fetch.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar y filtrar
+        run: python scripts/fetch.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "rtmy-agenda-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "datos: descarga $(date -u +%F)"
+          git push

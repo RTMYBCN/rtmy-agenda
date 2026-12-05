@@ -1,0 +1,4 @@
+{
+  "datasets": ["agenda-diaria", "agenda-cultural"],
+  "week_start_override": "2026-12-14"
+}
