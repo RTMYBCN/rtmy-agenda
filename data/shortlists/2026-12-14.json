@@ -2,7 +2,7 @@
  "semana": "2026-12-14",
  "stats": {
   "total": 1520,
-  "elegibles": 182
+  "elegibles": 130
  },
  "eventos": [
   {
@@ -45,44 +45,8 @@
     "venta/reserva online +1",
     "con imagen +1"
    ],
+   "pases": [],
    "n": 1
-  },
-  {
-   "id": "99400765684",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle \"Ella era Anita\"",
-   "inicio": "2026-12-14",
-   "fin": "2026-12-14",
-   "dias": 1,
-   "lugar": "Teatre Condal",
-   "direccion": "Av Paral.lel 91",
-   "distrito": "Sants-Montjuïc",
-   "barrio": "el Poble-sec",
-   "lat": "41.374807336003386",
-   "lon": "2.1647278359171005",
-   "precios": [
-    "Entrada general: 21 € (+ despeses de gestió)"
-   ],
-   "horario": "Dies Hores Preus Observacions Dilluns a les 20.00 h Entrada general: 21 € (+ despeses de gestió) Durada 75 minuts",
-   "descripcion": "L'obra presenta la història d'una dona singular, inspirada en la figura de Chita Rivera, llegenda del teatre musical, però narrada a través de múltiples miralls i veus. Passarem per la infantesa dins d'una família porto-riquenya, l'accident que la va portar a la dansa, l'esclat a Broadway amb títols com West Side Story, Chicago o Kiss of the Spider Woman. Però també els obstacles, la invisibilització, la maternitat, la lluita, la soledat. Els personatges que Chita va interpretar esdevenen veus interiors: Anita, Velma, Aurora... àngels i dimonis d'una identitat construïda a l'escenari. La història porta l'espectador a endinsar-se en una experiència on els límits entre realitat i ficció, entre biografia i ficció teatral, es dilueixen. El que es construeix, en el fons, és la història de qualsevol dona. Un equip format íntegrament per dones, ple d'energia i passió per l'escenari. Cada escena s'acompanya de música en directe que ho fa tot més intens i vibrant. Les coreografies plenes de força i moviment omplen l'espai d'emoció. Una narrativa pròpia dóna fil conductor a tot l'espectacle, unificant cada escena. Vibreu amb temes coneguts i d'altres per descobrir. Fitxa artística Autoria: E",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/anita.optimized.4483f2d6.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Teatre"
-   ],
-   "enlaces": {
-    "Web venda d'entrades": "https://www.teatrecondal.cat/"
-   },
-   "grupo": "Teatro",
-   "puntos": 5,
-   "motivos": [
-    "categoría de agenda +2",
-    "Sants-Montjuïc +1",
-    "venta/reserva online +1",
-    "con imagen +1"
-   ],
-   "n": 2
   },
   {
    "id": "99400767441",
@@ -123,129 +87,151 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 3
+   "pases": [],
+   "n": 2
   },
   {
-   "id": "99400792594",
+   "id": "99400738641",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Rutes 'Des de la tanca: visites a obres en curs – Teatre Arnau'",
+   "nombre": "Concert \"El pessebre de Pau Casals - Cor madrigal, Franz Schubert Filharmonia & Colomer",
    "inicio": "2026-12-15",
    "fin": "2026-12-15",
    "dias": 1,
-   "lugar": "Teatre Arnau *En procés de recuperació",
-   "direccion": "Avinguda del Paral·lel 60",
+   "lugar": "Palau de la Música Catalana",
+   "direccion": "Carrer del Palau de la Música 2",
    "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.3752829275137",
-   "lon": "2.170073056529478",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.387339989243294",
+   "lon": "2.175165236946862",
    "precios": [
-    "Entrada Gratuïta"
+    "Entrada general de: 18 a 68 € + despeses de gestió"
    ],
-   "horario": "Dies Hores Preus Observacions Dimarts de 16.00 h a 17.00 h Entrada Gratuïta Cal inscripció prèvia",
-   "descripcion": "Un costum tan popular com observar les obres des de la tanca esdevé una oportunitat per descobrir detalls i curiositats sobre la rehabilitació del Teatre Arnau, en plena avinguda del Paral·lel. Amb motiu de la celebració de la Capital Mundial de l'Arquitectura a Barcelona, l'empresa municipal BIMSA, responsable de la gestió i coordinació de l'obra pública promoguda per l'Ajuntament, convida a visitar algunes de les transformacions que s'estan duent a terme als diferents districtes de la ciutat. En aquesta ocasió, la visita us permetrà copsar sobre el terreny com avancen els treballs de rehabilitació i adequació de l'antic Teatre Arnau per acollir nous usos culturals i comunitaris. Inaugurat l'any 1894, el Teatre Arnau és el darrer teatre de barraca que es conserva a Barcelona i a tot Catalunya. Per això un dels punts centrals de procés de rehabilitació és la recuperació dels elements històrics i arquitectònics més representatius, especialment la façana i l'estructura de fusta. La visita us permetrà conèixer com s'està adequant l'edifici perquè en aquesta nova etapa esdevingui un espai polivalent destinat a les arts escèniques i vives, la memòria, la comunitat i el territori. L'expl",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/EXTERIOR_GENERAL_teatre_arnau.optimized.441be874.jpg",
+   "horario": "Dies Hores Preus Dimarts a les 20.00 h Entrada general de: 18 a 68 € + despeses de gestió",
+   "descripcion": "Fitxa artística Mireia Tarragó, soprano Gemma Coma-Alabert, mezzosoprano David Alegret, tenor Josep-Ramon Olivé, baríton Pau Armengol, baix Cor Madrigal Franz Schubert Filharmonia Edmon Colomer, director Programa P. Casals: El pessebre",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/ANNITA.optimized.7fd6be9c.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Arquitectura",
-    "Rutes",
-    "Rutes i visites"
+    "Concerts",
+    "Música clàssica",
+    "Música",
+    "Clàssica"
    ],
    "enlaces": {
-    "Web inscripcions": "https://www.barcelona.cat/capitalmundialarquitectura/ca/programa/des-de-la-tanca-visites-obres-en-curs-teatre-arnau"
+    "Web venda d'entrades": "https://www.palaumusica.cat/",
+    "E-mail venda d'entrades": "taquilles@palaumusica.cat",
+    "Venda d'entrades": "932 957 207"
    },
-   "grupo": "Visitas",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1"
-   ],
-   "n": 4
-  },
-  {
-   "id": "99400790071",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Visita guiada a l’exposició 'Diccions en contra: espirals de sentit sexual'",
-   "inicio": "2026-12-15",
-   "fin": "2026-12-15",
-   "dias": 1,
-   "lugar": "Centre LGTBI de Barcelona",
-   "direccion": "Carrer del Comte Borrell 22",
-   "distrito": "Eixample",
-   "barrio": "Sant Antoni",
-   "lat": "41.3764989389913",
-   "lon": "2.1640080247440268",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions Dimarts a les 18.00 h Entrada Gratuïta Cal inscripció prèvia a partir del 16 de novembre",
-   "descripcion": "Aquesta mostra escenifica una sèrie de capes que conviuen com a part d'una cartografia rara, com si es tractés del mapa d'un caragol. Les obres d'aquesta exposició aborden la sexualitat que hi ha en la terra i en les aigües; la que es dragueja al bosc; la que amarra el desig a la violència; o la que converteix el sotmetiment triat en una eina de reconducció política. Aquesta petita mostra explora com els imaginaris de les comunitats dissidents es recomponen i desafien un món sotmès a la despulla. A través del somni, del vestuari o de la violència de la intimitat, les obres ens presenten escenaris de mons que no s'acaben. Com recorda Ailton Krenak, el mite d'un món per acabar va ser inventat per desactivar i desistir de la capacitat imaginativa de les comunitats que sostenen l'existència d'altres mons. L'exposició compta amb els projectes de: Bruna Kury, anarcotransfeminista que investiga gènere, classe, raça i opressions estructurals. Liad Kantorowicz, artista i músic jueu i queer de Palestina centrat en la resistència al colonialisme i al sionisme. M0nster.l4b: Norma Pérez i Lu Chieregati, projecte d'investigació que entrecreua les arts visuals, la coreografia, la performance i el",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Imatge1.optimized.730cd7ad.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Visites guiades ",
-    "Visites",
-    "Rutes i visites"
-   ],
-   "enlaces": {
-    "Web inscripcions": "https://inscripcions.barcelona.cat/expoguiada",
-    "Web": "https://ajuntament.barcelona.cat/lgtbi/ca/serveis/centre-lgtbi-de-barcelona"
-   },
-   "grupo": "Visitas",
-   "puntos": 5,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "con imagen +1"
-   ],
-   "n": 5
-  },
-  {
-   "id": "99400788100",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle \"Iaia: memòria històrica\"",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-20",
-   "dias": 5,
-   "lugar": "Sala Fènix",
-   "direccion": "C Riereta 31",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.37774197880728",
-   "lon": "2.1690774017656755",
-   "precios": [
-    "Entrada general: 20.8 € Anticipada: 18,80 € (+ despeses de gestió)"
-   ],
-   "horario": "Dies Hores Preus Observacions Dimecres, dijous, divendres, dissabte i diumenge a les 20.00 h Entrada general: 20.8 € Anticipada: 18,80 € (+ despeses de gestió) Durada: 60 minuts Dissabte 19: col·loqui post-funció amb l’historiador Jordi Barra",
-   "descripcion": "Des del balancí de la residència on viu la Mercedes repassa la seva llarga vida que és, també, la història de tots nosaltres. La República, la Guerra Civil, la dictadura i la transició no són només pàgines dels llibres d'història, sinó que són fets que han marcat la vida de la Mercedes i de tota una generació. I és per això que, a l'explicar-nos-les, es barregen amb les històries més personals de la seva infància, joventut, família, amors… Tal com ens diu ella: per passar pàgina abans cal llegir-la i \"iaia, memòria històrica\" ens ajuda a llegir la vida d'una de les protagonistes, sovint oblidades, de la nostra història, i que és a la vegada la història de moltes de les nostres àvies. «Al pasado se le tiene que pasar página, pero primero se tiene que leer.» Fitxa artística: Creació i interpretació: Alba Valldaura Mirada externa: Jordi Dueso i Susana Borderia Cap tècnica: Gemma Abellan Producció executiva i distribució: Pau Gómez Fotografies: Transmutaciones i CCimagen Una producció d' Alba Valldaura i L'Embarral . Recomanat per a majors de 14 anys.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/iaia.optimized.dd7d2423.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Teatre"
-   ],
-   "enlaces": {
-    "Web venda d'entrades": "https://www.salafenix.com/"
-   },
-   "grupo": "Teatro",
-   "puntos": 8,
+   "grupo": "Música",
+   "puntos": 7,
    "motivos": [
     "categoría de agenda +2",
     "Ciutat Vella +3",
     "venta/reserva online +1",
-    "con imagen +1",
-    "fin de semana +1"
+    "con imagen +1"
    ],
-   "n": 6
+   "pases": [],
+   "n": 3
+  },
+  {
+   "id": "99400787921",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Llum naixent. Advent i Nadal —Integral de l’obra per a orgue de J. S. Bach III\"",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-15",
+   "dias": 1,
+   "lugar": "Oratori de Sant Felip Neri",
+   "direccion": "Pl Sant Felip Neri 5",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.383503275274116",
+   "lon": "2.1748197407965866",
+   "precios": [
+    "Entrada general: 22 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Dimarts a les 19.30 h Entrada general: 22 € (+ despeses de gestió)",
+   "descripcion": "Fitxa artística Juan de la Rubia, orgue Programa Dels 18 corals de Leipzig (Achtzehn Choräle von verschiedener Art): Nun komm, der Heiden Heiland, BWV 661.2 In Organo pleno, Canto fermo in Pedal Trio super Nun komm, der Heiden Heiland, BWV 660.3 À due Bassi e Canto fermo [in soprano] De l'Orgel-Büchlein: Nun komm, der Heiden Heiland, BWV 599 Herr Christ, der ein'ge Gottes Sohn / Herr Gott, nun sei gepreiset, BWV 601 Gott, durch deine Güte / Gottes Sohn ist kommen, BWV 600 Gottes Sohn ist kommen, BWV 703 Fughetta Fantasia en Do menor, BWV 1121 Gelobet seist du, Jesu Christ, BWV 722.2 De la tercera part del Clavier-Übung: Allein Gott in der Höh sei Ehr, BWV 676 À 2 Clav. et Ped. De la col·lecció Neumeister (Neumeister-Sammlung): Du Friedefürst, Herr Jesu Christ, BWV 1102 De l'Orgel-Büchlein: Lobt Gott, ihr Christen, allzugleich, BWV 609 Puer natus in Bethlehem, BWV 603 Gelobet seist du, Jesu Christ, BWV 604 Jesu, meine Freude, BWV 610 Vom Himmel hoch, da komm ich her, BWV 606 Dels sis corals Schübler(Sechs Choräle von verschiedener Art): Meine Seele erhebt den Herren, BWV 648 Wie schön leuchtet der Morgenstern, BWV 739 In dulci jubilo, BWV 729.2 Christum wir sollen loben schon / Was ",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.optimized.e8b778b3.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Instruments musicals",
+    "Música clàssica",
+    "Música Clàssica",
+    "Nadal",
+    "Música",
+    "Clàssica"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://www.palaumusica.cat/",
+    "E-mail": "taquilles@palaumusica.cat",
+    "Venda d'entrades": "93 295 72 07"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 4
+  },
+  {
+   "id": "99400791392",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"A taula!\"",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-17",
+   "dias": 1,
+   "lugar": "Pl. de les Obreres",
+   "direccion": "Avinguda de Vallcarca 35",
+   "distrito": "Gràcia",
+   "barrio": "Vallcarca i els Penitents",
+   "lat": "41.40842221831753",
+   "lon": "2.1484388405234074",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dimecres de 18.00 h a 19.00 h Entrada Gratuïta",
+   "descripcion": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/6.3_GRA_A_TAULA.optimized.ed7cb9ce.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 4,
+   "motivos": [
+    "categoría de agenda +2",
+    "Gràcia +1",
+    "con imagen +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-17",
+     "lugar": "Jard. d'Isabel Domínguez Paniagua",
+     "id": "99400791446"
+    }
+   ],
+   "n": 5
   },
   {
    "id": "99400791209",
    "fuente": "agenda-diaria-ampliada",
    "nombre": "Espectacle itinerant \"Voodoo Jazz Band\"",
    "inicio": "2026-12-16",
-   "fin": "2026-12-16",
+   "fin": "2026-12-20",
    "dias": 1,
    "lugar": "Inici: Rbla. del Raval, amb itinerari pels carrers del barri del Raval Sud",
    "direccion": "Rambla del Raval 1",
@@ -271,209 +257,141 @@
    "enlaces": {
     "Web": "https://www.barcelona.cat/nadal"
    },
-   "grupo": "Tradiciones",
+   "grupo": "Fiestas y tradiciones",
    "puntos": 6,
    "motivos": [
     "categoría de agenda +2",
     "Ciutat Vella +3",
     "con imagen +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-19",
+     "lugar": "Inici i fi: C. de la Creu Coberta, 26",
+     "id": "99400791303"
+    },
+    {
+     "inicio": "2026-12-17",
+     "lugar": "Inici: C. de Sants amb c. d'Alcolea   Final: C. de Sants amb c. d'Arizala",
+     "id": "99400791287"
+    },
+    {
+     "inicio": "2026-12-18",
+     "lugar": "Inici i fi: Pl. de la Trinitat, 14",
+     "id": "99400791448"
+    },
+    {
+     "inicio": "2026-12-18",
+     "lugar": "Itinerari musical amb inici i final al c. Huelva / Cantàbria",
+     "id": "99400791232"
+    },
+    {
+     "inicio": "2026-12-19",
+     "lugar": "Inici i finalització als jard. de Magalí",
+     "id": "99400791344"
+    },
+    {
+     "inicio": "2026-12-19",
+     "lugar": "Inici i finalització als jard. de Joaquim Ruyra",
+     "id": "99400791345"
+    },
+    {
+     "inicio": "2026-12-19",
+     "lugar": "Itinerari musical amb inici i final al c. Llull / Wellington",
+     "id": "99400791236"
+    },
+    {
+     "inicio": "2026-12-20",
+     "lugar": "Inici i fi: C. de Muntaner amb av. Diagonal",
+     "id": "99400791357"
+    },
+    {
+     "inicio": "2026-12-17",
+     "lugar": "Inici i fi: Pl. d'Artós",
+     "id": "99400791352"
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "99400791257",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"El Quinto Gros!\"",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-19",
+   "dias": 1,
+   "lugar": "Inici: Rbla. de Catalunya, 8   Final: Rbla. de Catalunya amb av. Diagonal",
+   "direccion": "Rambla de Catalunya 8",
+   "distrito": "Eixample",
+   "barrio": "la Dreta de l'Eixample",
+   "lat": "41.3879377379015",
+   "lon": "2.16801525750671",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dissabte de 12.00 h a 14.00 h Entrada Gratuïta",
+   "descripcion": "El Quinto Gros! és un únic vehicle itinerant, únic i original: un quadricicle coronat per una cabina des d'on un DJ posa música en directe tot el recorregut, que arrossega un remolc equipat amb un autèntic bombo de loteria. Música i joc popular es fusionen en un mateix carruatge que recorre els carrers de la ciutat portant l'esperit de la festa allà on va, sorprenent vianants i comerciants al seu pas.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "fin de semana +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-17",
+     "lugar": "Inici: C. de Pablo Iglesias, 113   Final: C. de Pablo Iglesias, 116",
+     "id": "99400791440"
+    }
    ],
    "n": 7
   },
   {
-   "id": "99400771946",
+   "id": "99400791259",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Sortides Culturals \"CosmoCaixa\"",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "dias": 1,
-   "lugar": "Centre Moral i Instructiu de Gràcia",
-   "direccion": "Carrer de Ros de Olano 9",
-   "distrito": "Gràcia",
-   "barrio": "la Vila de Gràcia",
-   "lat": "41.4011467607569",
-   "lon": "2.1547866320723554",
-   "precios": [
-    "Entrada general: 7 € Entrada socis: 4 €"
-   ],
-   "horario": "Dies Hores Preus Observacions Dimecres a les 10.15 h Entrada general: 7 € Entrada socis: 4 € Cal reservar plaça a la secretaria del Centre",
-   "descripcion": "Durant la visita podrem gaudir del Planetari, amb el seu sistema de projecció a cúpula completa, que ens ofereix una finestra al cosmos a través de projeccions de divulgació astronòmica i científica. Una experiència immersiva per viatjar més enllà del nostre planeta! També descobrirem la nova exposició temporal «Taurons. Els guardians de l'oceà». Fa 450 milions d'anys que aquests animals dominen els oceans del planeta. Han sobreviscut a cinc extincions globals i continuen sent peces clau per a l'equilibri dels ecosistemes marins. L'exposició ens acosta a l'origen de les primeres espècies de taurons i ens permet conèixer-ne la biologia, la diversitat i la importància ecològica a través de peces, instal·lacions i experiències que desmunten tòpics i revelen dades sorprenents. A més, recorrerem algunes de les exposicions permanents més destacades del museu: Restes i rastres , dedicada als fòssils i als processos de fossilització del mamut llanut. El Bosc inundat , que recrea un fragment de la selva amazònica brasilera. El Mur geològic , una mostra de la diversitat i la riquesa geològica del nostre planeta. Després de la visita, dinarem al self-service del CosmoCaixa, que ofereix servei",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/20261216_CosmoCaixa-724x1024.optimized.07057ece.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Rutes",
-    "Visites guiades ",
-    "Visites",
-    "Rutes i visites"
-   ],
-   "enlaces": {
-    "Web": "https://elcentregracia.cat/noticies/el-cosmocaixa-ens-espera-una-visita-al-cosmos-i-al-mon-dels-taurons/",
-    "Inscripcions": "93 218 19 64"
-   },
-   "grupo": "Visitas",
-   "puntos": 4,
-   "motivos": [
-    "categoría de agenda +2",
-    "Gràcia +1",
-    "con imagen +1"
-   ],
-   "n": 8
-  },
-  {
-   "id": "99400792092",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Visita guiada a la basílica de Santa María del Mar per a persones cuidadores",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "dias": 1,
-   "lugar": "Parròquia de Santa Maria del Mar - Basílica",
-   "direccion": "Pl Santa Maria 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "Sant Pere, Santa Caterina i la Ribera",
-   "lat": "41.38378222100998",
-   "lon": "2.182224949880879",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions Dimecres a les 11.00 h Entrada Gratuïta Cal inscripció prèvia La reserva és unipersonal per la persona que disposa de la Targeta Cuidadora",
-   "descripcion": "Santa Maria del Mar és un dels edificis més emblemàtics de Barcelona. La seva bellesa austera i harmoniosa la converteix en un referent del Gòtic Català. La visita està destinada a persones cuidadores de l'entorn proper a la persona cuidada i treballadores de la llar i les cures que disposin de Targeta Cuidadora. Places limitades. Cal inscripció prèvia a l'enllaç https://inscripcions.barcelona.cat/visita_santa_maria_bc_desembre_2026_targetacuidadora-ca/ o trucant al telèfon 93 413 21 21. La reserva és unipersonal per la persona que disposa de la Targeta Cuidadora. Punt de trobada: Porta del Born, Passeig del Born, 3 Cal ser-hi com a mínim 10 minuts abans de l'inici de la visita.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/20260212_TC_Santa_Maria_12_febrer.optimized.7c6aa86b.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Arquitectura",
-    "Visites guiades ",
-    "Visites",
-    "Rutes i visites"
-   ],
-   "enlaces": {
-    "Web inscripcions": "https://inscripcions.barcelona.cat/visita_santa_maria_bc_desembre_2026_targetacuidadora-ca/",
-    "Inscripcions": "93 413 21 21"
-   },
-   "grupo": "Visitas",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1"
-   ],
-   "n": 9
-  },
-  {
-   "id": "99400789514",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Visites guiades a l'Arxiu Històric de la Ciutat de Barcelona",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-16",
-   "dias": 1,
-   "lugar": "Arxiu Històric de la Ciutat de Barcelona",
-   "direccion": "Carrer de Santa Llúcia 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Barri Gòtic",
-   "lat": "41.38428528421699",
-   "lon": "2.175884529907404",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions Dimecres a les 12.30 h Entrada Gratuïta Cal reserva prèvia",
-   "descripcion": "El proper dimecres 16 de desembre a les 12.30 hores, tindrà lloc una visita guiada a l'edifici de la Casa de l'Ardiaca, amb inscripció gratuïta a través del correu electrònic: arxiuhistoric@bcn.cat La visita tindrà una durada prevista de 60 minuts i permetrà conèixer la part noble de l'edifici així com els fons i serveis de l'Arxiu.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Arxiu_Historic_de_la_Ciutat_de_Barcelona_conservacio.optimized.bb63f7e4.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Arquitectura",
-    "Visites guiades ",
-    "Visites",
-    "Rutes i visites"
-   ],
-   "enlaces": {
-    "Web": "https://ajuntament.barcelona.cat/arxiumunicipal/arxiuhistoric/ca/noticies/visites-guiades-a-larxiu-historic-del-quart-trimestre-41526",
-    "E-mail inscripcions": "arxiuhistoric@bcn.cat"
-   },
-   "grupo": "Visitas",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1"
-   ],
-   "n": 10
-  },
-  {
-   "id": "99400790351",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle \"Vademecum\"",
-   "inicio": "2026-12-17",
-   "fin": "2026-12-17",
-   "dias": 1,
-   "lugar": "Eixample Teatre",
-   "direccion": "C Aragó 140",
-   "distrito": "Eixample",
-   "barrio": "l'Antiga Esquerra de l'Eixample",
-   "lat": "41.385402500932365",
-   "lon": "2.1560514695464548",
-   "precios": [
-    "Entrada general de: 20 a 23 € (+ despeses de gestió)"
-   ],
-   "horario": "Dies Hores Preus Dijous a les 20.30 h Entrada general de: 20 a 23 € (+ despeses de gestió)",
-   "descripcion": "Benvinguts a l'hospital. Un lloc on les llistes d'espera semblen eternes, les urgències tenen les seves pròpies normes i qualsevol situació aparentment normal pot acabar convertint-se en un autèntic despropòsit. Dirigida per Fermí Fernàndez, Vademecum és una comèdia coral que, a través d'un ritme trepidant, personatges memorables i una acurada posada en escena, converteix consultes mèdiques, sales d'espera i passadissos d'hospital en el reflex més hilarant de la nostra societat. Una mare novell desesperada per aconseguir una visita pediàtrica, una influencer obsessionada amb les xarxes socials, professionals sanitaris desbordats, pacients impacients i altres personatges tan excèntrics com reconeixibles protagonitzen un espectacle on l'humor absurd, la sàtira i les situacions quotidianes es combinen per oferir una experiència plena de rialles. Més enllà de la comèdia, Vademecum parla de les nostres contradiccions, de la burocràcia, de la necessitat de ser escoltats i de la capacitat de trobar humor fins i tot en els moments més inesperats. Perquè tots, tard o d'hora, acabem passant per aquest hospital... i després de veure Vademecum, segur que no el tornareu a mirar de la mateixa ma",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/vademecum.optimized.94a220d1.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Teatre",
-    "Humor"
-   ],
-   "enlaces": {
-    "Web venda d'entrades": "https://www.eixampleteatre.cat"
-   },
-   "grupo": "Teatro",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "venta/reserva online +1",
-    "con imagen +1"
-   ],
-   "n": 11
-  },
-  {
-   "id": "99400679713",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Mercat del Llibre per Nadal al Mercat Dominical de Sant Antoni",
+   "nombre": "Espectacle itinerant \"Fail Again Ensemble\"",
    "inicio": "2026-12-17",
    "fin": "2026-12-19",
-   "dias": 3,
-   "lugar": "Mercat Dominical de Sant Antoni",
-   "direccion": "C Comte d'Urgell 1",
+   "dias": 1,
+   "lugar": "Inici i fi: C. de Sardenya, 273",
+   "direccion": "Carrer de Sardenya 273",
    "distrito": "Eixample",
-   "barrio": "Sant Antoni",
-   "lat": "41.378346693946646",
-   "lon": "2.1625012775133796",
+   "barrio": "la Sagrada Família",
+   "lat": "41.40205249105939",
+   "lon": "2.1749229991673644",
    "precios": [
     "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Dijous, divendres i dissabte de 09.00 h a 20.00 h Entrada Gratuïta",
-   "descripcion": "\"El Mercat de Nadal i la fira de Reis del Llibre Dominical de Sant Antoni\" vol mostrar-se com un espai d'intercanvi cultural, també, en la Campanya de Nadal. El \"Mercat de Nadal del Llibre Dominical de Sant Antoni vol tornar a mostrar la riquesa i la seva diversitat literària amb una representació de nou paradistes, amb el Mercat de Sant Antoni com pilar i referent. Programació d'activitats: 17 i 18 de desembre : - Durant tota la jornada: Taules d'escriptors, amb presentació de llibres, signatures i trobades amb els lectors. -Tarda: Converses literàries amb escriptors. (a concretar horari) 19 de desembre -12h - Conversa literària amb escriptors. - Durant tota la jornada: Taules d'escriptors, presentacions i signatures de llibres.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/49126331018_ff692937b8_4k.optimized.8afe33e8.jpg",
+   "horario": "Dies Hores Preus Dissabte de 18.00 h a 20.00 h Entrada Gratuïta",
+   "descripcion": "Fail Again Ensemble és un projecte musical i performatiu d'improvisació contemporània, creat a finals de 2025, que treballa amb instruments acústics de vent, metall i percussió per intervenir en espais diversos i en col·laboració interdisciplinària. La proposta articula composicions escrites i obertes amb el llenguatge del Soundpainting, permetent la creació musical en temps real i l'adaptació a cada context específic.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.6_CV_FAIL_AGAIN_ENSEMBLE.optimized.b6fd9223.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Lletres i biblioteques",
-    "Mostres, Fires i Salons",
+    "Cercaviles",
     "Nadal",
-    "Fires, mostres i salons",
-    "Petits mercats ocasionals",
-    "Fires",
-    "Literatura",
-    "Fires, mostres i mercats ocasionals"
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
    ],
    "enlaces": {
-    "Web": "https://www.mercatdominicaldesantantoni.com/",
-    "X": "https://x.com/Bcn_Eixample/"
+    "Web": "https://www.barcelona.cat/nadal"
    },
-   "grupo": "Tradiciones",
+   "grupo": "Fiestas y tradiciones",
    "puntos": 6,
    "motivos": [
     "categoría de agenda +2",
@@ -481,45 +399,24 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 12
-  },
-  {
-   "id": "99400790089",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Ruta guiada 'Ofrena a lxs mortxs que ens acompanyen. Una ruta anticolonial amb el passat davant'",
-   "inicio": "2026-12-17",
-   "fin": "2026-12-17",
-   "dias": 1,
-   "lugar": "Catedral de Barcelona (Pla de la Seu, s/n)",
-   "direccion": "Pla de la Seu 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Barri Gòtic",
-   "lat": "41.38425392967717",
-   "lon": "2.1758673829595696",
-   "precios": [
-    "Entrada Gratuïta"
+   "pases": [
+    {
+     "inicio": "2026-12-19",
+     "lugar": "Inici i fi: C. de Sant Jordi, 6",
+     "id": "99400791299"
+    },
+    {
+     "inicio": "2026-12-18",
+     "lugar": "Inici i fi: C. del Tajo, 71",
+     "id": "99400791401"
+    },
+    {
+     "inicio": "2026-12-17",
+     "lugar": "Inici i fi: Pcta. de l'Oca",
+     "id": "99400791229"
+    }
    ],
-   "horario": "Dies Hores Preus Observacions Dijous a les 17.00 h Entrada Gratuïta Cal inscripció prèvia a partir del 16 de novembre",
-   "descripcion": "Un recorregut històric per Ciutat Vella per visibilitzar com els processos colonials, la supremacia blanca i el tràfic de persones esclavitzades (tant africanes com indígenes) van finançar i construir la Barcelona moderna. La proposta refuta la idea que la presència de poblacions racialitzades a l'Estat espanyol sigui un fenomen migratori recent, i demostra que aquestes comunitats hem format part del teixit físic, cultural i sexual local des del 1493, sovint de manera invisible a causa de l'omissió en els registres històrics i la narrativa hegemònica. La ruta vincula la història local del racisme amb la imposició de l'heterosexualitat com a eina de dominació colonial. A través de cinc parades en punts clau —com la Catedral (on es va fer el primer baptisme d'indígenes taïnos), el monument a Colom o el carrer d'Avinyó—, s'analitzen les polítiques del desig, la dimensió íntima del racisme i l'explotació dels cossos subalternitzats. Un recorregut per reflexionar sobre com aquestes dinàmiques d'opressió i violència —però també de resistència— perviuen en la vida quotidiana actual, alhora que es fan ofrenes com a gest de respecte als cossos no blancs del passat que caminen amb nosaltres.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Imatge4.optimized.91f43854.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Rutes",
-    "Rutes i visites"
-   ],
-   "enlaces": {
-    "Web inscripcions": "https://inscripcions.barcelona.cat/rutaanticolonial",
-    "Web": "https://ajuntament.barcelona.cat/lgtbi/ca/serveis/centre-lgtbi-de-barcelona"
-   },
-   "grupo": "Visitas",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1"
-   ],
-   "n": 13
+   "n": 8
   },
   {
    "id": "99400791709",
@@ -558,7 +455,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 14
+   "pases": [],
+   "n": 9
   },
   {
    "id": "99400744219",
@@ -603,45 +501,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 15
-  },
-  {
-   "id": "99400758892",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle \"La Chochoctora\", a càrrec de  Henar Álvarez",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-19",
-   "dias": 2,
-   "lugar": "Teatre Coliseum",
-   "direccion": "G.V. Corts Catalanes 595",
-   "distrito": "Eixample",
-   "barrio": "la Dreta de l'Eixample",
-   "lat": "41.38819696920227",
-   "lon": "2.1661793796788946",
-   "precios": [
-    "Entrada general de: 26 a 30 € (+ despeses de gestió)"
-   ],
-   "horario": "Dies Hores Preus Observacions Divendres i dissabte a les 22.00 h Entrada general de: 26 a 30 € (+ despeses de gestió) Durada 90 minuts",
-   "descripcion": "Henar Álvarez torna al Teatre Coliseum amb el seu primer show en solitari: La Chochoctora La còmica madrilenya, que ara mateix suma gairebé un milió de seguidors a Instagram, no ha parat de créixer aquests últims anys. En molt poc temps, Henar ha passat d'escriure guions per altres, a presentar el seu propi programa. La seva naturalitat, el seu to reivindicatiu, el seu compromís amb el feminisme i el seu humor salvatge són algunes de les claus del seu èxit que, sense cap mena de dubte, també estan presents en aquest show de teatre. La Chochoctora és molt més que un espectacle d'stand up comedy, en el qual, Henar Álvarez, a més de posar-se la bata de la Chochoctora, el seu personatge més icònic, alça la seva veu crítica contra el sistema que oprimeix la sexualitat de les dones. Un show ple d'humor a través de la performance, les seves particulars versions de cançons amb lletres inèdites i la intervenció del públic en directe.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura3.optimized.07aec7a8.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Humor"
-   ],
-   "enlaces": {
-    "Web venda d'entrades": "https://www.balanaenviu.com/"
-   },
-   "grupo": "Teatro",
-   "puntos": 7,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "venta/reserva online +1",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "n": 16
+   "pases": [],
+   "n": 10
   },
   {
    "id": "99400784748",
@@ -680,125 +541,47 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 17
+   "pases": [],
+   "n": 11
   },
   {
-   "id": "99400781371",
+   "id": "99400790740",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle \"Vamos a tener que ir al psicólogo después de esto\", de Joaquim Bundó",
+   "nombre": "Mercadet d’artesania",
    "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "dias": 1,
-   "lugar": "Balmes Teatre",
-   "direccion": "Carrer de Balmes 137",
-   "distrito": "Eixample",
-   "barrio": "l'Antiga Esquerra de l'Eixample",
-   "lat": "41.39362271652966",
-   "lon": "2.15675429900674",
-   "precios": [
-    "Entrada general: 18 € (+ despeses de gestió)"
-   ],
-   "horario": "Dies Hores Preus Divendres a les 21.40 h Entrada general: 18 € (+ despeses de gestió)",
-   "descripcion": "Juan i Tomás posen fi a la seva relació després d'anys junts, però el que sembla una ruptura més o menys normal està a punt de convertir-se en un autèntic caos. La inesperada visita de l'àvia de Tomás, delicada del cor, els obliga a amagar la veritat i fingir que tot continua bé. El que no s'imaginen és que ella també guarda un secret: Esteban . Mentides, situacions surrealistes, secrets familiars, amor i girs inesperats es barregen en una comèdia esbojarrada en què res és el que sembla. Una nit en què tot pot passar i de la qual, probablement, sortiran pensant que sí… hauran d'anar al psicòleg després d'això!",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/psicologo.optimized.884571d8.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Teatre",
-    "Humor"
-   ],
-   "enlaces": {
-    "Web venda d'entrades": "https://teatrebalmes.com/"
-   },
-   "grupo": "Teatro",
-   "puntos": 7,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "venta/reserva online +1",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "n": 18
-  },
-  {
-   "id": "99400775783",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle familiar 'Dins la panxa del llop'",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "dias": 1,
-   "lugar": "Centre Cultural Albareda",
-   "direccion": "Carrer d'Albareda 22",
+   "fin": "2026-12-19",
+   "dias": 2,
+   "lugar": "La Lleialtat Santsenca",
+   "direccion": "Carrer d'Olzinelles 31",
    "distrito": "Sants-Montjuïc",
-   "barrio": "el Poble-sec",
-   "lat": "41.374005626997096",
-   "lon": "2.1732617379790393",
+   "barrio": "Sants",
+   "lat": "41.37291765088582",
+   "lon": "2.1366981790746196",
    "precios": [
     "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Observacions Divendres a les 17.30 h Entrada Gratuïta Cal reserva prèvia.",
-   "descripcion": "És hora de dinar, i cadascú s'espavila com pot per omplir la pan xa. No s'hi val a badar. Un seguit d'accidents, malentesos i en ganys fan que fins i tot els animals més espavilats acabin a la panxa d'algun company de fatigues. Cançons originals i fetes a mida que teixeixen un relat sorprenent i divertit, il·lustrat amb teatre d'ombres, teatrins de paper i titelles de cartró. Obriu bé els ulls i pareu les orelles! Espectacle gratuït del Barcelona Districte Cultural adreçat a infants de més de 2 anys amb inscripció prèvia a la web del centre Organitza: Centre Cultural Albareda",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Dins_la_panxa_del_llop.optimized.67217031.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Teatre",
-    "Titelles",
-    "Nadal"
-   ],
-   "enlaces": {
-    "Web inscripcions": "https://albareda.inscripcionscc.com",
-    "Web": "http://www.barcelona.cat/nadal"
-   },
-   "grupo": "Teatro",
-   "puntos": 5,
-   "motivos": [
-    "categoría de agenda +2",
-    "Sants-Montjuïc +1",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "n": 19
-  },
-  {
-   "id": "99400725243",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Itinerari teatral a l'espai de la Bayka",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "dias": 1,
-   "lugar": "Museu",
-   "direccion": "Carrer d'Aragó 255",
-   "distrito": "Eixample",
-   "barrio": "la Dreta de l'Eixample",
-   "lat": "41.39155351265378",
-   "lon": "2.1637754588196367",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions Divendres a les 11.00 h Entrada Gratuïta Cal inscripció prèvia",
-   "descripcion": "El punt de trobada és comunicarà dies abans de la sortida. La Bayka és una associació cultural i companyia de teatre de títeres i objectes: Els seus crea dors, Ola Muchin i Mauricio Rio bó, obren les portes del seu espai, capaç de transformar-se en un taller o en una sala d'assaig.",
+   "horario": "Dies Hores Preus Divendres de 17.00 h a 20.30 h Entrada Gratuïta Dissabte de 10.00 h a 20.00 h",
+   "descripcion": "Mercat d'artesania amb productors locals",
    "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Teatre",
-    "Visites guiades ",
-    "Visites",
-    "Rutes i visites"
+    "Mostres, Fires i Salons",
+    "Nadal",
+    "Petits mercats ocasionals"
    ],
    "enlaces": {
-    "Web": "https://ajuntament.barcelona.cat/ccivics/lamarina"
+    "Web": "http://www.barcelona.cat/nadal"
    },
-   "grupo": "Teatro",
-   "puntos": 5,
+   "grupo": "Mercados y ferias",
+   "puntos": 4,
    "motivos": [
     "categoría de agenda +2",
-    "Eixample +2",
+    "Sants-Montjuïc +1",
     "fin de semana +1"
    ],
-   "n": 20
+   "pases": [],
+   "n": 12
   },
   {
    "id": "99400744429",
@@ -843,49 +626,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 21
-  },
-  {
-   "id": "99400722501",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert del cor Girls!",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-19",
-   "dias": 1,
-   "lugar": "Mercat Barceloneta",
-   "direccion": "Plaça del Poeta Boscà 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "la Barceloneta",
-   "lat": "41.38024616800817",
-   "lon": "2.18928120267198",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Dissabte a les 12.00 h Entrada Gratuïta",
-   "descripcion": "",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/WhatsApp_Image_2026-11-20_at_14.09.55.optimized.519bb521.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Nadal",
-    "Música",
-    "Cant coral i cant gregorià",
-    "Cant coral",
-    "Concerts",
-    "Cant Coral"
-   ],
-   "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
-   },
-   "grupo": "Tradiciones",
-   "puntos": 7,
-   "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "n": 22
+   "pases": [],
+   "n": 13
   },
   {
    "id": "99400660826",
@@ -916,7 +658,7 @@
    "enlaces": {
     "Web": "https://www.barcelona.cat/nadal/ca"
    },
-   "grupo": "Tradiciones",
+   "grupo": "Circo",
    "puntos": 6,
    "motivos": [
     "categoría de agenda +2",
@@ -924,7 +666,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 23
+   "pases": [],
+   "n": 14
   },
   {
    "id": "99400660833",
@@ -956,7 +699,7 @@
    "enlaces": {
     "Web": "https://www.barcelona.cat/nadal/ca"
    },
-   "grupo": "Danza",
+   "grupo": "Circo",
    "puntos": 6,
    "motivos": [
     "categoría de agenda +2",
@@ -964,7 +707,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 24
+   "pases": [],
+   "n": 15
   },
   {
    "id": "99400765289",
@@ -1002,7 +746,7 @@
    "enlaces": {
     "Web venda d'entrades": "https://tarantosbarcelona.com"
    },
-   "grupo": "Tradiciones",
+   "grupo": "Música",
    "puntos": 8,
    "motivos": [
     "categoría de agenda +2",
@@ -1011,48 +755,53 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 25
+   "pases": [],
+   "n": 16
   },
   {
-   "id": "99400791259",
+   "id": "99400748725",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"Fail Again Ensemble\"",
+   "nombre": "Festa d'homenatge a la gent gran",
    "inicio": "2026-12-19",
    "fin": "2026-12-19",
    "dias": 1,
-   "lugar": "Inici i fi: C. de Sardenya, 273",
-   "direccion": "Carrer de Sardenya 273",
-   "distrito": "Eixample",
-   "barrio": "la Sagrada Família",
-   "lat": "41.40205249105939",
-   "lon": "2.1749229991673644",
+   "lugar": "Espai Albert Musons",
+   "direccion": "C Alzina 7",
+   "distrito": "Gràcia",
+   "barrio": "la Vila de Gràcia",
+   "lat": "41.406109902619455",
+   "lon": "2.1566813430892",
    "precios": [
     "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Dissabte de 18.00 h a 20.00 h Entrada Gratuïta",
-   "descripcion": "Fail Again Ensemble és un projecte musical i performatiu d'improvisació contemporània, creat a finals de 2025, que treballa amb instruments acústics de vent, metall i percussió per intervenir en espais diversos i en col·laboració interdisciplinària. La proposta articula composicions escrites i obertes amb el llenguatge del Soundpainting, permetent la creació musical en temps real i l'adaptació a cada context específic.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.6_CV_FAIL_AGAIN_ENSEMBLE.optimized.b6fd9223.jpg",
+   "horario": "Dies Hores Preus Dissabte a les 17.00 h Entrada Gratuïta",
+   "descripcion": "Tarda de ball amb música en directe, berenar popular, rifa i sorpreses",
+   "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Cercaviles",
     "Nadal",
+    "Populars, actes",
+    "Homenatges i ofrenes ",
+    "Festes populars",
+    "Homenatges",
     "Música",
-    "Cercaviles, cavalcades i rues",
-    "Cultura Popular"
+    "Cultura Popular",
+    "Més cultura",
+    "Festes populars i diades"
    ],
    "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
+    "Web": "https://festamajordegracia.cat/"
    },
-   "grupo": "Tradiciones",
-   "puntos": 6,
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 4,
    "motivos": [
     "categoría de agenda +2",
-    "Eixample +2",
-    "con imagen +1",
+    "Gràcia +1",
     "fin de semana +1"
    ],
-   "n": 26
+   "pases": [],
+   "n": 17
   },
   {
    "id": "99400767907",
@@ -1084,14 +833,56 @@
    "enlaces": {
     "Web": "https://www.acib.cat"
    },
-   "grupo": "Tradiciones",
+   "grupo": "Fiestas y tradiciones",
    "puntos": 6,
    "motivos": [
     "categoría de agenda +2",
     "Ciutat Vella +3",
     "fin de semana +1"
    ],
-   "n": 27
+   "pases": [],
+   "n": 18
+  },
+  {
+   "id": "99400792365",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Il·luminació de la Façana del Naixement de la Sagrada Família amb motiu del Nadal",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-21",
+   "dias": 3,
+   "lugar": "Temple Expiatori de la Sagrada Família - Basílica",
+   "direccion": "Carrer de Provença 450",
+   "distrito": "Eixample",
+   "barrio": "la Sagrada Família",
+   "lat": "41.40395313063026",
+   "lon": "2.173925859874078",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions Dissabte i dilluns a les 19.00 h, a les 19.45 h i a les 20.30 h Entrada Gratuïta Català Durada: 10 minuts a les 19.15 h, a les 20.00 h i a les 20.45 h Castellà Durada: 10 minuts a les 19.30 h, a les 20.15 h i a les 21.00 h Anglès Durada: 10 minuts Diumenge a les 19.00 h, a les 19.45 h i a les 20.30 h Castellà Durada: 10 minuts a les 19.30 h, a les 20.15 h i a les 21.0",
+   "descripcion": "Del 19 al 21 de desembre, a la façana del Naixement s'hi podrà veure un esdeveniment de llum i música amb una narració que permetrà descobrir el significat dels seus grups escultòrics, les escenes que representen el naixement de Jesús i la simbologia de cadascuna. Cada dia s'oferiran tres sessions: una en català, una en castellà i una en anglès. Horaris: 19 i 21 de desembre: català (19.00, 19.45 i 20.30 h), castellà (19.15, 20.00 i 20.45 h) i anglès (19.30, 20.15 i 21.00 h). 20 de desembre: castellà (19.00, 19.45 i 20.30 h), català (19.15, 20.00 i 20.45 h) i anglès (19.30, 20.15 i 21.00 h). Cada sessió tindrà una durada de 10 minuts.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/article.optimized.05a0b42c.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Horari atraccions il.luminacions, etc ",
+    "Horari atraccions i il.luminacions",
+    "Horaris Atraccions i il.l.uminacions",
+    "Nadal"
+   ],
+   "enlaces": {
+    "Web": "https://sagradafamilia.org/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 6,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 19
   },
   {
    "id": "99400791716",
@@ -1131,46 +922,53 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 28
+   "pases": [],
+   "n": 20
   },
   {
-   "id": "99400788357",
+   "id": "99400068926",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Passejada per la història de Sants 'L’Esport popular a Sants'",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-19",
+   "nombre": "29è Aplec Nadalenc amb les cobles Marinada, Mediterrània i Sant Jordi-Ciutat de Barcelona",
+   "inicio": "2026-12-20",
+   "fin": "2026-12-20",
    "dias": 1,
-   "lugar": "La Lleialtat Santsenca",
-   "direccion": "Carrer d'Olzinelles 31",
-   "distrito": "Sants-Montjuïc",
-   "barrio": "Sants",
-   "lat": "41.37291765088582",
-   "lon": "2.1366981790746196",
+   "lugar": "",
+   "direccion": "Passeig de Picasso 21",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.38633657544665",
+   "lon": "2.185381778970792",
    "precios": [
-    "Entrada general: 5 €"
+    "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Observacions Dissabte a les 11.00 h Entrada general: 5 € Cal reserva prèvia",
-   "descripcion": "Durant gran part del segle XIX l'esport va ser una pràctica exclusiva de la burgesia; amb l'arrencada del segle XX, a molts nuclis industrials com Sants va sorgir un esport popular on la competició passava a un segon terme per prioritzar pràctiques saludables, fer xarxa comunitària… La pràctica esportiva es democratitzava amb l'aparició de clubs esportius dedicats al futbol, el ciclisme, la natació o l'excursionisme.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Passejades-Historia-Sants_set_des_2026_baixa-scaled.optimized.f4312c53.jpg",
+   "horario": "Dies Hores Preus diumenge a les 10:30 h Entrada Gratuïta",
+   "descripcion": "Cobles/Intèrprets: Marinada, Mediterrània i Sant Jordi-Ciutat de Barcelona",
+   "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Rutes",
-    "Rutes i visites"
+    "Sardanes",
+    "Bals folcklòrics",
+    "Balls populars",
+    "Balls tradicionals",
+    "Nadal",
+    "Balls ",
+    "Balls folklòrics",
+    "Cultura Popular",
+    "Popular catalana"
    ],
    "enlaces": {
-    "Web venda d'entrades": "https://lleialtat.cat/passejadeshistoriasantst32026/"
+    "Web": "https://somsardana.cat/sardanisme/agenda/517682"
    },
-   "grupo": "Visitas",
+   "grupo": "Danza",
    "puntos": 6,
    "motivos": [
     "categoría de agenda +2",
-    "Sants-Montjuïc +1",
-    "venta/reserva online +1",
-    "con imagen +1",
+    "Ciutat Vella +3",
     "fin de semana +1"
    ],
-   "n": 29
+   "pases": [],
+   "n": 21
   },
   {
    "id": "99400713159",
@@ -1216,7 +1014,49 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 30
+   "pases": [],
+   "n": 22
+  },
+  {
+   "id": "99400701529",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "L'Escorça del Coll",
+   "inicio": "2026-12-20",
+   "fin": "2026-12-20",
+   "dias": 1,
+   "lugar": "Inici Parc de la Creueta, final Plaça Laguna Lanao",
+   "direccion": "Parc de la Creueta del Coll 0",
+   "distrito": "Gràcia",
+   "barrio": "el Coll",
+   "lat": "41.419341956334776",
+   "lon": "2.146530302751764",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Diumenge de 17.00 h a 19.00 h Entrada Gratuïta",
+   "descripcion": "Pensa els teus desitjos per a l'any que comença, perquè l'Escorça arriba al barri i caldrà estar a punt per rebre-la! Què és l'Escorça? L'Escorça és una criatura de la mare natura: asexuada, culturalment i religiosament neutra. Representa la força de recollir els desitjos del barri i transformar els mals de l'any. Un cop l'any apareix al barri del Coll, acompanyada de bèsties, gegants i capgrossos de les entitats del barri, en una celebració comunitària que marca l'inici del nou cicle. La Llegenda Cada any, l'Escorça baixa de la muntanya fins al Parc de la Creueta del Coll. Les persones assistents l'acompanyen amb llums i música fins a la plaça Laguna Lanao, on encén una foguera que simbolitza l'acomiadament dels neguits i l'obertura als bons desitjos del pròxim any. Podeu descarregar el seu conte o escoltar l'audioconte . Afectacions trànsit Calçades afectades al trànsit el proper diumenge dia 20 de desembre des de les 17:45 hores ( sortida cercavila) fins les 20:15 hores aproximadament ( arribada de la cercavila), per la celebració de l´arribada de l´Escorça del Coll: parc Creueta del Coll – Baixada de Sant Marià – Beat Almató –Font del Coll- Mora d´Ebre – Móra la Nova – Font del",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/escorca.optimized.f24a6f99.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cultura Popular",
+    "Cercaviles, cavalcades i rues",
+    "Cercaviles",
+    "Nadal"
+   ],
+   "enlaces": {
+    "E-mail inscripcions": "casalinfantil@ccelcoll.org"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Gràcia +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 23
   },
   {
    "id": "99400789822",
@@ -1256,7 +1096,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 31
+   "pases": [],
+   "n": 24
   },
   {
    "id": "99400789821",
@@ -1295,7 +1136,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 32
+   "pases": [],
+   "n": 25
   },
   {
    "id": "99400772128",
@@ -1334,7 +1176,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 33
+   "pases": [],
+   "n": 26
   },
   {
    "id": "99400789845",
@@ -1373,7 +1216,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 34
+   "pases": [],
+   "n": 27
   },
   {
    "id": "99400789255",
@@ -1411,7 +1255,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 35
+   "pases": [],
+   "n": 28
   },
   {
    "id": "99400788834",
@@ -1447,7 +1292,8 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 36
+   "pases": [],
+   "n": 29
   },
   {
    "id": "99400789442",
@@ -1485,47 +1331,47 @@
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 37
+   "pases": [],
+   "n": 30
   },
   {
-   "id": "99400789407",
+   "id": "99400789931",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle \"Agdistis / Ἄγδιστις\", de Joaquin Jara. Vidda Priego, Quelot Caro, Sandra Sotelo",
-   "inicio": "2026-12-17",
-   "fin": "2026-12-20",
-   "dias": 4,
-   "lugar": "Teatre",
-   "direccion": "C Verdaguer i Callís 12",
+   "nombre": "Exposició 'La Guerra Continua. Helnwein i Goya'",
+   "inicio": "2026-11-06",
+   "fin": "2027-02-07",
+   "dias": 94,
+   "lugar": "Museu Europeu d'Art Modern",
+   "direccion": "Carrer de la Barra de Ferro 5",
    "distrito": "Ciutat Vella",
    "barrio": "Sant Pere, Santa Caterina i la Ribera",
-   "lat": "41.38716868861964",
-   "lon": "2.1759098220293027",
+   "lat": "41.38494355675254",
+   "lon": "2.18032338969291",
    "precios": [
-    "Entrada general: 17 € Entrada anticipada: 15 € (+ despeses de gestió)"
+    "Entrada general : 13 € Entrada Reduïda : 10 € Estudiants Persones amb discapacitat Majors de 65 anys Descomptes: Carnet biblioteques ICOM Barcelona Card Carnet Jove Bus turístic Targeta Fnac Subscriptors de La Vanguardia Carnet TR3SC Socis RACC Entrada Gratuïta Nens fins als 10 anys"
    ],
-   "horario": "Dies Hores Preus Observacions Dijous, divendres, dissabte i diumenge a les 20.00 h Entrada general: 17 € Entrada anticipada: 15 € (+ despeses de gestió) Durada: 45 minuts",
-   "descripcion": "Acció escultòrica performativa. La peça recupera el ritual pagà com a forma de relació entre cossos, entorn i subjectes no humans, prenent com a eix Agdistis, divinitat intersexual vinculada a allò salvatge. En els mites clàssics, quan un heroi destruïa un monstre (un antic déu), eliminava també una forma de coexistència amb el món. Matar el monstre era imposar ordre: transformar allò híbrid, allò divers i allò desitjant en alguna cosa llegible i productiva. La performance entén l'escultura com un esdeveniment viu on cos, matèria, música i entorn actuen conjuntament. Des d'una sensibilitat propera a la teoria queer, la identitat apareix com una cosa fluida i inestable. Recomanat per majors de 16 anys.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/agdistis.optimized.da68b042.jpg",
+   "horario": "Dies Hores Preus Dimarts, dimecres, dijous i diumenge d'11:00 h a 19:00 h Entrada general : 13 € Entrada Reduïda : 10 € Estudiants Persones amb discapacitat Majors de 65 anys Descomptes: Carnet biblioteques ICOM Barcelona Card Carnet Jove Bus turístic Targeta Fnac Subscriptors de La Vanguardia Carnet TR3SC Socis RACC Entrada Gratuïta Nens fins als 10 anys Divendres i dissabte d'11.00 h a 20.00 h",
+   "descripcion": "El MEAM presenta La Guerra Continua , un diàleg inèdit entre dos mestres separats per dos segles: Francisco de Goya i Gottfried Helnwein. Davant dels uns vuitanta aiguaforts de ' Els desastres de la guerra' , realitzats entre 1810 i 1816, Helnwein respon amb la seva sèrie homònima, iniciada el 2007, un cicle de pintures i tècniques mixtes sobre la violència, l'explotació i la destrucció de la infància. Entre la cruesa de Goya i la teatralitat de Helnwein, l'exposició interroga la nostra mirada en l'era digital, saturada d'imatges que no deixen fora cap perversió. Quan és legítim representar l'horror? Què passa quan la violència es converteix en pur espectacle? Goya ho va arriscar tot en temps de la Inquisició. Per a Helnwein és una necessitat interior. Helnwein incorpora elements del còmic, nenes manga i personatges com l'Ànec Donald o el Mickey Mouse en escenes hiperrealistes que ens atrapen «amb els ulls oberts». Una cita imprescindible amb l'art que incomoda, commou i ens recorda que existeixen aliats en esperit.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura_de_pantalla_2026-11-03_121042.optimized.59ea3e29.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Instal.lacions",
-    "Performances",
-    "Instal·lacions",
-    "Exposicions"
+    "Exposicions",
+    "Pintura",
+    "Dibuix i pintura"
    ],
    "enlaces": {
-    "Web venda d'entrades": "http://www.anticteatre.com"
+    "Web": "https://www.meam.es/ca/exhibitions/164/la-guerra-continua-helnwein-i-goya.html"
    },
    "grupo": "Exposiciones",
-   "puntos": 6,
+   "puntos": 5,
    "motivos": [
     "Ciutat Vella +3",
-    "venta/reserva online +1",
     "con imagen +1",
     "fin de semana +1"
    ],
-   "n": 38
+   "pases": [],
+   "n": 31
   }
  ]
 }

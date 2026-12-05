@@ -6,7 +6,7 @@ y genera:
   data/shortlists/<lunes>.html   vista previa del email de validación
 
 Puntuación (transparente, se guarda por evento en "motivos"):
-  +2 categoría de agenda principal (música, teatro, danza, cine, tradiciones…)
+  +2 categoría que no depende del idioma (música, danza, circo, fiestas, ferias)
   +0..3 distrito céntrico (ver puntos_distrito)
   +1 tiene enlace de venta de entradas
   +1 tiene imagen
@@ -72,11 +72,27 @@ def elegibles(eventos, ws):
         e = dict(e, grupo=grupo(e))
         e["puntos"], e["motivos"] = puntuar(e, ws)
         if e["grupo"] == "Exposiciones":
+            if (e["nombre"] or "").lower().startswith("espectacle"):
+                continue  # espectáculo mal etiquetado como exposición en la fuente
             if e["dias"] <= CFG["exposicion_duracion_max_dias"]:
                 expos.append(e)
         elif e["dias"] <= CFG["duracion_max_dias"]:
             eventos_ok.append(e)
-    return eventos_ok, expos
+    return unir_repetidos(eventos_ok), unir_repetidos(expos)
+
+
+def unir_repetidos(lista):
+    """Un mismo espectáculo con varios pases (fechas o lugares) se muestra una sola vez."""
+    por_nombre = {}
+    for e in sorted(lista, key=lambda e: (-e["puntos"], e["inicio"])):
+        k = " ".join((e["nombre"] or "").lower().split())
+        if k not in por_nombre:
+            por_nombre[k] = dict(e, pases=[])
+        else:
+            base = por_nombre[k]
+            base["pases"].append({"inicio": e["inicio"], "lugar": e.get("lugar"), "id": e["id"]})
+            base["inicio"], base["fin"] = min(base["inicio"], e["inicio"]), max(base["fin"], e["fin"])
+    return list(por_nombre.values())
 
 
 def elegir(lista, n, tope_cat=None):
@@ -114,6 +130,8 @@ def fila(n, e):
     titulo = f'<a href="{html.escape(url)}">{nombre}</a>' if url else nombre
     precio = html.escape("; ".join(e["precios"])[:80]) or "—"
     lugar = html.escape(" · ".join(x for x in (e.get("lugar"), e.get("distrito")) if x))
+    if e.get("pases"):
+        lugar += f" <i>(+{len(e['pases'])} pase{'s' if len(e['pases']) > 1 else ''} más)</i>"
     return (f"<tr><td class=n>{n}</td><td><b>{titulo}</b><br><span class=m>{lugar}</span></td>"
             f"<td>{html.escape(fecha(e))}</td><td>{html.escape(e['grupo'])}</td><td>{precio}</td>"
             f"<td class=p title=\"{html.escape(', '.join(e['motivos']))}\">{e['puntos']}</td></tr>")
