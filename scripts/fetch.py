@@ -50,6 +50,23 @@ def target_week():
     return start, start + timedelta(days=6)
 
 
+DATASTORE = "https://opendata-ajuntament.barcelona.cat/data/api/3/action/datastore_search?limit=1000&resource_id="
+
+
+def datastore_all(resource_id):
+    """API CKAN oficial del portal (datastore_search), paginada de 1000 en 1000."""
+    recs, offset, total = [], 0, None
+    while True:
+        page = json.loads(get(f"{DATASTORE}{resource_id}&offset={offset}", timeout=120))
+        result = page["result"]
+        total = result.get("total", total)
+        batch = result.get("records", [])
+        recs.extend(batch)
+        offset += len(batch)
+        if not batch or (total is not None and offset >= total):
+            return recs
+
+
 def json_resource(dataset):
     meta = json.loads(get(CKAN + dataset, timeout=60))
     resources = meta["result"]["resources"]
@@ -121,12 +138,19 @@ def main():
     resumen = {"semana": [str(week_start), str(week_end)], "datasets": {}}
     candidatos = []
 
-    for dataset in CONFIG["datasets"]:
+    for src in CONFIG["sources"]:
+        dataset = src["name"]
         try:
-            url = json_resource(dataset)
-            print(f"[{dataset}] descargando {url}")
-            raw = get(url)
-            recs = records_of(json.loads(raw.decode("utf-8-sig")))
+            if src.get("method") == "datastore":
+                url = DATASTORE + src["resource_id"]
+                print(f"[{dataset}] consultando API datastore {src['resource_id']}")
+                recs = datastore_all(src["resource_id"])
+                raw = b""
+            else:
+                url = json_resource(dataset)
+                print(f"[{dataset}] descargando {url}")
+                raw = get(url)
+                recs = records_of(json.loads(raw.decode("utf-8-sig")))
         except Exception as exc:  # se registra y se sigue con el siguiente
             print(f"[{dataset}] ERROR: {exc}", file=sys.stderr)
             resumen["datasets"][dataset] = {"error": str(exc)}
