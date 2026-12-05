@@ -129,6 +129,50 @@ def event_range(flat):
     return s, e
 
 
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def text(html):
+    return re.sub(r"\s+", " ", TAG_RE.sub(" ", (html or "").replace("&nbsp;", " "))).strip()
+
+
+def prices(timetable):
+    cells = re.findall(r'class="timetable-price"[^>]*>(.*?)</td>', timetable or "", re.S)
+    return sorted({text(c) for c in cells if text(c)})
+
+
+def compact(rows):
+    """Agrupa las filas del CSV ampliado (varias por evento) en un evento por register_id."""
+    events = {}
+    for row in rows:
+        r = row["registro"]
+        rid = (r.get("register_id") or "").strip("\ufeff")
+        e = events.get(rid)
+        if e is None:
+            e = events[rid] = {
+                "id": rid, "fuente": row["dataset"],
+                "nombre": r.get("name"), "inicio": row["inicio"], "fin": row["fin"],
+                "dias": (date.fromisoformat(row["fin"]) - date.fromisoformat(row["inicio"])).days + 1,
+                "lugar": r.get("addresses_place"),
+                "direccion": " ".join(x for x in (r.get("addresses_road_name"), r.get("addresses_start_street_number")) if x),
+                "distrito": r.get("addresses_district_name"), "barrio": r.get("addresses_neighborhood_name"),
+                "lat": r.get("geo_epgs_4326_lat"), "lon": r.get("geo_epgs_4326_lon"),
+                "precios": prices(r.get("timetable")), "horario": text(r.get("timetable"))[:400],
+                "descripcion": text(r.get("body"))[:1200],
+                "imagen": r.get("image_data_image_optimized") or r.get("image_data_image") or None,
+                "imagen_licencia": r.get("image_data_type_license") or None,
+                "imagen_autor": r.get("image_data_author") or None,
+                "categorias": [], "enlaces": {},
+            }
+        cat = r.get("secondary_filters_name")
+        if cat and cat not in e["categorias"]:
+            e["categorias"].append(cat)
+        attr, val = r.get("values_attribute_name"), r.get("values_value")
+        if attr and val and attr not in e["enlaces"]:
+            e["enlaces"][attr] = val
+    return sorted(events.values(), key=lambda e: (e["dias"], e["inicio"]))
+
+
 def main():
     week_start, week_end = target_week()
     print(f"Semana objetivo: {week_start} → {week_end}")
@@ -180,8 +224,10 @@ def main():
         print(f"[{dataset}] {len(recs)} registros · {en_semana} en semana · {sin_fecha} sin fecha")
 
     tag = str(week_start)
+    eventos = compact(candidatos)
+    resumen["eventos_unicos"] = len(eventos)
     (DATA / "candidates" / f"{tag}.json").write_text(
-        json.dumps(candidatos, ensure_ascii=False, indent=1), encoding="utf-8")
+        json.dumps(eventos, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "candidates" / f"{tag}-resumen.json").write_text(
         json.dumps(resumen, ensure_ascii=False, indent=2), encoding="utf-8")
 
