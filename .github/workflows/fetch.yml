@@ -24,6 +24,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Descargar y filtrar
+        env:
+          OPENDATA_BCN_TOKEN: ${{ secrets.OPENDATA_BCN_TOKEN }}
         run: python scripts/fetch.py
       - name: Guardar resultados
         run: |

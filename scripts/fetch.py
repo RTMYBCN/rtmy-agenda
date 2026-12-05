@@ -27,8 +27,15 @@ UA = {"User-Agent": "rtmy-agenda/0.1 (+https://ricetomeetyou.fun)"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}")
 
 
+TOKEN = os.environ.get("OPENDATA_BCN_TOKEN", "").strip()
+
+
 def get(url, timeout=300):
-    req = urllib.request.Request(url, headers=UA)
+    headers = dict(UA)
+    if TOKEN:
+        # Método oficial de Open Data BCN: token de usuario en la cabecera Authorization
+        headers["Authorization"] = TOKEN
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
