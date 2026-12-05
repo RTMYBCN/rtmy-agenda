@@ -41,7 +41,7 @@ def get(url, timeout=300):
 
 
 def target_week():
-    override = CONFIG.get("week_start_override")
+    override = os.environ.get("WEEK_START") or CONFIG.get("week_start_override")
     if override:
         start = date.fromisoformat(override)
     else:

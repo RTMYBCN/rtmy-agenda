@@ -1,0 +1,49 @@
+"""Lee las casillas marcadas en el issue de la semana y guarda la selección.
+
+Uso: python scripts/selection_from_issue.py [<lunes>]
+- Sin argumento, usa el issue abierto más reciente con la etiqueta agenda-semanal.
+- Escribe data/selections/<lunes>.json y muestra los datos de cada evento elegido.
+Requiere gh autenticado con acceso al repositorio.
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO = "RTMYBCN/rtmy-agenda"
+
+
+def gh(*args):
+    return subprocess.run(["gh", *args, "-R", REPO], check=True, capture_output=True, text=True).stdout
+
+
+def main():
+    issues = json.loads(gh("issue", "list", "--label", "agenda-semanal", "--state", "open",
+                           "--json", "number,title,body,url", "--limit", "10"))
+    week = sys.argv[1] if len(sys.argv) > 1 else None
+    issue = None
+    for it in issues:
+        m = re.search(r"<!-- rtmy-agenda:(\d{4}-\d{2}-\d{2}) -->", it["body"])
+        if m and (week is None or m.group(1) == week):
+            issue, week = it, m.group(1)
+            break
+    if not issue:
+        print(json.dumps({"error": "No hay issue abierto de la agenda" + (f" para {week}" if week else "")}))
+        sys.exit(2)
+
+    marcados = sorted({int(n) for n in re.findall(r"^- \[[xX]\] \*\*(\d+)\*\*", issue["body"], re.M)})
+    sl = json.loads((ROOT / "data" / "shortlists" / f"{week}.json").read_text(encoding="utf-8"))
+    elegidos = [e for e in sl["eventos"] if e["n"] in marcados]
+    sel = {"semana": week, "issue": issue["number"], "issue_url": issue["url"], "seleccionados": marcados}
+    (ROOT / "data" / "selections").mkdir(parents=True, exist_ok=True)
+    (ROOT / "data" / "selections" / f"{week}.json").write_text(json.dumps(sel, ensure_ascii=False, indent=1), encoding="utf-8")
+    campos = ("n", "nombre", "inicio", "fin", "dias", "lugar", "direccion", "distrito", "precios", "horario",
+              "descripcion", "enlaces", "categorias", "grupo", "pases")
+    print(json.dumps({"semana": week, "issue": issue["number"], "seleccionados": marcados,
+                      "eventos": [{k: e.get(k) for k in campos} for e in elegidos]}, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()

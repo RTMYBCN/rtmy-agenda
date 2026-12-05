@@ -28,6 +28,9 @@ MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "
 def week_start():
     if len(sys.argv) > 1:
         return date.fromisoformat(sys.argv[1])
+    import os
+    if os.environ.get("WEEK_START"):
+        return date.fromisoformat(os.environ["WEEK_START"])
     if SETTINGS.get("week_start_override"):
         return date.fromisoformat(SETTINGS["week_start_override"])
     t = date.today()
@@ -155,7 +158,7 @@ span.m{{color:#6b5f57;font-size:13px}} a{{color:#b5482b}}
 </style></head><body>
 <h1>Agenda de Barcelona · semana del {ws.day} al {we.day} de {MESES[we.month-1]}</h1>
 <p class="s">Preselección automática para validar. Fuente: Open Data BCN (Ajuntament de Barcelona), CC BY 4.0.</p>
-<div class="box"><b>Cómo validar:</b> responde con los números que quieres publicar (por ejemplo: 1, 4, 7, 12, 31).
+<div class="box"><b>Cómo validar:</b> marca en GitHub las casillas de los eventos que quieres publicar.
 Los textos se traducirán y reescribirán en ES/EN al preparar las fichas.<br>
 <b>Origen de la lista:</b> {stats['total']} eventos esa semana → {stats['elegibles']} cumplen el criterio → se muestran los {len(eventos)} con más puntos (máx. {CFG['max_por_categoria']} por tipo) + {len(expos)} exposiciones.</div>
 <h2>Eventos de la semana</h2><table>{cab}{filas_ev}</table>
@@ -178,6 +181,7 @@ def main():
     (out / f"{ws}.json").write_text(json.dumps(
         {"semana": str(ws), "stats": stats, "eventos": numerada}, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / f"{ws}.html").write_text(render(ws, sel, sel_ex, stats), encoding="utf-8")
+    Path("/tmp/week.txt").write_text(str(ws))
     print(f"{stats['total']} eventos → {len(ok)} elegibles + {len(ex)} expos → {len(sel)} + {len(sel_ex)} preseleccionados")
 
 
