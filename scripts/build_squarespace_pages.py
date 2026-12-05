@@ -74,6 +74,8 @@ for lang, c in CFG.items():
     cabecera = between(src, '<div class="rtmy-lang-banner"', '</aside>')
     cabecera = re.sub(r'(data-enlace="version_(?:en|es)" href=")[^"]*"', lambda m: m.group(1) + c["other"] + '"', cabecera)
     cabecera = re.sub(r'(href=")[^"]*("[^>]*data-enlace="version_en"|)', r'\1\2', cabecera) if False else cabecera
+    cabecera = re.sub(r' class="rtmy-active"', '', cabecera)
+    cabecera = re.sub(r'(<a [^>]*class="[^"]*)\s*\brtmy-active\b', r'\1', cabecera)
     blog_li = re.search(r'\n(\s*)<li><a data-enlace="blog"[^\n]*</li>', cabecera)
     cabecera = cabecera.replace(blog_li.group(0), f'\n{blog_li.group(1)}<li><a data-enlace="agenda" data-txt="nav_agenda" href="{c["slug"]}">{c["nav_label"]}</a></li>' + blog_li.group(0), 1)
 

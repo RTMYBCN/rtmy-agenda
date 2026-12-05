@@ -14,7 +14,8 @@
     var label = en ? "What's on" : 'Agenda';
     document.querySelectorAll('.rtmy-pie ul, #rtmyMobileMenu ul').forEach(function (ul) {
       if (ul.querySelector('a[href="' + href + '"]')) return;
-      var blog = ul.querySelector('a[data-enlace="blog"]');
+      var blog = ul.querySelector('a[data-enlace="blog"]') ||
+        [].filter.call(ul.querySelectorAll('a[href]'), function (a) { return /^\/(esp|eng)\/blog\/?$/.test(a.getAttribute('href')); })[0];
       if (!blog) return;
       var li = document.createElement('li');
       var a = document.createElement('a');
