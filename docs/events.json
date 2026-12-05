@@ -1,7 +1,8 @@
 {
- "generado": "2026-12-05T16:16+01:00",
+ "generado": "2026-12-05T17:22+01:00",
  "semanas": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-21"
  ],
  "atribucion": "Open Data BCN (Ajuntament de Barcelona), CC BY 4.0",
  "eventos": [
@@ -326,6 +327,38 @@
    "id": "2026-12-14-19"
   },
   {
+   "n": 1,
+   "categoria": "fiestas",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-21",
+   "hora": {
+    "es": "Pases en inglés: 19:30, 20:15 y 21:00 (10 min)",
+    "en": "English sessions: 7:30 pm, 8:15 pm and 9 pm (10 min)"
+   },
+   "lugar": {
+    "es": "Sagrada Família, fachada del Nacimiento",
+    "en": "Sagrada Família, Nativity façade"
+   },
+   "direccion": {
+    "es": "C/ de Provença, 450",
+    "en": "C/ de Provença, 450"
+   },
+   "precio": {
+    "es": "Entrada libre",
+    "en": "Free"
+   },
+   "url": "https://sagradafamilia.org/nadal",
+   "es": {
+    "titulo": "La fachada del Nacimiento se ilumina por Navidad",
+    "descripcion": "Durante tres noches, luz y música recorren los grupos escultóricos de la fachada del Nacimiento mientras una narración explica las escenas que Gaudí imaginó. Cada pase dura diez minutos y hay sesiones en inglés, así que cualquiera puede seguir la historia."
+   },
+   "en": {
+    "titulo": "The Nativity façade lights up for Christmas",
+    "descripcion": "For three evenings, light and music sweep across the sculptures of the Nativity façade while a narration walks you through the scenes Gaudí imagined. Each show lasts ten minutes and there are sessions in English, so you can follow the whole story."
+   },
+   "id": "2026-12-21-1"
+  },
+  {
    "n": 22,
    "categoria": "musica",
    "inicio": "2026-12-20",
@@ -356,6 +389,38 @@
     "descripcion": "A Catalan Christmas oratorio from the early 1900s, with orchestra, soloists and four choirs, two of them children's choirs. Rounded off with Guinovart's Christmas Suite."
    },
    "id": "2026-12-14-22"
+  },
+  {
+   "n": 4,
+   "categoria": "musica",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "hora": {
+    "es": "19:00",
+    "en": "7 pm"
+   },
+   "lugar": {
+    "es": "Palau de la Música Catalana",
+    "en": "Palau de la Música Catalana"
+   },
+   "direccion": {
+    "es": "C/ Palau de la Música, 4-6",
+    "en": "C/ Palau de la Música, 4-6"
+   },
+   "precio": {
+    "es": "De 22 a 35 €",
+    "en": "€22–35"
+   },
+   "url": "https://www.palaumusica.cat/en/a-nocte-temporis-van-mechelen_1624038",
+   "es": {
+    "titulo": "Navidad barroca con A Nocte Temporis",
+    "descripcion": "El tenor Reinoud van Mechelen dirige su conjunto A Nocte Temporis y a cuatro jóvenes solistas en un programa de Bach, Händel y Rameau, en el concierto de Navidad de la Fundació Salvat. Barroco luminoso bajo la claraboya modernista del Palau."
+   },
+   "en": {
+    "titulo": "A baroque Christmas with A Nocte Temporis",
+    "descripcion": "Tenor Reinoud van Mechelen leads his ensemble A Nocte Temporis and four young soloists through Bach, Handel and Rameau at the Fundació Salvat Christmas concert. Bright baroque music under the Palau's famous stained-glass skylight."
+   },
+   "id": "2026-12-21-4"
   }
  ]
 }

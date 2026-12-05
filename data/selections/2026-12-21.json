@@ -1,0 +1,39 @@
+{
+ "semana": "2026-12-21",
+ "issue": 1,
+ "issue_url": "https://github.com/RTMYBCN/rtmy-agenda/issues/1",
+ "origen": "comentario+email (intersección)",
+ "seleccionados": [
+  1,
+  4,
+  12
+ ],
+ "seleccion_email": [
+  1,
+  2,
+  3,
+  4,
+  8,
+  9,
+  12,
+  13,
+  16,
+  17,
+  18,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "seleccion_comentario_github": [
+  1,
+  4,
+  7,
+  12
+ ],
+ "nota": "Dos selecciones distintas en el issue (comentario de RiceToMeetYou y respuesta por email sin remitente ni hora verificables). Ante la duda, solo se tratan los eventos marcados en ambas."
+}
