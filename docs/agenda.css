@@ -1,0 +1,67 @@
+/* RTMY · Agenda de Barcelona — estilos de la página (tokens del Brand Kit v1.0, 06/11/2026) */
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
+
+#rtmy-agenda {
+  --granate: #741C1C; --granate-hover: #8A2424; --granate-profundo: #5C1616;
+  --crema-000: #FBF7EE; --crema-100: #F6EFDF; --arena-200: #EFE4CC; --tinte: #F6E2E0;
+  --tinta-900: #241512; --tinta-700: #4A3630; --tinta-500: #7A6A63;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  font-family: "Poppins", system-ui, sans-serif; color: var(--tinta-900);
+  background: var(--crema-000); line-height: 1.55; font-size: 16px;
+}
+#rtmy-agenda *, #rtmy-agenda *::before, #rtmy-agenda *::after { box-sizing: border-box; }
+#rtmy-agenda .ag-wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+/* Hero */
+#rtmy-agenda .ag-hero { position: relative; padding: 64px 20px 40px; overflow: hidden; }
+#rtmy-agenda .ag-eyebrow { font-family: "Space Mono", monospace; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--granate); margin: 0 0 14px; }
+#rtmy-agenda h1 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; line-height: 1.03; letter-spacing: .01em; color: var(--granate); margin: 0 0 18px; font-size: clamp(40px, 7vw, 72px); max-width: 14ch; }
+#rtmy-agenda h1 .lema { display: block; color: var(--tinta-900); }
+#rtmy-agenda .ag-intro { font-size: 18px; max-width: 60ch; color: var(--tinta-700); margin: 0; }
+#rtmy-agenda .ag-sticker { position: absolute; right: 4%; top: 48px; width: 150px; transform: rotate(8deg); pointer-events: none; }
+
+/* Secciones por día */
+#rtmy-agenda .ag-day { padding: 28px 0 8px; border-top: 1px solid var(--arena-200); }
+#rtmy-agenda h2 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; line-height: 1.12; color: var(--tinta-900); margin: 0 0 18px; }
+#rtmy-agenda h2 small { font-family: "Space Mono", monospace; font-size: 13px; letter-spacing: .08em; color: var(--granate); margin-left: 10px; }
+#rtmy-agenda .ag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin-bottom: 20px; }
+
+/* Ficha */
+#rtmy-agenda .ag-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+#rtmy-agenda .ag-when { font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 17px; letter-spacing: .02em; color: var(--tinta-900); }
+#rtmy-agenda .ag-card { background: #fff; border: 1px solid var(--arena-200); border-radius: 14px; padding: 20px 20px 18px; display: flex; flex-direction: column; }
+#rtmy-agenda .ag-cat { align-self: flex-start; font-family: "Space Mono", monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; background: var(--tinte); color: var(--granate); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+#rtmy-agenda h3 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 21px; line-height: 1.12; margin: 0 0 10px; color: var(--granate); }
+#rtmy-agenda .ag-meta { list-style: none; margin: 0 0 12px; padding: 0; font-size: 14px; color: var(--tinta-700); }
+#rtmy-agenda .ag-meta li { margin: 2px 0; }
+#rtmy-agenda .ag-meta b { font-family: "Space Mono", monospace; font-weight: 700; font-size: 12px; letter-spacing: .04em; color: var(--tinta-500); text-transform: uppercase; margin-right: 6px; }
+#rtmy-agenda .ag-desc { font-size: 15px; margin: 0 0 16px; flex: 1; }
+#rtmy-agenda .ag-link { align-self: flex-start; font-weight: 700; font-size: 14px; color: var(--granate); text-decoration: none; border-bottom: 2px solid var(--granate); padding-bottom: 1px; transition: color .2s var(--ease), border-color .2s var(--ease); }
+#rtmy-agenda .ag-link:hover { color: var(--granate-hover); border-color: var(--granate-hover); }
+
+/* Bloque taller (bloque granate) */
+#rtmy-agenda .ag-cont { border-top: 0; padding-top: 0; }
+#rtmy-agenda .ag-cta { position: relative; background: var(--granate); color: #fff; border-radius: 18px; padding: 36px 32px; margin: 36px 0; overflow: hidden; }
+#rtmy-agenda .ag-cta .ag-eyebrow { color: rgba(255,255,255,.65); }
+#rtmy-agenda .ag-cta h2 { color: #fff; font-size: clamp(26px, 4vw, 36px); max-width: 18ch; }
+#rtmy-agenda .ag-cta p { color: rgba(255,255,255,.82); max-width: 52ch; margin: 0 0 20px; }
+#rtmy-agenda .ag-btn { display: inline-block; background: var(--crema-000); color: var(--granate); font-weight: 700; text-decoration: none; padding: 12px 22px; border-radius: 999px; transition: background .2s var(--ease); }
+#rtmy-agenda .ag-btn:hover { background: var(--crema-100); }
+#rtmy-agenda .ag-cta .ag-sticker { top: auto; bottom: -10px; right: 24px; width: 130px; transform: rotate(-10deg); }
+
+/* Pie */
+#rtmy-agenda .ag-foot { font-size: 13px; color: var(--tinta-500); padding: 20px 20px 48px; border-top: 1px solid var(--arena-200); }
+#rtmy-agenda .ag-empty { padding: 32px 0; color: var(--tinta-700); }
+
+/* Movimiento: pausado (Brand Kit): solo fade-up, sin rebotes */
+#rtmy-agenda .ag-reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+#rtmy-agenda .ag-reveal.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { #rtmy-agenda .ag-reveal { opacity: 1; transform: none; transition: none; } }
+
+@media (max-width: 720px) {
+  #rtmy-agenda .ag-hero { padding-top: 40px; }
+  #rtmy-agenda .ag-hero .ag-eyebrow, #rtmy-agenda h1 { max-width: calc(100% - 100px); }
+  #rtmy-agenda .ag-sticker { width: 96px; top: 24px; right: 2%; }
+  #rtmy-agenda .ag-cta { padding: 28px 22px 90px; }
+  #rtmy-agenda .ag-cta .ag-sticker { width: 96px; }
+}

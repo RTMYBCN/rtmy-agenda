@@ -1,0 +1,52 @@
+<!-- =========================================================
+     RTMY · AGENDA DE BARCELONA (ES) — Bloque de código de Squarespace
+     Pegar entero en un bloque "Código" (modo HTML) de la página /esp/agenda-barcelona
+     ========================================================= -->
+
+<!-- ================= TEXTOS (edita solo esta parte) ================= -->
+<script>
+window.RTMY_AGENDA = {
+  "idioma": "es",
+  "datos": "https://rtmybcn.github.io/rtmy-agenda/",
+  "etiquetas": {
+    "hora": "Hora",
+    "hasta": "Hasta el",
+    "donde": "Dónde",
+    "precio": "Precio",
+    "enlace": "Más info y entradas"
+  },
+  "categorias": {
+    "musica": "Música",
+    "calle": "En la calle",
+    "fiestas": "Fiestas",
+    "exposicion": "Exposición"
+  },
+  "tituloSemana": "Planes de la semana",
+  "tituloExpos": "Exposiciones toda la semana",
+  "taller": {
+    "antetitulo": "Taller de paella en Barcelona",
+    "titulo": "Haces tu propia paella. La de verdad.",
+    "texto": "En nuestro taller de El Raval cocinas tu paella de principio a fin, con copa de cava de bienvenida, una tapa, dos vinos y postre. Sin experiencia previa, en español o en inglés. 69 € por persona.",
+    "boton": "Reserva tu sitio",
+    "url": "PEGAR-AQUI-URL-PAGINA-TALLER-ES"
+  },
+  "sticker": true,
+  "vacio": "Estamos preparando la agenda de la próxima semana. Vuelve el jueves.",
+  "error": "No hemos podido cargar la agenda. Prueba a recargar la página."
+};
+</script>
+
+<div id="rtmy-agenda" lang="es">
+  <header class="ag-hero ag-wrap">
+    <p class="ag-eyebrow">Agenda semanal · se actualiza cada jueves</p>
+    <h1><span class="keyword">Qué hacer en Barcelona</span> <span class="lema">esta semana</span></h1>
+    <p class="ag-intro">Conciertos, exposiciones y fiestas de calle que se disfrutan sin hablar el idioma. Cada jueves elegimos los planes de la semana siguiente y comprobamos fechas y precios en la web de cada organizador.</p>
+    <img class="ag-sticker" src="https://rtmybcn.github.io/rtmy-agenda/img/paella.webp" alt="Ilustración de una paella, sello de Rice to Meet You" width="150" height="150">
+  </header>
+<!-- ================= FIN TEXTOS (de aquí hacia abajo, no tocar) ================= -->
+
+  <div class="ag-wrap" data-ag-lista aria-live="polite"></div>
+  <footer class="ag-wrap ag-foot"><p>Fechas, horarios y precios comprobados en la web de cada organizador el día de la publicación. Pueden cambiar: confírmalos antes de ir. Datos de base: Open Data BCN (Ajuntament de Barcelona), licencia CC BY 4.0. Última actualización: <span data-ag-actualizado></span>.</p></footer>
+</div>
+<link rel="stylesheet" href="https://rtmybcn.github.io/rtmy-agenda/agenda.css">
+<script src="https://rtmybcn.github.io/rtmy-agenda/agenda.js" defer></script>
