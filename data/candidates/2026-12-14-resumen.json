@@ -7,10 +7,10 @@
     "agenda-diaria-ampliada": {
       "url": "https://opendata-ajuntament.barcelona.cat/data/api/3/action/datastore_search?limit=1000&resource_id=ffa6d773-7998-4e0f-8e98-c80abce7126f",
       "bytes": 0,
-      "total_registros": 83658,
-      "sin_fecha_detectada": 838,
-      "en_semana": 25605
+      "total_registros": 88549,
+      "sin_fecha_detectada": 1024,
+      "en_semana": 30400
     }
   },
-  "eventos_unicos": 1520
+  "eventos_unicos": 1235
 }
