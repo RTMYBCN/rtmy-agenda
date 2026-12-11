@@ -60,4 +60,5 @@ jobs:
       - name: Email con el enlace
         env:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
         run: python scripts/notify.py mail-shortlist "$WEEK" "$ISSUE_URL"
