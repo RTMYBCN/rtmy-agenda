@@ -1,8 +1,8 @@
 {
  "semana": "2026-12-14",
  "stats": {
-  "total": 1520,
-  "elegibles": 130
+  "total": 1235,
+  "elegibles": 106
  },
  "eventos": [
   {
@@ -70,11 +70,11 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Música",
-    "Jazz i blues",
     "Concerts",
     "Pop, jazz, rock, tecno",
-    "Jazz, blues"
+    "Jazz, blues",
+    "Música",
+    "Jazz i blues"
    ],
    "enlaces": {
     "Web": "https://tallerdemusics.com/ca/setmana-de-jazz-de-barcelona-2026/"
@@ -134,32 +134,114 @@
    "n": 3
   },
   {
-   "id": "99400787921",
+   "id": "99400786573",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert \"Llum naixent. Advent i Nadal —Integral de l’obra per a orgue de J. S. Bach III\"",
+   "nombre": "Concert \"Thana Alexa & Friends\"",
    "inicio": "2026-12-15",
    "fin": "2026-12-15",
    "dias": 1,
-   "lugar": "Oratori de Sant Felip Neri",
-   "direccion": "Pl Sant Felip Neri 5",
+   "lugar": "Jamboree 3",
+   "direccion": "Plaça Reial 18",
    "distrito": "Ciutat Vella",
    "barrio": "el Barri Gòtic",
-   "lat": "41.383503275274116",
-   "lon": "2.1748197407965866",
+   "lat": "41.379790742572375",
+   "lon": "2.1751625816640954",
    "precios": [
-    "Entrada general: 22 € (+ despeses de gestió)"
+    "Entrada general de: 28 a 32 € (+ despeses de gestió)"
    ],
-   "horario": "Dies Hores Preus Dimarts a les 19.30 h Entrada general: 22 € (+ despeses de gestió)",
-   "descripcion": "Fitxa artística Juan de la Rubia, orgue Programa Dels 18 corals de Leipzig (Achtzehn Choräle von verschiedener Art): Nun komm, der Heiden Heiland, BWV 661.2 In Organo pleno, Canto fermo in Pedal Trio super Nun komm, der Heiden Heiland, BWV 660.3 À due Bassi e Canto fermo [in soprano] De l'Orgel-Büchlein: Nun komm, der Heiden Heiland, BWV 599 Herr Christ, der ein'ge Gottes Sohn / Herr Gott, nun sei gepreiset, BWV 601 Gott, durch deine Güte / Gottes Sohn ist kommen, BWV 600 Gottes Sohn ist kommen, BWV 703 Fughetta Fantasia en Do menor, BWV 1121 Gelobet seist du, Jesu Christ, BWV 722.2 De la tercera part del Clavier-Übung: Allein Gott in der Höh sei Ehr, BWV 676 À 2 Clav. et Ped. De la col·lecció Neumeister (Neumeister-Sammlung): Du Friedefürst, Herr Jesu Christ, BWV 1102 De l'Orgel-Büchlein: Lobt Gott, ihr Christen, allzugleich, BWV 609 Puer natus in Bethlehem, BWV 603 Gelobet seist du, Jesu Christ, BWV 604 Jesu, meine Freude, BWV 610 Vom Himmel hoch, da komm ich her, BWV 606 Dels sis corals Schübler(Sechs Choräle von verschiedener Art): Meine Seele erhebt den Herren, BWV 648 Wie schön leuchtet der Morgenstern, BWV 739 In dulci jubilo, BWV 729.2 Christum wir sollen loben schon / Was ",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura.optimized.e8b778b3.jpg",
+   "horario": "Dies Hores Preus Dimarts a les 19.00 h i a les 20.45 h Entrada general de: 28 a 32 € (+ despeses de gestió)",
+   "descripcion": "«A jazz singer with a global perspective», va escriure The New York Times sobre la cantant Thana Alexa, nascuda a Nova York però d'origen croat i fluent en moltes llengües i estils, a banda de cofundadora i directora musical del Ponta Lopud Jazz Festival a Croàcia. Nosaltres la vam veure el 2024 com a cantant del grup del seu marit, el Bad Hombre d'Antonio Sánchez, en la nostra celebració del Dia Internacional del Jazz al passeig de Gràcia (aquest any hi va tornar com a convidada especial de Quiet Colors), però ara tenim l'oportunitat d'oferir-li debutar com a líder al festival amb el seu nou projecte i uns quants convidats estel·lars (segur que n'hi haurà més). La proposta de Thana Alexa per aquesta nit tan especial al Jamboree és oferir-nos un tast del que serà el seu pròxim disc, en què reimagina música que va dels Beatles i Björk fins a Nina Simone i Stevie Wonder. Al Jamboree, ens avisa ella mateixa, la idea és recrear la intimitat d'aquests duos amb l'afegit de loops vocals i efectes electrònics. Ens espera, segur, una intensa nit de jazz amb amics al rovell de Barcelona. Thana Alexa, veu i electrònica Convidats especials Shai Maestro, piano Christos Rafalides, vibràfon Anton",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1500x850-28181404.optimized.fb5455c1.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Música",
+    "Jazz i blues",
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Jazz, blues",
+    "Festival Internacional de Jazz de Barcelona",
+    "Festivals"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://www.jazz.barcelona"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 4
+  },
+  {
+   "id": "99400792068",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Festa 'Arriba l'hivern'",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-15",
+   "dias": 1,
+   "lugar": "Casal de Barri Comunitari Verdun",
+   "direccion": "Carrer de Luz Casanova 4",
+   "distrito": "Nou Barris",
+   "barrio": "Verdun",
+   "lat": "41.44337913476793",
+   "lon": "2.175882566322562",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dimarts a les 17.00 h Entrada Gratuïta",
+   "descripcion": "Espectacle familiar de Petit Maginga, el coro del Taller Cant de Joves Verdum, l'encesa de llums de l'arbre i berenar.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Menjars populars",
+    "Concerts",
+    "Cant coral",
+    "Cant Coral",
+    "Nadal",
+    "Música",
+    "Cant coral i cant gregorià"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/casalsdebarri/verdun"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 2,
+   "motivos": [
+    "categoría de agenda +2"
+   ],
+   "pases": [],
+   "n": 5
+  },
+  {
+   "id": "99400764264",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"El Messies de Händel - RIAS Kammerchor, AKAMUS & Doyle\"",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-16",
+   "dias": 1,
+   "lugar": "Palau de la Música Catalana",
+   "direccion": "Carrer del Palau de la Música 2",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.387339989243294",
+   "lon": "2.175165236946862",
+   "precios": [
+    "Entrada general de: 28 a 125 € + despeses de gestió"
+   ],
+   "horario": "Dies Hores Preus Dimecres a les 20.00 h Entrada general de: 28 a 125 € + despeses de gestió",
+   "descripcion": "Fitxa artística Julia Doyle, soprano Tim Mead, contratenor Thomas Hobbs, tenor Roderick Williams, baix RIAS Kammerchor Berlín Akademie für Alte Musik Berlín Justin Doyle, director Programa G. F. Händel: El Messies",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/image_grid.optimized.2f554ff2.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
     "Concerts",
-    "Instruments musicals",
     "Música clàssica",
-    "Música Clàssica",
-    "Nadal",
     "Música",
     "Clàssica"
    ],
@@ -177,253 +259,14 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 4
-  },
-  {
-   "id": "99400791392",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"A taula!\"",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-17",
-   "dias": 1,
-   "lugar": "Pl. de les Obreres",
-   "direccion": "Avinguda de Vallcarca 35",
-   "distrito": "Gràcia",
-   "barrio": "Vallcarca i els Penitents",
-   "lat": "41.40842221831753",
-   "lon": "2.1484388405234074",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Dimecres de 18.00 h a 19.00 h Entrada Gratuïta",
-   "descripcion": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/6.3_GRA_A_TAULA.optimized.ed7cb9ce.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Cercaviles",
-    "Nadal",
-    "Música",
-    "Cercaviles, cavalcades i rues",
-    "Cultura Popular"
-   ],
-   "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
-   },
-   "grupo": "Fiestas y tradiciones",
-   "puntos": 4,
-   "motivos": [
-    "categoría de agenda +2",
-    "Gràcia +1",
-    "con imagen +1"
-   ],
-   "pases": [
-    {
-     "inicio": "2026-12-17",
-     "lugar": "Jard. d'Isabel Domínguez Paniagua",
-     "id": "99400791446"
-    }
-   ],
-   "n": 5
-  },
-  {
-   "id": "99400791209",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"Voodoo Jazz Band\"",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-20",
-   "dias": 1,
-   "lugar": "Inici: Rbla. del Raval, amb itinerari pels carrers del barri del Raval Sud",
-   "direccion": "Rambla del Raval 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.37980702810626",
-   "lon": "2.1685044213322566",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Dimecres de 18.00 h a 20.00 h Entrada Gratuïta",
-   "descripcion": "La Voodoo Jazz Band és una banda que neix a Barcelona el 2018, emmarcada dins dels estils New Orleans i Swing de la primera meitat del segle XX. El seu enfocament principal és l'autenticitat en el so, harmonies i arranjaments, mantenint alhora una personalitat pròpia. El nom de la banda s'inspira en les tradicions màgico-religioses portades per les persones esclavitzades durant la diàspora africana i incorporades a la cultura popular del sud dels Estats Units.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.4_CV_VOODOO_JAZZ_BAND.optimized.ff834c1f.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Cercaviles",
-    "Nadal",
-    "Música",
-    "Cercaviles, cavalcades i rues",
-    "Cultura Popular"
-   ],
-   "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
-   },
-   "grupo": "Fiestas y tradiciones",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1"
-   ],
-   "pases": [
-    {
-     "inicio": "2026-12-19",
-     "lugar": "Inici i fi: C. de la Creu Coberta, 26",
-     "id": "99400791303"
-    },
-    {
-     "inicio": "2026-12-17",
-     "lugar": "Inici: C. de Sants amb c. d'Alcolea   Final: C. de Sants amb c. d'Arizala",
-     "id": "99400791287"
-    },
-    {
-     "inicio": "2026-12-18",
-     "lugar": "Inici i fi: Pl. de la Trinitat, 14",
-     "id": "99400791448"
-    },
-    {
-     "inicio": "2026-12-18",
-     "lugar": "Itinerari musical amb inici i final al c. Huelva / Cantàbria",
-     "id": "99400791232"
-    },
-    {
-     "inicio": "2026-12-19",
-     "lugar": "Inici i finalització als jard. de Magalí",
-     "id": "99400791344"
-    },
-    {
-     "inicio": "2026-12-19",
-     "lugar": "Inici i finalització als jard. de Joaquim Ruyra",
-     "id": "99400791345"
-    },
-    {
-     "inicio": "2026-12-19",
-     "lugar": "Itinerari musical amb inici i final al c. Llull / Wellington",
-     "id": "99400791236"
-    },
-    {
-     "inicio": "2026-12-20",
-     "lugar": "Inici i fi: C. de Muntaner amb av. Diagonal",
-     "id": "99400791357"
-    },
-    {
-     "inicio": "2026-12-17",
-     "lugar": "Inici i fi: Pl. d'Artós",
-     "id": "99400791352"
-    }
-   ],
    "n": 6
   },
   {
-   "id": "99400791257",
+   "id": "99400786575",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"El Quinto Gros!\"",
-   "inicio": "2026-12-17",
-   "fin": "2026-12-19",
-   "dias": 1,
-   "lugar": "Inici: Rbla. de Catalunya, 8   Final: Rbla. de Catalunya amb av. Diagonal",
-   "direccion": "Rambla de Catalunya 8",
-   "distrito": "Eixample",
-   "barrio": "la Dreta de l'Eixample",
-   "lat": "41.3879377379015",
-   "lon": "2.16801525750671",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Dissabte de 12.00 h a 14.00 h Entrada Gratuïta",
-   "descripcion": "El Quinto Gros! és un únic vehicle itinerant, únic i original: un quadricicle coronat per una cabina des d'on un DJ posa música en directe tot el recorregut, que arrossega un remolc equipat amb un autèntic bombo de loteria. Música i joc popular es fusionen en un mateix carruatge que recorre els carrers de la ciutat portant l'esperit de la festa allà on va, sorprenent vianants i comerciants al seu pas.",
-   "imagen": null,
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Cercaviles",
-    "Nadal",
-    "Música",
-    "Cercaviles, cavalcades i rues",
-    "Cultura Popular"
-   ],
-   "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
-   },
-   "grupo": "Fiestas y tradiciones",
-   "puntos": 5,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "fin de semana +1"
-   ],
-   "pases": [
-    {
-     "inicio": "2026-12-17",
-     "lugar": "Inici: C. de Pablo Iglesias, 113   Final: C. de Pablo Iglesias, 116",
-     "id": "99400791440"
-    }
-   ],
-   "n": 7
-  },
-  {
-   "id": "99400791259",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"Fail Again Ensemble\"",
-   "inicio": "2026-12-17",
-   "fin": "2026-12-19",
-   "dias": 1,
-   "lugar": "Inici i fi: C. de Sardenya, 273",
-   "direccion": "Carrer de Sardenya 273",
-   "distrito": "Eixample",
-   "barrio": "la Sagrada Família",
-   "lat": "41.40205249105939",
-   "lon": "2.1749229991673644",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Dissabte de 18.00 h a 20.00 h Entrada Gratuïta",
-   "descripcion": "Fail Again Ensemble és un projecte musical i performatiu d'improvisació contemporània, creat a finals de 2025, que treballa amb instruments acústics de vent, metall i percussió per intervenir en espais diversos i en col·laboració interdisciplinària. La proposta articula composicions escrites i obertes amb el llenguatge del Soundpainting, permetent la creació musical en temps real i l'adaptació a cada context específic.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.6_CV_FAIL_AGAIN_ENSEMBLE.optimized.b6fd9223.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Cercaviles",
-    "Nadal",
-    "Música",
-    "Cercaviles, cavalcades i rues",
-    "Cultura Popular"
-   ],
-   "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
-   },
-   "grupo": "Fiestas y tradiciones",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [
-    {
-     "inicio": "2026-12-19",
-     "lugar": "Inici i fi: C. de Sant Jordi, 6",
-     "id": "99400791299"
-    },
-    {
-     "inicio": "2026-12-18",
-     "lugar": "Inici i fi: C. del Tajo, 71",
-     "id": "99400791401"
-    },
-    {
-     "inicio": "2026-12-17",
-     "lugar": "Inici i fi: Pcta. de l'Oca",
-     "id": "99400791229"
-    }
-   ],
-   "n": 8
-  },
-  {
-   "id": "99400791709",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert \"Berni Gg\"",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
+   "nombre": "Concert \"Macy Gray\"",
+   "inicio": "2026-12-16",
+   "fin": "2026-12-16",
    "dias": 1,
    "lugar": "Sala Paral·lel 62",
    "direccion": "Avinguda del Paral·lel 62",
@@ -432,28 +275,111 @@
    "lat": "41.37518591544726",
    "lon": "2.169600853423022",
    "precios": [
-    "Entrada general: 11 €"
+    "Entrada general de: 30 a 45 € (+ despeses de gestió)"
    ],
-   "horario": "Dies Hores Preus Observacions Divendres a les 20.00 h Entrada general: 11 € Obertura de portes a les 19:30 hores.",
-   "descripcion": "Proper, honest i profundament lligat a la seva família i amics, Berni Gg fa una música que neix d'histories qüotidianes. Cada cançó és un tros de vida: les coses que s'estima, les que l'han fet créixer, madurar i els instants que vol guardar. Des de ben petit, la música ha estat el seu llenguatge per expresar el que les paraules soles no arriben a dir — i ara, per primer cop, vol cantar per la gent que l'ha acompanyat des del principi. Després del llançament del seu primer EP, Berni Gg torna a la seva Barcelona per debutar en directe al Club Paral·lel 62. Pocs concerts podran ser tan especials com aquest: el primer, a casa, amb la gent que ha cregut en ell des del primer dia. No t'ho perdis!",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/benigg.optimized.21b8d5d5.jpg",
+   "horario": "Dies Hores Preus Dimecres a les 20.30 h Entrada general de: 30 a 45 € (+ despeses de gestió)",
+   "descripcion": "Macy Gray és una de les veus més reconeixibles de l'R&amp;B i el soul contemporanis. El seu estil vocal inconfusible, el seu esperit funk i la seva capacitat per crear cançons honestes i profundament emotives l'han convertit en una artista única. Va saltar a la fama l'any 1999 amb el seu àlbum de debut, On How Life Is, certificat triple platí. Des d'aleshores, ha venut més de 25 milions de discos arreu del món i ha rebut cinc nominacions als premis Grammy, guanyant el guardó a la millor interpretació vocal pop per la seva icònica cançó «I Try». També ha estat reconeguda amb dos premis BRIT. Al llarg de la seva trajectòria ha col·laborat amb artistes com Ariana Grande, Bobby Brown i Galactic, i també ha desenvolupat una destacada carrera com a actriu. En els seus darrers treballs, com The Reset i el senzill «I AM», amb Big Freedia, Macy Gray continua combinant soul, R&amp;B i pop amb missatges d'identitat, resiliència i llibertat.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MacyGray_Admat_Photo-1-scaled.optimized.d3e03e9f.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
     "Concerts",
-    "Música"
+    "Música folklòrica i ètnica",
+    "Música",
+    "Músiques del món",
+    "Folklòrica i étnica"
    ],
    "enlaces": {
-    "Web venda d'entrades": "https://paral-lel62.cat/programacio/berni-gg-parallel62-cat/"
+    "Web venda d'entrades": "https://empremtes.com/"
    },
    "grupo": "Música",
-   "puntos": 8,
+   "puntos": 7,
    "motivos": [
     "categoría de agenda +2",
     "Ciutat Vella +3",
     "venta/reserva online +1",
-    "con imagen +1",
-    "fin de semana +1"
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 7
+  },
+  {
+   "id": "99400725634",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert de Nadal a la Plaça del Consell de la Vila",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "dias": 1,
+   "lugar": "Plaça Consell de la Vila",
+   "direccion": "Plaça del Consell de la Vila 1",
+   "distrito": "Sarrià-Sant Gervasi",
+   "barrio": "Sarrià",
+   "lat": "41.39929913953082",
+   "lon": "2.121838829995298",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dijous a les 18.30 h Entrada Gratuïta",
+   "descripcion": "Cantada de cançons de Nadal de tots els alumnes del dijous de l'EMM Can Ponsic, amb xocolatada final.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Menjars populars",
+    "Cant coral",
+    "Instruments musicals",
+    "Nadal",
+    "Concerts",
+    "Cant Coral",
+    "Música",
+    "Cant coral i cant gregorià"
+   ],
+   "enlaces": {
+    "Web": "https://ajuntament.barcelona.cat/escolesmusica/ca/emmcanponsic"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 2,
+   "motivos": [
+    "categoría de agenda +2"
+   ],
+   "pases": [],
+   "n": 8
+  },
+  {
+   "id": "99400791446",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"A taula!\"",
+   "inicio": "2026-12-17",
+   "fin": "2026-12-17",
+   "dias": 1,
+   "lugar": "Jard. d'Isabel Domínguez Paniagua",
+   "direccion": "Jardins d'Isabel Domínguez Paniagua 0",
+   "distrito": "Sant Andreu",
+   "barrio": "el Bon Pastor",
+   "lat": "41.43612955945953",
+   "lon": "2.2058136223247278",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dijous de 18.00 h a 19.00 h Entrada Gratuïta",
+   "descripcion": "\"A taula!\" és un espectacle còmic per a tots els públics protagonitzat per l'\"Stefi\", un personatge solitari i desconfiat que es troba sol el dia del dinar de Nadal. La casa se li fa gran —la taula, les cadires...— perquè no hi ha ningú amb qui compartir-la. Sota el to còmic i tendre, la proposta amaga una capa de lectura més profunda: la realitat de la gent gran que passa les festes en solitud.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/8.3_NUB_A_TAULA.optimized.4fec8168.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular",
+    "Música",
+    "Nadal"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 3,
+   "motivos": [
+    "categoría de agenda +2",
+    "con imagen +1"
    ],
    "pases": [],
    "n": 9
@@ -481,11 +407,11 @@
    "imagen_autor": null,
    "categorias": [
     "Concerts",
+    "Clàssica",
     "Música clàssica",
     "Música Clàssica",
     "Nadal",
-    "Música",
-    "Clàssica"
+    "Música"
    ],
    "enlaces": {
     "Web venda d'entrades": "https://www.palaumusica.cat/",
@@ -545,43 +471,217 @@
    "n": 11
   },
   {
-   "id": "99400790740",
+   "id": "99400791324",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Mercadet d’artesania",
+   "nombre": "Espectacle itinerant \"Barna Sabor Trubača\"",
    "inicio": "2026-12-18",
    "fin": "2026-12-19",
-   "dias": 2,
-   "lugar": "La Lleialtat Santsenca",
-   "direccion": "Carrer d'Olzinelles 31",
+   "dias": 1,
+   "lugar": "Inici: C. de Vila i Vilà amb c. de Carrera   Final: C. de Vila i Vilà amb c. Nou de la Rambla",
+   "direccion": "Carrer de Vila i Vilà 1",
    "distrito": "Sants-Montjuïc",
-   "barrio": "Sants",
-   "lat": "41.37291765088582",
-   "lon": "2.1366981790746196",
+   "barrio": "el Poble-sec",
+   "lat": "41.372582182452746",
+   "lon": "2.173926189337474",
    "precios": [
     "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Divendres de 17.00 h a 20.30 h Entrada Gratuïta Dissabte de 10.00 h a 20.00 h",
-   "descripcion": "Mercat d'artesania amb productors locals",
+   "horario": "Dies Hores Preus Dissabte de 12.00 h a 14.00 h Entrada Gratuïta",
+   "descripcion": "Barna Sabor Trubača és un col·lectiu musical amb base a Barcelona que reinterpreta la tradició balcànica des d'una mirada mediterrània, connectant l'energia de les Brass Bands romanís amb la cultura festiva de carrer.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.3_CV_BARNA_SABOR_TRUBACA.optimized.395a1bc8.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Sants-Montjuïc +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-18",
+     "lugar": "Inici i fi: C. de Biscaia, 452",
+     "id": "99400791447"
+    }
+   ],
+   "n": 12
+  },
+  {
+   "id": "99400791448",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"Voodoo Jazz Band\"",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-18",
+   "dias": 1,
+   "lugar": "Inici i fi: Pl. de la Trinitat, 14",
+   "direccion": "Plaça de la Trinitat 13",
+   "distrito": "Sant Andreu",
+   "barrio": "la Trinitat Vella",
+   "lat": "41.449711264631674",
+   "lon": "2.1903263473864296",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Divendres de 18.00 h a 20.00 h Entrada Gratuïta",
+   "descripcion": "La Voodoo Jazz Band és una banda que neix a Barcelona el 2018, emmarcada dins dels estils New Orleans i Swing de la primera meitat del segle XX. El seu enfocament principal és l'autenticitat en el so, harmonies i arranjaments, mantenint alhora una personalitat pròpia. El nom de la banda s'inspira en les tradicions màgico-religioses portades per les persones esclavitzades durant la diàspora africana i incorporades a la cultura popular del sud dels Estats Units.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.4_CV_VOODOO_JAZZ_BAND.optimized.ff834c1f.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 4,
+   "motivos": [
+    "categoría de agenda +2",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 13
+  },
+  {
+   "id": "99400748875",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Festa de Nadal amb xocolatada solidària",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-18",
+   "dias": 1,
+   "lugar": "Casal de Barri Bac de Roda - Poblenou",
+   "direccion": "Camí Antic de València 106",
+   "distrito": "Sant Martí",
+   "barrio": "el Poblenou",
+   "lat": "41.40680575086897",
+   "lon": "2.2039755474775142",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions Divendres a les 17.00 h Entrada Gratuïta Cal inscripció prèvia Places limitades",
+   "descripcion": "Gènere: Concert familiar i xocolatada Durada: 70 min",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Menjars populars",
+    "Nadal",
+    "Solidaritat i sensibilització",
+    "Concerts",
+    "Campanyes Solidàries",
+    "Campanyes",
+    "Música"
+   ],
+   "enlaces": {
+    "Web": "https://www.cdbacderodap9.org/"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 3,
+   "motivos": [
+    "categoría de agenda +2",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 14
+  },
+  {
+   "id": "99400769823",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Fira artesanal al Districte de Gràcia",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-18",
+   "dias": 1,
+   "lugar": "Passeig de Sant Joan, 187",
+   "direccion": "Passeig de Sant Joan 201",
+   "distrito": "Gràcia",
+   "barrio": "el Camp d'en Grassot i Gràcia Nova",
+   "lat": "41.40411824374676",
+   "lon": "2.162892387149475",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Divendres de 08.00 h a 21.00 h Entrada Gratuïta",
+   "descripcion": "",
    "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
     "Mostres, Fires i Salons",
     "Nadal",
-    "Petits mercats ocasionals"
+    "Fires, mostres i salons",
+    "Fires",
+    "Fires, mostres i mercats ocasionals"
    ],
    "enlaces": {
-    "Web": "http://www.barcelona.cat/nadal"
+    "Web": "https://www.barcelona.cat/nadal/ca"
    },
    "grupo": "Mercados y ferias",
    "puntos": 4,
    "motivos": [
     "categoría de agenda +2",
-    "Sants-Montjuïc +1",
+    "Gràcia +1",
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 12
+   "n": 15
+  },
+  {
+   "id": "99400749738",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Fira comercial d'olis i espècies",
+   "inicio": "2026-12-18",
+   "fin": "2026-12-18",
+   "dias": 1,
+   "lugar": "Plaça de Trilla",
+   "direccion": "Plaça de Trilla 1",
+   "distrito": "Gràcia",
+   "barrio": "la Vila de Gràcia",
+   "lat": "41.403479422112426",
+   "lon": "2.1523412727687736",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Divendres de 09.00 h a 21.00 h Entrada Gratuïta",
+   "descripcion": "",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Fires",
+    "Mostres, Fires i Salons",
+    "Nadal",
+    "Fires, mostres i salons",
+    "Fires, mostres i mercats ocasionals"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca"
+   },
+   "grupo": "Mercados y ferias",
+   "puntos": 4,
+   "motivos": [
+    "categoría de agenda +2",
+    "Gràcia +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 16
   },
   {
    "id": "99400744429",
@@ -605,16 +705,16 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Música",
-    "Clàssica",
-    "Música clàssica",
     "Concerts",
+    "Música clàssica",
     "Música Clàssica",
-    "Nadal"
+    "Nadal",
+    "Música",
+    "Clàssica"
    ],
    "enlaces": {
-    "Web venda d'entrades": "http://www.palaumusica.cat",
     "E-mail": "taquilles@palaumusica.cat",
+    "Web venda d'entrades": "http://www.palaumusica.cat",
     "Venda d'entrades": "93 295 72 07"
    },
    "grupo": "Música",
@@ -627,7 +727,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 13
+   "n": 17
   },
   {
    "id": "99400660826",
@@ -667,7 +767,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 14
+   "n": 18
   },
   {
    "id": "99400660833",
@@ -708,7 +808,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 15
+   "n": 19
   },
   {
    "id": "99400765289",
@@ -756,7 +856,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 16
+   "n": 20
   },
   {
    "id": "99400748725",
@@ -801,7 +901,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 17
+   "n": 21
   },
   {
    "id": "99400767907",
@@ -841,89 +941,48 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 18
+   "n": 22
   },
   {
-   "id": "99400792365",
+   "id": "99400772771",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Il·luminació de la Façana del Naixement de la Sagrada Família amb motiu del Nadal",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-21",
-   "dias": 3,
-   "lugar": "Temple Expiatori de la Sagrada Família - Basílica",
-   "direccion": "Carrer de Provença 450",
-   "distrito": "Eixample",
-   "barrio": "la Sagrada Família",
-   "lat": "41.40395313063026",
-   "lon": "2.173925859874078",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions Dissabte i dilluns a les 19.00 h, a les 19.45 h i a les 20.30 h Entrada Gratuïta Català Durada: 10 minuts a les 19.15 h, a les 20.00 h i a les 20.45 h Castellà Durada: 10 minuts a les 19.30 h, a les 20.15 h i a les 21.00 h Anglès Durada: 10 minuts Diumenge a les 19.00 h, a les 19.45 h i a les 20.30 h Castellà Durada: 10 minuts a les 19.30 h, a les 20.15 h i a les 21.0",
-   "descripcion": "Del 19 al 21 de desembre, a la façana del Naixement s'hi podrà veure un esdeveniment de llum i música amb una narració que permetrà descobrir el significat dels seus grups escultòrics, les escenes que representen el naixement de Jesús i la simbologia de cadascuna. Cada dia s'oferiran tres sessions: una en català, una en castellà i una en anglès. Horaris: 19 i 21 de desembre: català (19.00, 19.45 i 20.30 h), castellà (19.15, 20.00 i 20.45 h) i anglès (19.30, 20.15 i 21.00 h). 20 de desembre: castellà (19.00, 19.45 i 20.30 h), català (19.15, 20.00 i 20.45 h) i anglès (19.30, 20.15 i 21.00 h). Cada sessió tindrà una durada de 10 minuts.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/article.optimized.05a0b42c.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Horari atraccions il.luminacions, etc ",
-    "Horari atraccions i il.luminacions",
-    "Horaris Atraccions i il.l.uminacions",
-    "Nadal"
-   ],
-   "enlaces": {
-    "Web": "https://sagradafamilia.org/nadal"
-   },
-   "grupo": "Fiestas y tradiciones",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 19
-  },
-  {
-   "id": "99400791716",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Minifest \"Nacidas para dominar VII\"",
+   "nombre": "Poblenou balla salsa i bachata",
    "inicio": "2026-12-19",
    "fin": "2026-12-19",
    "dias": 1,
-   "lugar": "Sala Paral·lel 62",
-   "direccion": "Avinguda del Paral·lel 62",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.37518591544726",
-   "lon": "2.169600853423022",
+   "lugar": "Passeig Marítim de Bogatell",
+   "direccion": "Passeig Marítim del Bogatell 90",
+   "distrito": "Sant Martí",
+   "barrio": "el Poblenou",
+   "lat": "41.39459646727736",
+   "lon": "2.206715752525887",
    "precios": [
-    "Entrada general: 15 €"
+    "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Observacions Dissabte a les 20.30 h Entrada general: 15 € Obertura de portes a les 20 hores.",
-   "descripcion": "A Tengo un Pasajero només parlem de música i només treballem amb la música que ens agrada. Per això ens creiem el que fem i també el que fan les persones que ens envolten. Així que, si no et fem cas, no t'ho prenguis malament: no és res personal… és que no ens agrada la teva música!!! Sota aquesta premissa programem aquesta nova edició del Nacidas para Dominar VII: només grups que ens agraden musicalment i en els quals creiem. Grups nascuts per triomfar!!! ESTAMVISKUN (BCN) Punk riot, post-punk, grunge i consciència política. ALDEAQUEMADA (JAÉN) Duo feminista de blues fosc, punk, rock psicodèlic i qüestionament de les estructures socials. LUCY (MAD) Ràbia cap a la capital i des de la capital. Soroll i estridència, lletres gairebé dadaistes, inconformistes i provocadores que t'escupen a la cara.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/nacidasparadominar.optimized.9f70cac8.jpg",
+   "horario": "Dies Hores Preus Dissabte de 12.00 h a 18.00 h Entrada Gratuïta",
+   "descripcion": "Exhibició a l'aire lliure i de lliure accés de les persones membres de l'entitat, que conviden tothom que s'hi vulgui afegir. Gratuït. Organitza: Alocubano Els beneficis de la barra es destinaran a la millorar de la comunicació de les nenes amb Síndrome de Rett",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/19-desembre-1.optimized.725d2407.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Concerts",
+    "Salsa",
+    "Balls populars",
+    "Balls ",
     "Música",
-    "Festivals"
+    "Cultura Popular"
    ],
    "enlaces": {
-    "Web venda d'entrades": "https://paral-lel62.cat/programacio/nacidas-para-dominar-vii-minifest-cat/"
+    "Web": "https://a-locubano.com/eventos/poblenou-balla-salsa/"
    },
-   "grupo": "Música",
-   "puntos": 8,
+   "grupo": "Danza",
+   "puntos": 4,
    "motivos": [
     "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "venta/reserva online +1",
     "con imagen +1",
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 20
+   "n": 23
   },
   {
    "id": "99400068926",
@@ -968,7 +1027,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 21
+   "n": 24
   },
   {
    "id": "99400713159",
@@ -992,12 +1051,12 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
+    "Música",
     "Concerts",
     "Cant",
     "Música clàssica",
     "Música Clàssica",
     "Nadal",
-    "Música",
     "Clàssica"
    ],
    "enlaces": {
@@ -1015,7 +1074,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 22
+   "n": 25
   },
   {
    "id": "99400701529",
@@ -1024,8 +1083,8 @@
    "inicio": "2026-12-20",
    "fin": "2026-12-20",
    "dias": 1,
-   "lugar": "Inici Parc de la Creueta, final Plaça Laguna Lanao",
-   "direccion": "Parc de la Creueta del Coll 0",
+   "lugar": "Parc de la Creueta del Coll",
+   "direccion": "Pg Mare de Déu del Coll 77",
    "distrito": "Gràcia",
    "barrio": "el Coll",
    "lat": "41.419341956334776",
@@ -1041,8 +1100,8 @@
    "categorias": [
     "Cultura Popular",
     "Cercaviles, cavalcades i rues",
-    "Cercaviles",
-    "Nadal"
+    "Nadal",
+    "Cercaviles"
    ],
    "enlaces": {
     "E-mail inscripcions": "casalinfantil@ccelcoll.org"
@@ -1056,88 +1115,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 23
-  },
-  {
-   "id": "99400789822",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició 'L’Escola d’Arquitectura de Barcelona en la definició de la vida quotidiana a la ciutat (1875 -1925)'",
-   "inicio": "2026-09-18",
-   "fin": "2027-01-11",
-   "dias": 116,
-   "lugar": "Museu Marítim de Barcelona",
-   "direccion": "Avinguda de les Drassanes 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.37598140054483",
-   "lon": "2.176059209800324",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Cada dia Horaris especials 24 i 31 de desembre Tancat : 25 i 26 de desembre, i l’ 1 i el 6 de gener de 10.00 h a 20.00 h Entrada Gratuïta 24 desembre i 31 desembre de 10.00 h a 15.00 h",
-   "descripcion": "Aquesta proposta expositiva i audiovisual aprofundeix en la configuració i transformació de la vida quotidiana a Barcelona des de la industrialització de finals del segle XIX fins a l'actualitat. El relat es construeix a partir d'una col·lecció seleccionada d'obres i escrits del professorat de l'ETSAB, elaborant una mirada crítica sobre la materialització de l'habitar a través de l'arquitectura, l'urbanisme i el paisatge. Per la singularitat de l'escenari on s'exposa la recerca, la posada en escena destaca les obres i els textos relacionats amb el mar. Aquesta exposició forma part de les activitats de Barcelona Capital Internacional de l'Arquitectura 2026.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/662804-76082_uri.optimized.64d7692f.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Exposicions",
-    "Arquitectura",
-    "Història",
-    "Arquitectura i urbanisme",
-    "Història i arqueologia"
-   ],
-   "enlaces": {
-    "Web": "https://www.mmb.cat/exposicions/lescola-darquitectura-de-barcelona-en-la-definicio-de-la-vida-quotidiana-a-la-ciutat-1875-1925/"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 24
-  },
-  {
-   "id": "99400789821",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició 'Cossos d’aigua. Cartografies d’un metabolisme líquid'",
-   "inicio": "2026-10-19",
-   "fin": "2027-01-17",
-   "dias": 91,
-   "lugar": "Museu Marítim de Barcelona",
-   "direccion": "Avinguda de les Drassanes 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.37598140054483",
-   "lon": "2.176059209800324",
-   "precios": [
-    "Entrada Gratuïta",
-    "Entrada general: 10 € Reduïda: : 5 € - Majors de 65 anys - Estudiants (- 25 anys)amb carnet d' estudiant -Persones amb situació d'atur (amb acreditació) -Persones amb un grau de discapacitat igual o superior al 33% i un acompanyant - Carnet de Biblioteques de Barcelona - Socis de l'ONCE - Carnet Jove - Personal al servei dels ens constitutius del Consorci de les Drassanes Reduïda: 8 € - Grups de + 10 persones - Families nombroses o monoparental amb acreditació Gratuïta: - Diumenges a partir de les 15 h - Membres Amics Museu Marítim - Membres de l'ICOM - Membres de l'ICCM - Membres Associació Museòlegs Catalunya - Menors 17 anys - 12 de febrer (Santa Eulàlia) - 18 de maig (Dia Internacional dels Museus) - 24 de setembre (La Mercè) Entrada conjunta Museu Marítim + Les Golondrinas - General: 18€ - Reduïda: de 13 a 5 €"
-   ],
-   "horario": "Dies Hores Preus Observacions Cada dia Horaris especials 24 i 31 de desembre Tancat : 25 i 26 de desembre, i l’ 1 i el 6 de gener de 10.00 h a 20.00 h Entrada general: 10 € Reduïda: : 5 € - Majors de 65 anys - Estudiants (- 25 anys)amb carnet d' estudiant -Persones amb situació d'atur (amb acreditació) -Persones amb un grau de discapacitat igual o superior al 33% i un acompanyant - Carnet de Bibli",
-   "descripcion": "L'exposició Cossos d'aigua. Cartografies d'un metabolisme líquid és resultat d'un projecte conjunt entre l'MMB i el Panoràmic.Festival de Cinema, Fotografia i més per la 10ª edició del festival Panoràmic. El Panoràmic File forma part d'un programa expositiu aixoplugat pel Panoràmic.Festival de Cinema, Fotografia i més, que posa en valor el fons fotogràfic de l'MMB, gràcies a l'artista contemporania Marina Planas. En aquest projecte, la Marina reflexiona sobre l'impacte del transport i del consum global en els oceans, així com en la resta del planeta i en tots els seus habitants. A partir d'imatges de l'Arxiu del Consorci de les Drassanes Reials i Museu Marítim de Barcelona, l'artista construeix constel·lacions visuals que recorren la història del transport marítim des de finals del segle xix fins a l'actualitat i mostren la transformació de les costes i dels oceans, convertits progressivament en espais turístics i de consum. Planas posa el focus en l'acidificació dels oceans, provocada en gran part pels sistemes econòmics globalitzats actuals. Aquest procés ha alterat els ecosistemes marins i ha posat en risc nombroses espècies, però també afecta directament els nostres propis coss",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/663082-76082_uri.optimized.b6b06b0c.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Història i arqueologia",
-    "Exposicions",
-    "Història"
-   ],
-   "enlaces": {
-    "Web": "https://www.mmb.cat/exposicions/cossos-daigua/"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 25
+   "n": 26
   },
   {
    "id": "99400772128",
@@ -1161,9 +1139,9 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Performances",
     "Exposicions",
     "Instal.lacions",
+    "Performances",
     "Instal·lacions"
    ],
    "enlaces": {
@@ -1177,123 +1155,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 26
-  },
-  {
-   "id": "99400789845",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició 'Refugi', de Domènec",
-   "inicio": "2026-10-22",
-   "fin": "2026-12-18",
-   "dias": 58,
-   "lugar": "Centre Excursionista de Catalunya - Club Alpí Català",
-   "direccion": "Carrer del Paradís 10",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Barri Gòtic",
-   "lat": "41.383408939189",
-   "lon": "2.177189274938246",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus De dilluns a dijous de 10.30 h a 13.00 h i de 17.00 h a 20.00 h Entrada Gratuïta Divendres de 10.30 h a 13.00 h",
-   "descripcion": "A Refugi, Domènec posa en diàleg maquetes històriques de refugis del Centre Excursionista de Catalunya (CEC), creades per estudiar la resistència estructural de les construccions de muntanya, amb l'escultura Dos refugis i el membre fantasma (2020). En aquesta obra, l'artista contraposa les maquetes de la cabana de Ted Kaczynski \"Unabomber\" i de Le Cabanon de Le Corbusier, arquetip de les utopies modernes de l'habitatge. Entre totes dues, Domènec deixa buit l'espai corresponent a la cabana de Henry David Thoreau a la riba del llac Walden. Aquest buit, concebut com un \"membre fantasma\", evoca la memòria d'una utopia basada en la vida natural i la desobediència pacífica, en contrast amb la violència de Kaczynski, que va enviar cartes bomba entre 1978 i 1995. Per a Panoràmic, l'artista amplia aquesta reflexió amb les maquetes del fons del CEC i una selecció de fotografies de construccions de muntanya que mostren el refugi tant com a espai d'aïllament i vida idealitzada com a amagatall o lloc de fugida. El projecte qüestiona així les utopies modernes i aborda el refugi com un espai de dissidència, deserció i resistència davant l'alienació urbana i els dispositius de control contemporani",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/refugi_imatge.optimized.428035c9.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Exposicions",
-    "Maquetes",
-    "Fotografia",
-    "Modelisme i maquetisme"
-   ],
-   "enlaces": {
-    "Web": "https://www.cec.cat/accio-cultural.html#regionOne"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
    "n": 27
-  },
-  {
-   "id": "99400789255",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició ‘Barcelona 1936, capital musical internacional: El Congrés de la SIM i el Festival de la SIMC’",
-   "inicio": "2026-10-26",
-   "fin": "2026-12-31",
-   "dias": 67,
-   "lugar": "Biblioteca Nacional de Catalunya",
-   "direccion": "C Hospital 56",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.38108881941955",
-   "lon": "2.1698114685903156",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions Dimarts, dimecres, dijous i divendres d'11.00 h a 15.00 h Entrada Gratuïta Espai Zero Inauguració dilluns 26 d’octubre, a les 18 h Dissabte de 10.00 h a 14.00 h",
-   "descripcion": "El proper dilluns 26 d'octubre de 2026, a les 18 hores, tindrà lloc a la Sala de la Caritat de la Biblioteca de Catalunya l'acte inaugural de l'exposició \"Barcelona 1936, capital musical internacional: El Congrés de la SIM i el Festival de la SIMC\", que es podrà veure a l'Espai Zero, al vestíbul de la Biblioteca. El comissari de la mostra, el musicòleg Igor Contreras, posarà en context els dos esdeveniments que el 1936 van convertir Barcelona en capital musical internacional: el III Congrés de la Societat Internacional de Musicologia (SIM) i el XIV Festival de la Societat Internacional per a la Música Contemporània (SIMC). A partir dels fons conservats a la Biblioteca de Catalunya, especialment els d'Higini Anglès i Robert Gerhard, l'exposició reconstrueix aquest episodi excepcional de la història cultural de Barcelona i ofereix una nova lectura d'aquests esdeveniments i de les xarxes personals, institucionals i intel·lectuals que en van fer possible la celebració. La presentació de l'acte anirà a càrrec de la directora de la Biblioteca de Catalunya, Eugènia Serra. Entrada lliure amb aforament limitat. L'acte es podrà seguir també per estríming pel canal de youtube de la Biblioteca",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Sense_titol.optimized.a2054831.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Exposicions",
-    "Història",
-    "Història i arqueologia"
-   ],
-   "enlaces": {
-    "Web": "https://www.bnc.cat/Visita-ns/Activitats/Inauguracio-de-l-exposicio-Barcelona-1936-capital-musical-internacional-El-Congres-de-la-SIM-i-el-Festival-de-la-SIMC"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 28
-  },
-  {
-   "id": "99400788834",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició \"Boom Crash Candy Crush\"",
-   "inicio": "2026-10-28",
-   "fin": "2027-01-31",
-   "dias": 96,
-   "lugar": "Centre d'Arts Santa Mònica",
-   "direccion": "Carrer la Rambla 7",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.37725882473504",
-   "lon": "2.175614994736913",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus De dimarts a diumenge i festius. TANCAT: 25 i 26 de desembre, 1 i 6 de gener d'11.00 h a 20.30 h Entrada Gratuïta Dies 24 i 31 de desembre d'11.00 h a 17.00 h",
-   "descripcion": "El bucle de compulsió és una estratègia comunament utilitzada en el disseny de videojocs per instaurar patrons de comportament addictius en els usuaris. Aquests bucles estan dissenyats per produir un conjunt de recompenses neuroquímiques, com l'alliberament de dopamina , l'hormona de la felicitat. Llançada l'any 2012, Candy Crush és una de les apps de jocs més popular de la història. Amb més de 3.600 milions de descàrregues i uns retorns econòmics estratosfèrics, Candy Crush no només s'ha convertit en una part fonamental dels paisatges de transició contemporanis, des de vagons de metro a sales d'espera, sinó que és un agent actiu de la seva formació: la disciplina del cos a través de patrons repetitius del moviment dels dits, la inclinació de la columna o l'orientació forçada de la mirada, combinada amb microdosis de dopamina, crea coreografies inadvertidament col·lectives que omplen tota mena d'espais urbans on la pausa hauria de ser imperativa. Lluny de ser un paisatge anecdòtic, aquest esforç col·lectiu s'ha convertit en un camp d'assimilació de lògiques neoliberals i militars increïblement efectiu, el qual xoca frontalment amb l'estètica de cascades infinites de caramels brilla",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/boom_crash.optimized.ec73a924.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Exposicions"
-   ],
-   "enlaces": {
-    "Web": "https://www.santamonica.cat/ca/exposicions-i-activitats/exposicions/2026/boom-crash-candy-crush"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 29
   },
   {
    "id": "99400789442",
@@ -1332,7 +1194,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 30
+   "n": 28
   },
   {
    "id": "99400789931",
@@ -1371,7 +1233,199 @@
     "fin de semana +1"
    ],
    "pases": [],
+   "n": 29
+  },
+  {
+   "id": "99400765834",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició \"No se toca\", de Cesarina Femminis",
+   "inicio": "2026-11-13",
+   "fin": "2026-12-23",
+   "dias": 41,
+   "lugar": "Espai Jove Palau Alòs",
+   "direccion": "Carrer de Sant Pere Més Baix 55",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.388220707264985",
+   "lon": "2.178542012071502",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Cada dia de 09.00 h a 22.00 h Entrada Gratuïta",
+   "descripcion": "No se toca reuneix una sèrie d'obres tèxtils que neixen d'una recerca entorn dels cabells afros com a espai de memòria, identitat i herència cultural. Partint d'experiències autobiogràfiques i de converses amb altres persones afrodescendents, el projecte entén els cabells com un arxiu viu on s'entrellacen històries familiars, rituals de cura, processos d'acceptació i experiències compartides dins de la diàspora. A través del tufting, el brodat i l'experimentació amb fibres tèxtils, cada peça tradueix aquests relats al llenguatge material, explorant com la textura pot convertir-se en una manera de narrar allò que sovint roman invisible. Els cabells es converteixen aquí en un punt de partida per a parlar de tot allò que heretem, cuidem i transmetem, fins i tot quan no existeixen paraules per anomenar-ho.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/13-nov.optimized.1fec5994.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Artesania",
+    "Artesania i manualitats"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/palaualos/ca/agenda/adonat-no-se-toca-de-cesarina-femminis/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 30
+  },
+  {
+   "id": "99400787498",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'Picasso i l’arquitectura'",
+   "inicio": "2026-11-20",
+   "fin": "2027-03-07",
+   "dias": 108,
+   "lugar": "Museu Picasso",
+   "direccion": "Carrer de Montcada 15",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.385187649272225",
+   "lon": "2.180853795205005",
+   "precios": [
+    "Entrada general: 15 € (col·lecció Picasso + Exposició temporal) Preu online:14 € Reduïda (caldrà acreditar la condició): 7,5. € - Les persones de 18 a 25 anys (menors de 25 anys) - Els posseïdors del carnet de Biblioteques de Barcelona - Estudiants universitaris degudament acreditats - Les persones de 65 anys endavant - Les persones aturades o posseïdores de la targeta rosa reduïda - Les persones titulars del carnet del Bicing gaudeixen d’un 25 % de descompte en el preu l'entrada Articket : 38 € Carnet del Museu - Individual: 40 € (Col·lecció + exposició temporal) Vàlid durant 1 any Gratuïta :(reserva necessària: quatre dies abans de la visita) - El 1r diumenge de cada mes - Els dijous de 16 h a 19 h També tenen entrada gratuïta acreditant la condició: - Els menors de 18 anys - Les persones titulars del Carnet Amic/ga Museu Picasso - Els posseïdors de la targeta rosa gratuïta - Els membres degudament acreditats de l’ICOM - Els membres degudament acreditats de l’Associació de Museòlegs de Catalunya - Els guies turístics professionals en l’exercici de la seva feina - Els titulars de la targeta Acreditativa de discapacitat - Les persones que disposin del Passi metropolità d'acompanyant d'un discapacitat - Els periodistes degudament acreditats - Les persones amb entrada lliure Apropa Cultura - Docents amb carnet de la Generalitat"
+   ],
+   "horario": "Dies Hores Preus Observacions De dimarts a diumenge Tancat: Tots els dilluns de l’any 1 de gener 25 de desembre de 10.00 h a 19.00 h Entrada general: 15 € (col·lecció Picasso + Exposició temporal) Preu online:14 € Reduïda (caldrà acreditar la condició): 7,5. € - Les persones de 18 a 25 anys (menors de 25 anys) - Els posseïdors del carnet de Biblioteques de Barcelona - Estudiants universitaris degu",
+   "descripcion": "Aquesta exposició explora la relació entre l'obra de Pablo Picasso i l'arquitectura moderna. D'una banda, posa en valor la contribució de Picasso en la creació de l'espai contemporani i, de l'altra, explora la influència determinant de la seva obra en el desenvolupament de l'arquitectura moderna. A través del cubisme, Picasso va revolucionar la representació de l'espai, incorporant noves dimensions de percepció basades en la geometria, la ciència i l'abstracció. El nou llenguatge espacial i plàstic va incorporar recursos com el collage, la fragmentació, la superposició, el muntatge, la translació o la transparència. Aquest nou instrumental de la pintura no només va transformar l'art pictòric, sinó que també va influir en l'arquitectura i en la manera de pensar i projectar l'espai. Tot i que Picasso mai no va construir cap obra arquitectònica, la seva relació amb l'arquitectura és significativa. En diverses ocasions va col·laborar amb arquitectes per crear obres pensades per a espais concrets. En aquesta exposició mostrarem casos com el Guernica , pintat per al pavelló espanyol de l'Exposició Internacional de París de 1937, i els frisos de 1962 per a l'edifici del Col·legi d'Arquite",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/BIG_Picasso_arquitectura_760_X_428_px.optimized.ee90a454.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Fotografia",
+    "Exposicions",
+    "Pintura",
+    "Història",
+    "Dibuix i pintura",
+    "Història i arqueologia"
+   ],
+   "enlaces": {
+    "Web": "https://museupicassobcn.cat/actualitat/exposicio/picasso-i-larquitectura"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
    "n": 31
+  },
+  {
+   "id": "99400780912",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició \"Dominic Kiessling\" Instal·lació",
+   "inicio": "2026-11-23",
+   "fin": "2026-12-30",
+   "dias": 38,
+   "lugar": "Gran Teatre del Liceu",
+   "direccion": "C la Rambla 51",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.38014677441643",
+   "lon": "2.1733467293401083",
+   "precios": [],
+   "horario": "Dies Hores 23/11/26 al 30/12/26 Horari no definit",
+   "descripcion": "Entenent que la forma més simple pot contenir una energia infinita, la instal·lació de Dominic Kiessling que habitarà el Saló dels Miralls del Gran Teatre del Liceu és una presència inesperada: un inflable de grans dimensions en forma d'estrella pels volts de Nadal d'aquesta temporada. Lluny de l'anècdota o del gest decoratiu, la peça desplega una reflexió subtil sobre l'espai, la percepció i la capacitat de l'art per transformar l'experiència col·lectiva a partir de formes essencials. L'estrella, arquetip universal carregat de significats —orientació, desig, transcendència, celebració—, es presenta aquí desproveïda de solemnitat simbòlica per activar una lectura oberta i sensorial. La seva escala monumental i la seva naturalesa inflable introdueixen una tensió fecunda entre lleugeresa i monumentalitat, entre el que és efímer i la persistència de la memòria visual. Kiessling treballa amb el volum i l'aire com a materials principals i converteix l'espai en un organisme viu que respira i es dilata davant la mirada de l'espectador. La instal·lació dialoga de manera directa amb l'arquitectura del Saló dels Miralls, un espai històric marcat pel reflex, la simetria i la representació. En",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions"
+   ],
+   "enlaces": {
+    "Venda d'entrades": "93 4859913",
+    "Web venda d'entrades": "http://www.liceubarcelona.cat"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 32
+  },
+  {
+   "id": "99400792855",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'DAYDREAM Col·lectivitzar el somieig '",
+   "inicio": "2026-11-26",
+   "fin": "2027-01-17",
+   "dias": 53,
+   "lugar": "La Capella",
+   "direccion": "C Hospital 56",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.38108882045489",
+   "lon": "2.169811612088293",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus De dimarts a dissabte de 12.00 h a 20.00 h Entrada Gratuïta Diumenge i festius d'11.00 h a 14.00 h",
+   "descripcion": "Exposició d'obres generades en el marc del Curs d'Estiu del Centre d'Art La Capella en col·laboració amb l'Escola Massana. Centre d'Art i Disseny, dirigit per Jordi Mani . Amb la participació de Noé Ramírez, Sebastián Castiglioni, Paula Cerezo, Emma Antje De Davide, Pep Bauza, Lara Chust, Fra Evrard, Joia Aguilar, Maya Anita Di Maula i Carmen García. A cura de Jordi Mani i Roman Daniel Distreure's a classe sol ser una falta, aquí va ser el mètode. Durant tres dies, estudiants d'Art i Disseny de l'Escola Massana van deixar que la ment vagaregés cap a un mateix territori: la infantesa, el so, la memòria que va arribar abans que les paraules. La pluja en una finestra concreta. Una veu que cantava en una llengua que potser ja no es parla. Un ritme de fons que sempre va ser-hi, sense nom. Per treure aquests records del cos, vam aprendre a recol·lectar-los: gravar al camp, emprar la veu, escoltar els objectes quotidians o descriure un so abans d'enregistrar-lo. Cada participant va reunir, així, la seva pròpia caixa de sons, feta de capes, textures i durades. Aquests records i fragments sonors, una vegada trets, van anar prenent forma de peces sonores, cadascuna amb la seva pròpia narrati",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/daydream-collectivitzar-el-somieig-la-capella.optimized.cd5ddaf0.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions"
+   ],
+   "enlaces": {
+    "Web": "https://www.lacapella.barcelona/ca/programacio/exposicions/daydream"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 33
+  },
+  {
+   "id": "99400784588",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició '30 anys del ball de bastons al Raval'",
+   "inicio": "2026-12-01",
+   "fin": "2027-01-07",
+   "dias": 38,
+   "lugar": "Casal de Barri del Raval",
+   "direccion": "Carrer de la Reina Amàlia 31",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.376945775675786",
+   "lon": "2.1672160173342663",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus De dilluns a divendres de 09.00 h a 21.30 h Entrada Gratuïta Dissabte de 09.30 h a 14.00 h i de 16.00 h a 20.00 h",
+   "descripcion": "A càrrec de l'Associació Institut per la Promoció per la Cultura Catalana (AIPCC) L'1 de desembre de 1996 es presentava la colla de Bastoners del Raval, per iniciativa de l'Esbart Dansaire de Santa Eulàlia del Raval. En aquests 30 anys, han creat un repertori propi, que ha girat arreu de Catalunya. Et convidem a conèixer aquesta tradició al Raval.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/FOTO_13.optimized.403a1434.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Fotografia"
+   ],
+   "enlaces": {
+    "Web": "https://www.casaldelraval.cat/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 34
   }
  ]
 }

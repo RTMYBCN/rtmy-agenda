@@ -11,12 +11,15 @@ contraseña en el secreto SMTP_PASSWORD. Destinatario: MAIL_TO (por defecto info
 import html
 import json
 import os
+import subprocess
 import smtplib
 import sys
 from datetime import date, timedelta
 from email.message import EmailMessage
+from email.utils import make_msgid
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 ROOT = Path(__file__).resolve().parent.parent
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
@@ -48,19 +51,22 @@ def shortlist(week):
     return json.loads((ROOT / "data" / "shortlists" / f"{week}.json").read_text(encoding="utf-8"))
 
 
-def send(subject, body_html, body_txt):
+def send(subject, body_html, body_txt, msgid=None):
+    """Envía el correo y devuelve el Message-ID (para casar la respuesta). None si no se envió."""
     pwd = os.environ.get("SMTP_PASSWORD")
     if not pwd:
         print("Sin SMTP_PASSWORD: no se envía email", file=sys.stderr)
-        return
+        return None
     msg = EmailMessage()
     msg["Subject"], msg["From"], msg["To"] = subject, f"Agenda RTMY <{USER}>", TO
+    msg["Message-ID"] = msgid or make_msgid(domain="ricetomeetyou.fun")
     msg.set_content(body_txt)
     msg.add_alternative(body_html, subtype="html")
     with smtplib.SMTP_SSL("smtp.hostinger.com", 465, timeout=60) as s:
         s.login(USER, pwd)
         s.send_message(msg)
     print("Email enviado a", TO)
+    return msg["Message-ID"]
 
 
 def issue_body(week):
@@ -96,7 +102,30 @@ def issue_body(week):
     print("/tmp/issue.md")
 
 
-def mail_shortlist(week, url):
+ENVIO_MARK = "<!-- rtmy-agenda-envio: {} -->"
+
+
+def envio_registrado(week, comentarios):
+    """Devuelve el registro de envío ya guardado en el issue para esta semana, o None (evita reenvíos)."""
+    for c in reversed(comentarios):
+        body = c.get("body") or ""
+        if body.startswith("<!-- rtmy-agenda-envio: "):
+            reg = json.loads(body.split(": ", 1)[1].split(" -->", 1)[0])
+            if reg.get("semana") == week:
+                return reg
+    return None
+
+
+def mail_shortlist(week, url, comentarios_issue=(), ahora=None):
+    """Envía el correo con el plazo calculado desde el envío REAL. Devuelve el registro (o None si no envió)."""
+    from datetime import datetime, timezone
+    import plazo
+    if envio_registrado(week, comentarios_issue):
+        print("Ese envío ya está registrado: no se reenvía")
+        return None
+    envio = ahora or datetime.now(timezone.utc)
+    limite = plazo.cierre(envio)
+    limite_txt = f"{f(limite.date().isoformat())} a las {limite:%H:%M} (hora de Barcelona)"
     d = shortlist(week)
     ws = date.fromisoformat(week); we = ws + timedelta(days=6)
     filas = "".join(
@@ -108,10 +137,14 @@ def mail_shortlist(week, url):
 <p>Hay <b>{len(d['eventos'])} propuestas</b> (de {d['stats']['total']} eventos de esa semana).</p>
 <p><a href="{url}" style="display:inline-block;background:#741C1C;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Elegir eventos en GitHub</a></p>
 <p><b>Desde el móvil, lo más fácil: responde a este email solo con los números</b> que quieres publicar, por ejemplo <b>1, 4, 7, 12</b>.</p>
-<p style="color:#7A6A63">También puedes marcarlos en GitHub. Tienes hasta el viernes a las 08:00. Lo que marques se comprueba, se traduce y se publica solo.</p>
+<p style="color:#7A6A63">También puedes marcarlos en GitHub. Tienes hasta {limite_txt}. Lo que marques se comprueba, se traduce y se publica solo.</p>
 <ol style="padding-left:18px;line-height:1.5">{filas}</ol></div>"""
     txt = f"Elige los eventos de la semana del {ws.day} al {we.day} {MESES[we.month-1]}: {url}\n"
-    send(subject, body, txt)
+    msgid = send(subject, body, txt)
+    if msgid is None:
+        return None
+    return {"semana": week, "msgid": msgid.strip(), "enviado": envio.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "cierre": plazo.iso_utc(limite), "validos": [e["n"] for e in d["eventos"]]}
 
 
 def mail_published():
@@ -130,6 +163,17 @@ if __name__ == "__main__":
     if cmd == "issue-body":
         issue_body(sys.argv[2])
     elif cmd == "mail-shortlist":
-        mail_shortlist(sys.argv[2], sys.argv[3])
+        # Envía, y después deja en el issue el registro del envío (Message-ID, hora real y plazo).
+        url = sys.argv[3]
+        repo_path = url.split("github.com/", 1)[-1].rsplit("/issues/", 1)[0]
+        num = url.rsplit("/", 1)[-1]
+        comentarios = json.loads(subprocess.run(
+            ["gh", "api", f"repos/{repo_path}/issues/{num}/comments?per_page=100"],
+            check=True, capture_output=True, text=True).stdout)
+        reg = mail_shortlist(sys.argv[2], url, comentarios)
+        if reg:
+            subprocess.run(["gh", "api", f"repos/{repo_path}/issues/{num}/comments", "-f",
+                            "body=" + ENVIO_MARK.format(json.dumps(reg, ensure_ascii=False))], check=True)
+            print(json.dumps(reg, ensure_ascii=False))
     elif cmd == "mail-published":
         mail_published()

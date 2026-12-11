@@ -23,7 +23,8 @@ Repositorio: RTMYBCN/rtmy-agenda · Web: /esp/agenda-barcelona y /eng/whats-on-b
 
 ## Pasos
 1. Prepara el repositorio (clonado en el directorio de trabajo) y comprueba `gh auth status`.
-2. `python3 scripts/selection_from_issue.py` → lee las casillas marcadas en el issue abierto con etiqueta
+2. Antes de decidir nada, comprueba el plazo: `plazo.estado(ahora, cierre, hay_seleccion_valida, ya_publicada)` (cierre = registro `rtmy-agenda-envio` del issue, calculado desde el envío real). Si devuelve `esperar`, **no comentes ni publiques**: reprograma la ejecución para el cierre. Si devuelve `publicada`, termina. Solo con `publicar` o `sin_seleccion` (tras el cierre) continúa.
+   `python3 scripts/selection_from_issue.py` → lee las casillas marcadas en el issue abierto con etiqueta
    `agenda-semanal`. **Si hay varias selecciones (casillas, comentarios con números, "Selección recibida por email:"),
    manda la más reciente, sin combinarlas**: es la que el script devuelve. No hagas intersecciones ni uniones. Guarda `data/selections/<lunes>.json` y muestra los datos de cada evento elegido.
    - Si no hay ninguna casilla marcada: comenta en el issue "No se ha marcado ningún evento; esta semana no se
