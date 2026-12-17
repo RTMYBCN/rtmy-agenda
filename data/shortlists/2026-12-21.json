@@ -1,8 +1,8 @@
 {
  "semana": "2026-12-21",
  "stats": {
-  "total": 916,
-  "elegibles": 83
+  "total": 1088,
+  "elegibles": 125
  },
  "eventos": [
   {
@@ -46,45 +46,83 @@
    "n": 1
   },
   {
-   "id": "99400788125",
+   "id": "99400259887",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert \"Diego El Cigala\"",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "dias": 1,
-   "lugar": "Teatre Apolo",
-   "direccion": "Avinguda del Paral·lel 57",
-   "distrito": "Sants-Montjuïc",
-   "barrio": "el Poble-sec",
-   "lat": "41.37478866980459",
-   "lon": "2.17033375490776",
+   "nombre": "Pessebre vivent als jardins del Cottolengo del Padre Alegre",
+   "inicio": "2026-12-19",
+   "fin": "2026-12-23",
+   "dias": 5,
+   "lugar": "",
+   "direccion": "Ctra Carmel 19",
+   "distrito": "Gràcia",
+   "barrio": "la Salut",
+   "lat": "41.41492537454593",
+   "lon": "2.155084191505108",
    "precios": [
-    "Entrada general de: 50 a 94 € (+ despeses de gestió)"
+    "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Observacions Dilluns a les 20.00 h Entrada general de: 50 a 94 € (+ despeses de gestió) Durada: 90 minuts",
-   "descripcion": "Diego El Cigala - Aurora Diego el Cigala s'embarca en una gira mundial de flamenc per primer cop en 20 anys per celebrar el llançament del seu proper disc Aurora . Una nit de puresa, d'improvisació, de follet, una nit on podreu escoltar el queixal d'un poble que és el flamenc. Un viatge des de les arrels a Espanya fins a l'altra riba de l'Atlàntic on podrem gaudir tant uns Fandangos o una buleria com del bolero, el son i totes les músiques de què Diego s'ha enamorat des que va conèixer Bebo Valdés. Guitarra, calaix, ball i palmells i la seva veu. Sumat a la companyia del piano i el contrabaix que ja són el seu segell personal. El gitano que es va enamorar de la salsa, del tango, del mariachi i del bolero, amor que li ha beneït amb 5 premis Latin Grammy, torna al flamenc.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/elcigala.optimized.971ac820.jpg",
+   "horario": "Dies Hores Preus 19 desembre i 23 desembre a les 18.00 h Entrada Gratuïta",
+   "descripcion": "Gaudeix de diverses escenes del pasatge bíblic del naixement de Jesús als jardins d'una casa d'ajuda propera al parc Güell.",
+   "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Concerts",
-    "Flamenc",
-    "Música",
-    "Flamenc i rumbes"
+    "Pessebres",
+    "Nadal",
+    "Religiosos, actes",
+    "Pessebres ",
+    "Cultura Popular"
    ],
    "enlaces": {
-    "Web venda d'entrades": "https://teatreapolo.com"
+    "Web": "http://www.barcelona.cat/nadal"
    },
-   "grupo": "Música",
-   "puntos": 5,
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 3,
    "motivos": [
     "categoría de agenda +2",
-    "Sants-Montjuïc +1",
-    "venta/reserva online +1",
-    "con imagen +1"
+    "Gràcia +1"
    ],
    "pases": [],
    "n": 2
+  },
+  {
+   "id": "99400702834",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Ball de Nadal al Casal de Gent Gran Mossén Clapés",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-21",
+   "dias": 1,
+   "lugar": "Casal de Gent Gran Mossèn Clapés",
+   "direccion": "Carrer Gran de Sant Andreu 467",
+   "distrito": "Sant Andreu",
+   "barrio": "Sant Andreu",
+   "lat": "41.4424212157955",
+   "lon": "2.188166878435224",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions Dilluns de 16.30 h a 19.00 h Entrada Gratuïta Cal inscripció prèvia",
+   "descripcion": "Vine a gaudir d'un bonic ball de Nadal amb música en viu i torrons.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Balls populars",
+    "Nadal",
+    "Balls ",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal",
+    "Inscripcions": "619 738 220"
+   },
+   "grupo": "Danza",
+   "puntos": 2,
+   "motivos": [
+    "categoría de agenda +2"
+   ],
+   "pases": [],
+   "n": 3
   },
   {
    "id": "99400788983",
@@ -126,7 +164,7 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 3
+   "n": 4
   },
   {
    "id": "99400713127",
@@ -171,7 +209,7 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 4
+   "n": 5
   },
   {
    "id": "99400746883",
@@ -210,7 +248,7 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 5
+   "n": 6
   },
   {
    "id": "99400791406",
@@ -277,7 +315,53 @@
      "id": "99400791412"
     }
    ],
-   "n": 6
+   "n": 7
+  },
+  {
+   "id": "99400791396",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"El Quinto Gros!\"",
+   "inicio": "2026-12-21",
+   "fin": "2026-12-23",
+   "dias": 1,
+   "lugar": "Inici: Trav. de Dalt, 6   Final: Trav. de Dalt, 85",
+   "direccion": "Travessera de Dalt 6",
+   "distrito": "Gràcia",
+   "barrio": "la Vila de Gràcia",
+   "lat": "41.408097507496805",
+   "lon": "2.1515587699386542",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dilluns de 12.00 h a 14.00 h Entrada Gratuïta",
+   "descripcion": "El Quinto Gros! és un únic vehicle itinerant, únic i original: un quadricicle coronat per una cabina des d'on un DJ posa música en directe tot el recorregut, que arrossega un remolc equipat amb un autèntic bombo de loteria. Música i joc popular es fusionen en un mateix carruatge que recorre els carrers de la ciutat portant l'esperit de la festa allà on va, sorprenent vianants i comerciants al seu pas.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 3,
+   "motivos": [
+    "categoría de agenda +2",
+    "Gràcia +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-23",
+     "lugar": "Inici: Pg. de Maragall, 269   Final: Pl. de Maragall",
+     "id": "99400791407"
+    }
+   ],
+   "n": 8
   },
   {
    "id": "99400791212",
@@ -334,7 +418,7 @@
      "id": "99400791359"
     }
    ],
-   "n": 7
+   "n": 9
   },
   {
    "id": "99400217465",
@@ -358,11 +442,11 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Cultura Popular",
-    "Nadal",
-    "Pessebres ",
     "Pessebres",
-    "Religiosos, actes"
+    "Nadal",
+    "Religiosos, actes",
+    "Pessebres ",
+    "Cultura Popular"
    ],
    "enlaces": {
     "Web": "https://www.pessebrevivent.cat/inici"
@@ -373,49 +457,54 @@
     "categoría de agenda +2"
    ],
    "pases": [],
-   "n": 8
+   "n": 10
   },
   {
-   "id": "99400792501",
+   "id": "99400793571",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert de Nadal 'Música i solidaritat', amb Ars Tunae",
+   "nombre": "Concert \"Lisa Millet & Friends\"",
    "inicio": "2026-12-22",
-   "fin": "2026-12-22",
-   "dias": 1,
-   "lugar": "Seminari Conciliar de Barcelona",
-   "direccion": "Carrer de la Diputació 231",
-   "distrito": "Eixample",
-   "barrio": "l'Antiga Esquerra de l'Eixample",
-   "lat": "41.38784455590361",
-   "lon": "2.163452092831893",
+   "fin": "2026-12-23",
+   "dias": 2,
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
    "precios": [
-    "Entrada general: 10 €"
+    "Entrada general: 28 € Entrada socis: 24 € (+ despeses de gestió)"
    ],
-   "horario": "Dies Hores Preus Dimarts a les 20.00 h Entrada general: 10 €",
-   "descripcion": "El proper dimarts 22 de desembre, l'orquestra de corda polsada Ars Tunae us convida al seu tradicional Concert de Nadal en un marc incomparable: el Seminari Conciliar de Barcelona. Viu una vesprada plenes de música, tradició i esperit solidari!",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/highres_536982873.optimized.ee21c8f3.jpg",
+   "horario": "Dies Hores Preus Dimarts i dimecres a les 19.00 h i a les 21.00 h Entrada general: 28 € Entrada socis: 24 € (+ despeses de gestió)",
+   "descripcion": "Lisa Millet · Ross Stanley · Mark Hodgson · Stephen Keogh Lisa Millett és una de les dives del house vocal més estimades del Regne Unit. Amb nombrosos èxits dance al seu currículum, continua sent el centre d'atenció com a artista discogràfica i reconeguda intèrpret en directe, tant al seu país com a escala internacional. Entre els seus èxits més coneguts hi ha «Bad Habit», «Now You're Gone», «Say Yes», «Bring Me Down», «I'll Be Good», «Sleep Talk» (Defected), «Soul Heaven», «Best Of Me», «Burning Up», «Disco Down» (Azuli), «This Time Baby» (Quantize), «Music Is My Way Of Life» (Soulfuric) i «It's Alright» (Purple Music). I la llista continua… Amb una formació en música clàssica i jazz i una llarga trajectòria com a amant de tot allò funky, destaca per la seva habilitat única per improvisar en directe i mantenir-te a la pista de ball. Si li ve de gust, improvisarà amb qualsevol DJ, fet que enriquirà encara més la teva experiència en directe amb ella.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/lisamillet.optimized.4d9baa01.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
+    "Música",
     "Concerts",
-    "Instruments musicals",
+    "Pop, jazz, rock, tecno",
+    "Cant coral",
+    "Jazz, blues",
+    "Cant Coral",
+    "Rock, Pop, Jazz",
     "Nadal",
-    "Música"
+    "Cant coral i cant gregorià",
+    "Jazz i blues"
    ],
    "enlaces": {
-    "Web venda d'entrades": "https://www.meetup.com/es-es/anem-de-descoberta/events/317290436/",
-    "Web": "http://www.barcelona.cat/nadal"
+    "Web venda d'entrades": "https://jamboreejazz.com/"
    },
    "grupo": "Música",
-   "puntos": 6,
+   "puntos": 7,
    "motivos": [
     "categoría de agenda +2",
-    "Eixample +2",
+    "Ciutat Vella +3",
     "venta/reserva online +1",
     "con imagen +1"
    ],
    "pases": [],
-   "n": 9
+   "n": 11
   },
   {
    "id": "99400680128",
@@ -454,7 +543,7 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 10
+   "n": 12
   },
   {
    "id": "99400660856",
@@ -494,74 +583,46 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 11
+   "n": 13
   },
   {
-   "id": "99400791216",
+   "id": "99400746287",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"Voodoo Jazz Band\"",
+   "nombre": "Festa de Nadal al Casal de Gent Gran Sant Ramon",
    "inicio": "2026-12-22",
-   "fin": "2026-12-23",
+   "fin": "2026-12-22",
    "dias": 1,
-   "lugar": "Inici: Pl. de Garriga i Bachs   Final: C. del Call",
-   "direccion": "Plaça de Garriga i Bachs 1",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Barri Gòtic",
-   "lat": "41.383564400022884",
-   "lon": "2.175782539674801",
+   "lugar": "Casal de Gent Gran de Sant Ramon",
+   "direccion": "Carrer del Cardenal Reig 11",
+   "distrito": "Les Corts",
+   "barrio": "la Maternitat i Sant Ramon",
+   "lat": "41.37711797977221",
+   "lon": "2.113984171864028",
    "precios": [
     "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Dimarts de 12.00 h a 14.00 h Entrada Gratuïta",
-   "descripcion": "La Voodoo Jazz Band és una banda que neix a Barcelona el 2018, emmarcada dins dels estils New Orleans i Swing de la primera meitat del segle XX. El seu enfocament principal és l'autenticitat en el so, harmonies i arranjaments, mantenint alhora una personalitat pròpia. El nom de la banda s'inspira en les tradicions màgico-religioses portades per les persones esclavitzades durant la diàspora africana i incorporades a la cultura popular del sud dels Estats Units.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.4_CV_VOODOO_JAZZ_BAND.optimized.ff834c1f.jpg",
+   "horario": "Dies Hores Preus Observacions Dimarts a les 17.00 h Entrada Gratuïta Inscripcions al Casal de Gent Gran de Sant Ramon",
+   "descripcion": "",
+   "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Cercaviles",
+    "Balls populars",
+    "Menjars populars",
     "Nadal",
-    "Música",
-    "Cercaviles, cavalcades i rues",
+    "Balls ",
     "Cultura Popular"
    ],
    "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
+    "Web": "https://www.barcelona.cat/nadal/ca/"
    },
-   "grupo": "Fiestas y tradiciones",
-   "puntos": 6,
+   "grupo": "Danza",
+   "puntos": 2,
    "motivos": [
-    "categoría de agenda +2",
-    "Ciutat Vella +3",
-    "con imagen +1"
+    "categoría de agenda +2"
    ],
-   "pases": [
-    {
-     "inicio": "2026-12-23",
-     "lugar": "Inici: Pl. Comercial   Final: Pcta. de Montcada",
-     "id": "99400791217"
-    },
-    {
-     "inicio": "2026-12-23",
-     "lugar": "Inici i fi: Pl. de la Universitat, 6-7",
-     "id": "99400791264"
-    },
-    {
-     "inicio": "2026-12-22",
-     "lugar": "Inici: Av. de la República Argentina, 278   Final: Pg. de Sant Gervasi, 50",
-     "id": "99400791360"
-    },
-    {
-     "inicio": "2026-12-22",
-     "lugar": "C. del Capità Arenas amb c. de Manila",
-     "id": "99400791333"
-    },
-    {
-     "inicio": "2026-12-23",
-     "lugar": "Inici i fi: Pl. de Meguidó",
-     "id": "99400791408"
-    }
-   ],
-   "n": 12
+   "pases": [],
+   "n": 14
   },
   {
    "id": "99400781061",
@@ -585,12 +646,12 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Jazz, blues",
+    "Música",
+    "Jazz i blues",
     "Concerts",
     "Pop, jazz, rock, tecno",
-    "Festival Internacional de Jazz de Barcelona",
-    "Música",
-    "Jazz i blues"
+    "Jazz, blues",
+    "Festival Internacional de Jazz de Barcelona"
    ],
    "enlaces": {
     "Web venda d'entrades": "https://www.jazz.barcelona"
@@ -604,38 +665,35 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 13
+   "n": 15
   },
   {
-   "id": "99400791407",
+   "id": "99400767033",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Espectacle itinerant \"El Quinto Gros!\"",
+   "nombre": "Festa de nadal al Casal de gent Gran Can Fàbregas",
    "inicio": "2026-12-23",
    "fin": "2026-12-23",
    "dias": 1,
-   "lugar": "Inici: Pg. de Maragall, 269   Final: Pl. de Maragall",
-   "direccion": "Passeig de Maragall 269",
-   "distrito": "Horta-Guinardó",
-   "barrio": "el Guinardó",
-   "lat": "41.42626052227326",
-   "lon": "2.1728161781374355",
+   "lugar": "Casal de Gent Gran Can Fàbregas",
+   "direccion": "Plaça de Pere Figuera i Serra 1",
+   "distrito": "Sarrià-Sant Gervasi",
+   "barrio": "Sarrià",
+   "lat": "41.39941923306262",
+   "lon": "2.1230151731334868",
    "precios": [
     "Entrada Gratuïta"
    ],
-   "horario": "Dies Hores Preus Dimecres de 12.00 h a 14.00 h Entrada Gratuïta",
-   "descripcion": "El Quinto Gros! és un únic vehicle itinerant, únic i original: un quadricicle coronat per una cabina des d'on un DJ posa música en directe tot el recorregut, que arrossega un remolc equipat amb un autèntic bombo de loteria. Música i joc popular es fusionen en un mateix carruatge que recorre els carrers de la ciutat portant l'esperit de la festa allà on va, sorprenent vianants i comerciants al seu pas.",
+   "horario": "Dies Hores Preus Dimecres a les 17.00 h Entrada Gratuïta",
+   "descripcion": "Actuació musical, sorteig de la panera i berenar conjunt.",
    "imagen": null,
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Cercaviles",
-    "Nadal",
-    "Música",
-    "Cercaviles, cavalcades i rues",
-    "Cultura Popular"
+    "Menjars populars",
+    "Nadal"
    ],
    "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal"
+    "Web": "https://www.barcelona.cat/nadal/ca/"
    },
    "grupo": "Fiestas y tradiciones",
    "puntos": 2,
@@ -643,7 +701,7 @@
     "categoría de agenda +2"
    ],
    "pases": [],
-   "n": 14
+   "n": 16
   },
   {
    "id": "99400767105",
@@ -663,7 +721,7 @@
    ],
    "horario": "Dies Hores Preus Dijous a les 12.00 h Entrada Gratuïta",
    "descripcion": "Acte de celebració conjunta entre paradistes i clientela amb motiu de la Nit de Nadal.",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/92086009464-Lesseps_1.optimized.edf2727c.jpg",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Nadal_Lesseps_26.optimized.e24eba6a.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
@@ -682,53 +740,55 @@
     "con imagen +1"
    ],
    "pases": [],
-   "n": 15
+   "n": 17
   },
   {
-   "id": "99400470402",
+   "id": "99400793573",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert de \"Hip Horns Brass Collective\"",
-   "inicio": "2026-12-25",
-   "fin": "2026-12-26",
+   "nombre": "Concert \"Joe Pisto, Ignasi Terraza Trio i Maria Pascual\"",
+   "inicio": "2026-12-24",
+   "fin": "2026-12-25",
    "dias": 2,
-   "lugar": "La Plaça de Catalunya",
-   "direccion": "Plaça de Catalunya 2",
-   "distrito": "Eixample",
-   "barrio": "la Dreta de l'Eixample",
-   "lat": "41.387012550502",
-   "lon": "2.1698476163540947",
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
    "precios": [
-    "Entrada Gratuïta"
+    "Entrada general: 30 € Entrada socis: 26 € (+ despeses de gestió)"
    ],
-   "horario": "Dies Hores Preus Observacions 25 desembre i 26 desembre a les 19.00 h Entrada Gratuïta Durada: 60 min",
-   "descripcion": "Catalunya. Jazz, funk, rap, New Orleans brass Tres generacions de músics que procedeixen de les escenes barcelonines del jazz i la música moderna formen una brass band dedicada a explorar sons contemporanis: des del funk, el boom bap i el bounce, fins a l'afrobeat. Jazz de Nova Orleans, hip-hop, funk, afrobeat i groove amb accent mediterrani... Tots aquests ritmes i alguns altres formen part del so del Hip Horns Brass Collective , una brass band de Barcelona amb una posada en escena única que formen tres generacions de músics provinents del jazz i la música moderna. Aquests músics han treballat amb artistes com C. Tangana, Nathy Peluso, Amaia o Ca7riel &amp; Paco Amoroso, i, amb el que han après, combinen l'energia de les brass bands tradicionals amb estils contemporanis com el funk, el boom bap, el bounce o l'afrobeat. El resultat és un so únic dins de la música afroamericana actual que, a més, té un marcat accent mediterrani. Van debutar amb l'àlbum, KREWE (2024), expandint els límits del gènere amb influències del gospel, el funk i la música llatina. Des de llavors, Hip Horns Brass Collective ha actuat en nombrosos festivals de renom a Espanya, França, Itàlia, Portugal o el Regn",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN_Fotofija_HipHorns_V200048.optimized.b8be778b.jpg",
+   "horario": "Dies Hores Preus Dijous i divendres a les 19.00 h i a les 20.30 h Entrada general: 30 € Entrada socis: 26 € (+ despeses de gestió)",
+   "descripcion": "Ignasi Terraza piano · Joe Pisto veu · Maria Pascual veu · Horacio Fumero contrabaix · Esteve Pi bateria El pianista Ignasi Terraza torna enguany amb el seu projecte Around the Christmas Tree , una proposta nadalenca que presenta amb una formació renovada. Al seu trio habitual s'hi incorporen el guitarrista i cantant italià Joe Pisto i la cantant Maria Pascual . Un dels jazzistes europeus més reconeguts internacionalment, Ignasi Terraza combina una tècnica extraordinària amb una sensibilitat exquisida i un swing inconfusible. Nascut a Bolonya, Itàlia, el cantant, guitarrista i compositor Joe Pisto destaca per la seva excepcional manera d'utilitzar la veu i la guitarra, dos instruments inseparables de la seva personalitat eclèctica. Amb un estil personal i únic, una veu expressiva i versàtil que transita pel jazz, el soul i l'experimentació vocal, el seu domini del ritme, el fraseig, l' scat i la dinàmica el converteixen en un virtuós instrumentista de jazz, més enllà de la seva faceta com a vocalista. Maria Pascual és un dels nous talents de l'escena vocal del nostre país. Guanyadora del Festival Django Reinhardt de França el 2023, és una de les veus seleccionades per la banda ofic",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/joepisto.optimized.0992c6f4.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Pop, jazz, rock, tecno",
     "Concerts",
-    "Hip-hop, rap",
+    "Pop, jazz, rock, tecno",
+    "Cant coral",
     "Jazz, blues",
+    "Cant Coral",
     "Rock, Pop, Jazz",
     "Nadal",
     "Música",
-    "Jazz i blues",
-    "Hola Nadal a plaça Catalunya"
+    "Cant coral i cant gregorià",
+    "Jazz i blues"
    ],
    "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal/ca"
+    "Web venda d'entrades": "https://jamboreejazz.com/"
    },
    "grupo": "Música",
-   "puntos": 6,
+   "puntos": 8,
    "motivos": [
     "categoría de agenda +2",
-    "Eixample +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
     "con imagen +1",
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 16
+   "n": 18
   },
   {
    "id": "99400496314",
@@ -777,49 +837,144 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 17
+   "n": 19
   },
   {
-   "id": "99400236022",
+   "id": "99400744355",
    "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert extraordinari de Sant Esteve del carilló del Palau de la Generalitat",
+   "nombre": "Festa \"Rhythm and Boobs\"",
    "inicio": "2026-12-26",
    "fin": "2026-12-26",
    "dias": 1,
-   "lugar": "",
-   "direccion": "Pl Sant Jaume 4",
+   "lugar": "Jamboree 3",
+   "direccion": "Plaça Reial 18",
    "distrito": "Ciutat Vella",
    "barrio": "el Barri Gòtic",
-   "lat": "41.38283778118398",
-   "lon": "2.17681821745256",
+   "lat": "41.379790742572375",
+   "lon": "2.1751625816640954",
    "precios": [
-    "Entrada Gratuïta"
+    "Entrada general: 31.34 €"
    ],
-   "horario": "Dies Hores Preus Observacions Dissabte a les 12.00 h Entrada Gratuïta Per poder accedir al Palau de la Generalitat a escoltar els concerts de carilló és imprescindible fer una inscripció prèvia i gratuïta mitjançant el formulari que trobareu a: presidencia.gencat.cat/carillo o bé trucant al 012",
-   "descripcion": "MÚSICA I VEU. MÀGIA I CALIU Amb Joan Vives, rapsoda NADALES TRADICIONALS CATALANES I D'ARREU. AMB EL XIUXIUEIG DE LES SEVES ESTROFES, I TAMBÉ AMB INTERLUDIS POÈTICS DE JOAN MARAGALL I JOSEP MARIA DE SAGARRA. En honor a M. Dolors Coll, quarta carillonista del Palau de la Generalitat i promotora del seu carilló de concert, en el 50è aniversari de la inauguració, el desembre del 1976. M. Dolors Coll va introduir el carilló a Catalunya amb les nostres cançons i danses tradicionals, a més d'editar als Països Baixos dos llibres amb un recull d'aquestes músiques arranjades per a carilló pel fundador de l'Escola Neerlandesa de Carilló, L.'t Hart. M. Dolors Coll fou sempre una gran divulgadora de la nostra cultura arreu. L'any 2000 va rebre la Creu de Sant Jordi. Sens dubte, aquest concert li hauria agradat especialment! Gaudim-lo també nosaltres! Programa",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/99400236022-1carrCaptura.optimized.46e4fcc2.jpg",
+   "horario": "Dies Hores Preus Observacions Dissabte a les 21.00 h Entrada general: 31.34 € Aforament limitat",
+   "descripcion": "Arriba a Barcelona l´única festa actual de burlesque amb música en directe!! Augie Burr i Barcelona Burlesque Meeting presenten un guateque com els d'abans. Una elegant banda amb músics de renom, liderats per l'incombustible Agustí Burriel , i quatre artistes de burlesque de fama internacional. Una festa plena de ritme i 'carns' a la flamant sala Jamboree 3, al centre de la ciutat comtal, amb moltes més sorpreses. No us ho penseu! Aforament limitat!",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/rhythmnboobs.optimized.472af305.jpg",
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Concerts",
+    "Music hall-Cabaret",
     "Nadal",
     "Música",
-    "Cultura Popular"
+    "Music hall i cabaret"
    ],
    "enlaces": {
-    "Web inscripcions": "http://www.gencat.cat/presidencia/carillo",
-    "Web": "http://www.barcelona.cat/nadal"
+    "Web venda d'entrades": "https://jamboreejazz.com/"
    },
    "grupo": "Música",
-   "puntos": 7,
+   "puntos": 8,
    "motivos": [
     "categoría de agenda +2",
     "Ciutat Vella +3",
+    "venta/reserva online +1",
     "con imagen +1",
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 18
+   "n": 20
+  },
+  {
+   "id": "99400793628",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Festival \"Llufa 2026\"",
+   "inicio": "2026-12-26",
+   "fin": "2026-12-26",
+   "dias": 1,
+   "lugar": "Sala Paral·lel 62",
+   "direccion": "Avinguda del Paral·lel 62",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37518591544726",
+   "lon": "2.169600853423022",
+   "precios": [
+    "Entrada general: 10 €"
+   ],
+   "horario": "Dies Hores Preus Dissabte a les 22.30 h Entrada general: 10 €",
+   "descripcion": "Torna el Festival Llufa, aquesta vegada a la nit de Sant Esteve. La vetllada comptarà amb l'actuació en concert de \"Starggirl &amp; Jailey\" i el dj set de \"DJ Addy\" combinant música disco, urbana i electrònica amb visuals de \"soft.sofu\". Cita obligatòria per a celebrar la cultura local i la joia de l'amistat!",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/llufa.optimized.c4f0106e.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Discjockeys",
+    "Música electrònica, techno, dance",
+    "Música",
+    "Discjoqueis",
+    "Electrònica, techno i dance",
+    "Festivals",
+    "DJs"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://paral-lel62.cat/programacio/festival-llufa-2026-cat/"
+   },
+   "grupo": "Música",
+   "puntos": 8,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 21
+  },
+  {
+   "id": "99400793579",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Barcelona Big Blues Band (Rock-a Bell Christmas Party ft. Aisha Khan)\"",
+   "inicio": "2026-12-27",
+   "fin": "2026-12-27",
+   "dias": 1,
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
+   "precios": [
+    "Entrada general: 30 € Entrada socis: 26 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Diumenge a les 19.00 h i a les 21.00 h Entrada general: 30 € Entrada socis: 26 € (+ despeses de gestió)",
+   "descripcion": "Aisha Kann (UK) veu · Ivan Kovacevic contrabaix i conducció · Duska Miscevic, Ignasi Poch saxo alt · Pol Prats, Nil Mujal saxo tenor · Nuria Vito saxo baríton · Jaume Torné, Victor Verges trompeta · A ram Montagud, Miguel Berenguer trombó · Hector Martín guitarra · Federico Mazzanti piano · Oscar Hita bateria Aisha Khan interpreta música d'arrel nord-americana: jazz, blues i rhythm &amp; blues dels anys 40 i 50. Amb una picada d'ullet al glamour i la sofisticació d'una època passada i més de 30 anys d'experiència, combinats amb una passió incomparable per la música, fusiona un repertori propi excepcional amb versions potents i interpreta cada tema amb elegància, ànima, talent i sentit de l'humor. A parts iguals, seductora cantant de jazz i poderosa intèrpret de rhythm &amp; blues, Aisha transmet amb facilitat el desamor, l'alegria i tota una gamma d'emocions intermèdies, mantenint viva la tradició de les autèntiques dives.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/bbbbxmas.optimized.1279e068.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Cant coral",
+    "Jazz, blues",
+    "Cant Coral",
+    "Rock, Pop, Jazz",
+    "Nadal",
+    "Música",
+    "Cant coral i cant gregorià",
+    "Jazz i blues"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 8,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 22
   },
   {
    "id": "99400728275",
@@ -864,50 +1019,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 19
-  },
-  {
-   "id": "99400680147",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Concert de Clara Peya",
-   "inicio": "2026-12-27",
-   "fin": "2026-12-27",
-   "dias": 1,
-   "lugar": "La Plaça de Catalunya",
-   "direccion": "Plaça de Catalunya 2",
-   "distrito": "Eixample",
-   "barrio": "la Dreta de l'Eixample",
-   "lat": "41.387012550502",
-   "lon": "2.1698476163540947",
-   "precios": [
-    "Entrada Gratuïta"
-   ],
-   "horario": "Dies Hores Preus Observacions 27 desembre a les 19.00 h Entrada Gratuïta Durada: 45 min",
-   "descripcion": "Catalunya. Cançó d'autor El piano de l'artista, amb les veus d'Henrio i de Carmen Aciar, ofereixen una reinterpretació dels temes de la sempre avantguardista i transgressora Clara Peya. Clara Peya és considerada una de les creadores més originals i úniques dels darrers temps en l'escena musical catalana, amb un estil entre el jazz, el pop i l'electrònica, però que sempre té com a centre el piano. Avantguardista i transgressora, Peya es mou entre la música, el teatre i l'activisme. Va ser reconeguda amb el Premi Nacional de Cultura 2019 per la seva trajectòria musical i el compromís social que demostra. En aquest projecte, el piano de Peya s'uneix a les veus de Henrio (Enric Verdaguer) i Carmen Aciar , per redescobrir i reinterpretar temes de l'extensa discografia de la pianista. El concert té un format inèdit i íntim que posa en relleu el piano, la veu, dos elements clau de l'univers musical de l'artista, i que fa destacar les lletres profundes, carregades de significat i de poesia de les seves cançons. Fitxa artística : Piano: Clara Peya · Veu i guitarra: Carmen Aciar i Henrio (Enric Verdaguer).",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN_CP_NUCA2_rRoc_Pont.optimized.687ff0f6.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Música",
-    "Concerts",
-    "Cantautors",
-    "Nadal",
-    "Cantautors i cantants solistes",
-    "Hola Nadal a plaça Catalunya"
-   ],
-   "enlaces": {
-    "Web": "https://www.barcelona.cat/nadal/ca"
-   },
-   "grupo": "Música",
-   "puntos": 6,
-   "motivos": [
-    "categoría de agenda +2",
-    "Eixample +2",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 20
+   "n": 23
   },
   {
    "id": "99400680145",
@@ -947,7 +1059,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 21
+   "n": 24
   },
   {
    "id": "99400660825",
@@ -987,7 +1099,88 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 22
+   "n": 25
+  },
+  {
+   "id": "99400789822",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'L’Escola d’Arquitectura de Barcelona en la definició de la vida quotidiana a la ciutat (1875 -1925)'",
+   "inicio": "2026-09-18",
+   "fin": "2027-01-11",
+   "dias": 116,
+   "lugar": "Museu Marítim de Barcelona",
+   "direccion": "Avinguda de les Drassanes 1",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37598140054483",
+   "lon": "2.176059209800324",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Cada dia Horaris especials 24 i 31 de desembre Tancat : 25 i 26 de desembre, i l’ 1 i el 6 de gener de 10.00 h a 20.00 h Entrada Gratuïta 24 desembre i 31 desembre de 10.00 h a 15.00 h",
+   "descripcion": "Aquesta proposta expositiva i audiovisual aprofundeix en la configuració i transformació de la vida quotidiana a Barcelona des de la industrialització de finals del segle XIX fins a l'actualitat. El relat es construeix a partir d'una col·lecció seleccionada d'obres i escrits del professorat de l'ETSAB, elaborant una mirada crítica sobre la materialització de l'habitar a través de l'arquitectura, l'urbanisme i el paisatge. Per la singularitat de l'escenari on s'exposa la recerca, la posada en escena destaca les obres i els textos relacionats amb el mar. Aquesta exposició forma part de les activitats de Barcelona Capital Internacional de l'Arquitectura 2026.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/662804-76082_uri.optimized.64d7692f.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Arquitectura",
+    "Exposicions",
+    "Història",
+    "Arquitectura i urbanisme",
+    "Història i arqueologia"
+   ],
+   "enlaces": {
+    "Web": "https://www.mmb.cat/exposicions/lescola-darquitectura-de-barcelona-en-la-definicio-de-la-vida-quotidiana-a-la-ciutat-1875-1925/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 26
+  },
+  {
+   "id": "99400789821",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'Cossos d’aigua. Cartografies d’un metabolisme líquid'",
+   "inicio": "2026-10-19",
+   "fin": "2027-01-17",
+   "dias": 91,
+   "lugar": "Museu Marítim de Barcelona",
+   "direccion": "Avinguda de les Drassanes 1",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37598140054483",
+   "lon": "2.176059209800324",
+   "precios": [
+    "Entrada Gratuïta",
+    "Entrada general: 10 € Reduïda: : 5 € - Majors de 65 anys - Estudiants (- 25 anys)amb carnet d' estudiant -Persones amb situació d'atur (amb acreditació) -Persones amb un grau de discapacitat igual o superior al 33% i un acompanyant - Carnet de Biblioteques de Barcelona - Socis de l'ONCE - Carnet Jove - Personal al servei dels ens constitutius del Consorci de les Drassanes Reduïda: 8 € - Grups de + 10 persones - Families nombroses o monoparental amb acreditació Gratuïta: - Diumenges a partir de les 15 h - Membres Amics Museu Marítim - Membres de l'ICOM - Membres de l'ICCM - Membres Associació Museòlegs Catalunya - Menors 17 anys - 12 de febrer (Santa Eulàlia) - 18 de maig (Dia Internacional dels Museus) - 24 de setembre (La Mercè) Entrada conjunta Museu Marítim + Les Golondrinas - General: 18€ - Reduïda: de 13 a 5 €"
+   ],
+   "horario": "Dies Hores Preus Observacions Cada dia Horaris especials 24 i 31 de desembre Tancat : 25 i 26 de desembre, i l’ 1 i el 6 de gener de 10.00 h a 20.00 h Entrada general: 10 € Reduïda: : 5 € - Majors de 65 anys - Estudiants (- 25 anys)amb carnet d' estudiant -Persones amb situació d'atur (amb acreditació) -Persones amb un grau de discapacitat igual o superior al 33% i un acompanyant - Carnet de Bibli",
+   "descripcion": "L'exposició Cossos d'aigua. Cartografies d'un metabolisme líquid és resultat d'un projecte conjunt entre l'MMB i el Panoràmic.Festival de Cinema, Fotografia i més per la 10ª edició del festival Panoràmic. El Panoràmic File forma part d'un programa expositiu aixoplugat pel Panoràmic.Festival de Cinema, Fotografia i més, que posa en valor el fons fotogràfic de l'MMB, gràcies a l'artista contemporania Marina Planas. En aquest projecte, la Marina reflexiona sobre l'impacte del transport i del consum global en els oceans, així com en la resta del planeta i en tots els seus habitants. A partir d'imatges de l'Arxiu del Consorci de les Drassanes Reials i Museu Marítim de Barcelona, l'artista construeix constel·lacions visuals que recorren la història del transport marítim des de finals del segle xix fins a l'actualitat i mostren la transformació de les costes i dels oceans, convertits progressivament en espais turístics i de consum. Planas posa el focus en l'acidificació dels oceans, provocada en gran part pels sistemes econòmics globalitzats actuals. Aquest procés ha alterat els ecosistemes marins i ha posat en risc nombroses espècies, però també afecta directament els nostres propis coss",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/663082-76082_uri.optimized.b6b06b0c.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Història i arqueologia",
+    "Història"
+   ],
+   "enlaces": {
+    "Web": "https://www.mmb.cat/exposicions/cossos-daigua/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 27
   },
   {
    "id": "99400772128",
@@ -1011,9 +1204,9 @@
    "imagen_licencia": null,
    "imagen_autor": null,
    "categorias": [
-    "Performances",
     "Exposicions",
     "Instal.lacions",
+    "Performances",
     "Instal·lacions"
    ],
    "enlaces": {
@@ -1027,7 +1220,45 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 23
+   "n": 28
+  },
+  {
+   "id": "99400789511",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'Un elefant al jardí', de Sylvie Bussières",
+   "inicio": "2026-10-22",
+   "fin": "2027-01-10",
+   "dias": 81,
+   "lugar": "Sala d'Exposicions",
+   "direccion": "Plaça de Pons i Clerch 2",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.38690413684719",
+   "lon": "2.1818238508442707",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Període Dies Hores Preus Del 22 octubre a l'1 novembre De dilluns a dissabte de 10.00 h a 19.00 h Entrada Gratuïta Diumenge i festius de 10.00 h a 14.00 h Del 2 al 18 de novembre De dilluns a divendres de 10.00 h a 19.00 h Del 19 novembre al 10 gener De dilluns a dissabte Diumenge i festius de 10.00 h a 14.00 h",
+   "descripcion": "Un elefant al jardí pren com a punt de partida una imatge del fons de Leopoldo Plasencia , conservat a l'Arxiu Fotogràfic de Barcelona, en què un elefant allarga la trompa per arribar als cacauets que li ofereix una dona. Aquesta escena insòlita, carregada d'un absurd poètic, inspira Sylvie Bussières a desenvolupar un projecte al voltant dels elements florals, que reivindica la contemplació de la natura, els moments de quietud i el moviment latent. Bussières treballa amb el corpus fotogràfic que Plasencia va realitzar per als parcs i jardins municipals de Barcelona entre 1950 i 1970, una documentació rigorosa de la riquesa vegetal d'aquests espais. Sobre les seves fotografies analògiques en blanc i negre, l'artista intervé en els contorns dels elements florals, els dota de profunditat i els allibera dels seus límits formals, transformant les imatges fixes en formes dinàmiques. Les noves obres connecten així passat i present i evoquen la vulnerabilitat, el canvi i la imprevisibilitat de la natura. L'exposició forma part de la secció Panoràmic Arxius del Festival Panoràmic , dedicada a la revisió i relectura dels arxius fotogràfics com a espais de memòria, interpretació i creació con",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/WhatsApp_Image_2026-10-22_at_09.16.29.optimized.650bfbaa.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Fotografia"
+   ],
+   "enlaces": {
+    "Web": "https://ajuntament.barcelona.cat/arxiumunicipal/arxiufotografic/ca/exposicions/un-elefant-al-jardi-sylvie-bussieres"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 29
   },
   {
    "id": "99400789255",
@@ -1066,7 +1297,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 24
+   "n": 30
   },
   {
    "id": "99400788834",
@@ -1103,7 +1334,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 25
+   "n": 31
   },
   {
    "id": "99400789442",
@@ -1142,7 +1373,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 26
+   "n": 32
   },
   {
    "id": "99400789931",
@@ -1181,121 +1412,7 @@
     "fin de semana +1"
    ],
    "pases": [],
-   "n": 27
-  },
-  {
-   "id": "99400787498",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició 'Picasso i l’arquitectura'",
-   "inicio": "2026-11-20",
-   "fin": "2027-03-07",
-   "dias": 108,
-   "lugar": "Museu Picasso",
-   "direccion": "Carrer de Montcada 15",
-   "distrito": "Ciutat Vella",
-   "barrio": "Sant Pere, Santa Caterina i la Ribera",
-   "lat": "41.385187649272225",
-   "lon": "2.180853795205005",
-   "precios": [
-    "Entrada general: 15 € (col·lecció Picasso + Exposició temporal) Preu online:14 € Reduïda (caldrà acreditar la condició): 7,5. € - Les persones de 18 a 25 anys (menors de 25 anys) - Els posseïdors del carnet de Biblioteques de Barcelona - Estudiants universitaris degudament acreditats - Les persones de 65 anys endavant - Les persones aturades o posseïdores de la targeta rosa reduïda - Les persones titulars del carnet del Bicing gaudeixen d’un 25 % de descompte en el preu l'entrada Articket : 38 € Carnet del Museu - Individual: 40 € (Col·lecció + exposició temporal) Vàlid durant 1 any Gratuïta :(reserva necessària: quatre dies abans de la visita) - El 1r diumenge de cada mes - Els dijous de 16 h a 19 h També tenen entrada gratuïta acreditant la condició: - Els menors de 18 anys - Les persones titulars del Carnet Amic/ga Museu Picasso - Els posseïdors de la targeta rosa gratuïta - Els membres degudament acreditats de l’ICOM - Els membres degudament acreditats de l’Associació de Museòlegs de Catalunya - Els guies turístics professionals en l’exercici de la seva feina - Els titulars de la targeta Acreditativa de discapacitat - Les persones que disposin del Passi metropolità d'acompanyant d'un discapacitat - Els periodistes degudament acreditats - Les persones amb entrada lliure Apropa Cultura - Docents amb carnet de la Generalitat"
-   ],
-   "horario": "Dies Hores Preus Observacions De dimarts a diumenge Tancat: Tots els dilluns de l’any 1 de gener 25 de desembre de 10.00 h a 19.00 h Entrada general: 15 € (col·lecció Picasso + Exposició temporal) Preu online:14 € Reduïda (caldrà acreditar la condició): 7,5. € - Les persones de 18 a 25 anys (menors de 25 anys) - Els posseïdors del carnet de Biblioteques de Barcelona - Estudiants universitaris degu",
-   "descripcion": "Aquesta exposició explora la relació entre l'obra de Pablo Picasso i l'arquitectura moderna. D'una banda, posa en valor la contribució de Picasso en la creació de l'espai contemporani i, de l'altra, explora la influència determinant de la seva obra en el desenvolupament de l'arquitectura moderna. A través del cubisme, Picasso va revolucionar la representació de l'espai, incorporant noves dimensions de percepció basades en la geometria, la ciència i l'abstracció. El nou llenguatge espacial i plàstic va incorporar recursos com el collage, la fragmentació, la superposició, el muntatge, la translació o la transparència. Aquest nou instrumental de la pintura no només va transformar l'art pictòric, sinó que també va influir en l'arquitectura i en la manera de pensar i projectar l'espai. Tot i que Picasso mai no va construir cap obra arquitectònica, la seva relació amb l'arquitectura és significativa. En diverses ocasions va col·laborar amb arquitectes per crear obres pensades per a espais concrets. En aquesta exposició mostrarem casos com el Guernica , pintat per al pavelló espanyol de l'Exposició Internacional de París de 1937, i els frisos de 1962 per a l'edifici del Col·legi d'Arquite",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/BIG_Picasso_arquitectura_760_X_428_px.optimized.ee90a454.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Fotografia",
-    "Exposicions",
-    "Pintura",
-    "Història",
-    "Dibuix i pintura",
-    "Història i arqueologia"
-   ],
-   "enlaces": {
-    "Web": "https://museupicassobcn.cat/actualitat/exposicio/picasso-i-larquitectura"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 28
-  },
-  {
-   "id": "99400780912",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició \"Dominic Kiessling\" Instal·lació",
-   "inicio": "2026-11-23",
-   "fin": "2026-12-30",
-   "dias": 38,
-   "lugar": "Gran Teatre del Liceu",
-   "direccion": "C la Rambla 51",
-   "distrito": "Ciutat Vella",
-   "barrio": "el Raval",
-   "lat": "41.38014677441643",
-   "lon": "2.1733467293401083",
-   "precios": [],
-   "horario": "Dies Hores 23/11/26 al 30/12/26 Horari no definit",
-   "descripcion": "Entenent que la forma més simple pot contenir una energia infinita, la instal·lació de Dominic Kiessling que habitarà el Saló dels Miralls del Gran Teatre del Liceu és una presència inesperada: un inflable de grans dimensions en forma d'estrella pels volts de Nadal d'aquesta temporada. Lluny de l'anècdota o del gest decoratiu, la peça desplega una reflexió subtil sobre l'espai, la percepció i la capacitat de l'art per transformar l'experiència col·lectiva a partir de formes essencials. L'estrella, arquetip universal carregat de significats —orientació, desig, transcendència, celebració—, es presenta aquí desproveïda de solemnitat simbòlica per activar una lectura oberta i sensorial. La seva escala monumental i la seva naturalesa inflable introdueixen una tensió fecunda entre lleugeresa i monumentalitat, entre el que és efímer i la persistència de la memòria visual. Kiessling treballa amb el volum i l'aire com a materials principals i converteix l'espai en un organisme viu que respira i es dilata davant la mirada de l'espectador. La instal·lació dialoga de manera directa amb l'arquitectura del Saló dels Miralls, un espai històric marcat pel reflex, la simetria i la representació. En",
-   "imagen": null,
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Exposicions"
-   ],
-   "enlaces": {
-    "Venda d'entrades": "93 4859913",
-    "Web venda d'entrades": "http://www.liceubarcelona.cat"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "venta/reserva online +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 29
-  },
-  {
-   "id": "99400792183",
-   "fuente": "agenda-diaria-ampliada",
-   "nombre": "Exposició \"Espai per a un acord\", de Lluís Cera",
-   "inicio": "2026-11-30",
-   "fin": "2027-01-31",
-   "dias": 63,
-   "lugar": "Palau de la Música Catalana",
-   "direccion": "Carrer del Palau de la Música 2",
-   "distrito": "Ciutat Vella",
-   "barrio": "Sant Pere, Santa Caterina i la Ribera",
-   "lat": "41.387339989243294",
-   "lon": "2.175165236946862",
-   "precios": [],
-   "horario": "Dies Entrada lliure a les zones comunes (de 9 a 22 h) i amb entrada de concert o visita cultural a les sales interior",
-   "descripcion": "El Palau de la Música Catalana presenta \"Espai per a un acord\", una exposició de quinze escultures que el barceloní Lluís Cera, artista convidat de la temporada 2026-27 del Palau, ha concebut expressament per a l'edifici modernista. Presentada per Villa del Arte Galleries, la mostra pren com a punt de partida l'arquitectura i la música del Palau i proposa, a través de la matèria i el silenci de les obres de Cera, una reflexió sobre l'harmonia i la pau. El mateix títol de l'exposició remet al doble sentit de la paraula acord, que tant és l'harmonia entre notes diferents com l'entesa entre persones. Precisament aquest concepte segueix el fil del tema de la temporada del Palau, que gira entorn del concepte de la pau. Les escultures estan repartides entre la plaça del Palau, el Foyer, el Foyer del Petit Palau, la Sala Lluís Millet i la sala de descans del segon pis de la Sala de Concerts,",
-   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/nw_1_1_7_col.optimized.066b14eb.jpg",
-   "imagen_licencia": null,
-   "imagen_autor": null,
-   "categorias": [
-    "Exposicions",
-    "Escultura"
-   ],
-   "enlaces": {
-    "Web": "https://www.palaumusica.cat/ca"
-   },
-   "grupo": "Exposiciones",
-   "puntos": 5,
-   "motivos": [
-    "Ciutat Vella +3",
-    "con imagen +1",
-    "fin de semana +1"
-   ],
-   "pases": [],
-   "n": 30
+   "n": 33
   }
  ]
 }
