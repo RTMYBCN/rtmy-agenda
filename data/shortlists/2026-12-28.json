@@ -1,0 +1,1470 @@
+{
+ "semana": "2026-12-28",
+ "stats": {
+  "total": 1040,
+  "elegibles": 104
+ },
+ "eventos": [
+  {
+   "id": "99400680145",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle \"Flowerheads\", a càrrec de \"Cía. Elías Aguirre\"",
+   "inicio": "2026-12-27",
+   "fin": "2026-12-28",
+   "dias": 2,
+   "lugar": "La Plaça de Catalunya",
+   "direccion": "Plaça de Catalunya 2",
+   "distrito": "Eixample",
+   "barrio": "la Dreta de l'Eixample",
+   "lat": "41.387012550502",
+   "lon": "2.1698476163540947",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions 27 desembre i 28 desembre a les 18.15 h Entrada Gratuïta Durada: 17 min",
+   "descripcion": "Madrid. Dansa Realitat i fantasia es confonen en una creació protagonitzada per insectes, flors, amfibis, peixos i tota mena de criatures recreades per tres actors que fan servir el gest per parlar-nos de la fragilitat i de la bellesa efímera. Tres personatges donen vida a insectes, flors, amfibis, peixos i tota mena de criatures mitjançant la precisió i el detall dels seus gestos, en una proposta que lliga realitat i fantasia, i crea una mena de peculiar \"jardí de les delícies\", un ecosistema que fluctua mantenint l'equilibri. Aquí, la dansa i el moviment us parlen sobre la bellesa de les coses efímeres i sobre la fragilitat dels ecosistemes en els quals vivim. Una música, creació d' Ed Is Dead , reforça el caràcter oníric del muntatge i combina ambients sonors electrònics amb altres de naturals. Els autors d'aquest Flowerheads són la Cía. Elías Aguirre , una companyia de dansa resident a Madrid amb una llarga trajectòria i una visió del món escènic que s'inspira en la \"naturalesa invisible\". Elías Aguirre és un artista multidisciplinari (ballarí, coreògraf, fotògraf, artista plàstic i audiovisual...) que compagina les creacions coreogràfiques amb tallers de dansa, exposicions, xe",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN1_may_30_2021_DSC1778.optimized.babf91cf.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Dansa",
+    "Nadal",
+    "Hola Nadal a plaça Catalunya"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca"
+   },
+   "grupo": "Danza",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 1
+  },
+  {
+   "id": "99400660825",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle \"Inertia\", a càrrec de \"Non Sin Tri\"",
+   "inicio": "2026-12-27",
+   "fin": "2026-12-28",
+   "dias": 2,
+   "lugar": "La Plaça de Catalunya",
+   "direccion": "Plaça de Catalunya 2",
+   "distrito": "Eixample",
+   "barrio": "la Dreta de l'Eixample",
+   "lat": "41.387012550502",
+   "lon": "2.1698476163540947",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions 27 desembre i 28 desembre a les 17.15 h Entrada Gratuïta Durada: 30 minuts",
+   "descripcion": "Catalunya-França. Circ La bellesa de la inèrcia és el centre d'un espectacle de circ contemporani diferent que es basa en els portés acrobàtics en monocicle i que és tota una crida a sortir de la inacció! Voleu veure una proposta diferent de tot el que heu vist fins ara en circ contemporani? Doncs doneu un cop d'ull a l'espectacle basat en portés acrobàtics en monocicle d'aquesta companyia a cavall entre França i Catalunya. Fonamenten la seva proposta en la bellesa de la inèrcia, en un espectacle que es basa en les dinàmiques de l'univers i que és una crida al públic per sortir de la inacció. Aquí anireu de la dimensió macro a la micro i de la matèria mineral a la carn humana per reconèixer-vos com a part d'un cosmos immens. Ha imaginat aquest viatge Non Sin Tr i, una companyia de circ amb seu a Tarbes, fundada l'any 2018 per Sara, Álvaro i Aleix, formats a les escoles de circ Carampa de Madrid i Arc en Cirque de Chambéry (França). Amb la tècnica dels portés en monocicle a tres i amb el desig de dedicar els seus muntatges a parlar sobre assumptes socials, han creat un llenguatge propi en el qual la dramatúrgia dialoga amb la tècnica. Aquest muntatge (versió de carrer de l'espectacl",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN1_2_-_Ca-Turne.optimized.e34499d0.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Circ",
+    "Nadal",
+    "Hola Nadal a plaça Catalunya"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca"
+   },
+   "grupo": "Circo",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 2
+  },
+  {
+   "id": "99400749147",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Cercavila 'Nit de llufes'",
+   "inicio": "2026-12-28",
+   "fin": "2026-12-28",
+   "dias": 1,
+   "lugar": "Recorregut pels carrers de la Barceloneta",
+   "direccion": "",
+   "distrito": "Ciutat Vella",
+   "barrio": "la Barceloneta",
+   "lat": null,
+   "lon": null,
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions Dilluns a les 19.00 h Entrada Gratuïta Cercavila a les 19.30 h Correfoc",
+   "descripcion": "Cercavila festiva amb música i malabars, i les tradicionals llufes, que recorrerà els carrers del barri i culminarà amb un correfoc estàtic i la tradicional cremada de la Llufa. Recorregut: c. Pizarro, 1, c. Maquinista, c. Salamanca, c. Andrea Dòria, pl. Poeta Boscà. Organitza: Diables i diablesses de la Barceloneta.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Balls de diables i correfocs",
+    "Cercaviles",
+    "Diables",
+    "Correfoc",
+    "Nadal",
+    "Cercaviles, cavalcades i rues",
+    "Correfocs",
+    "Cultura Popular",
+    "Música"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca/"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3"
+   ],
+   "pases": [],
+   "n": 3
+  },
+  {
+   "id": "99400791413",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"Barna Sabor Trubača\"",
+   "inicio": "2026-12-28",
+   "fin": "2026-12-29",
+   "dias": 1,
+   "lugar": "Inici i fi: C. del Llobregós, 107",
+   "direccion": "Carrer del Llobregós 107",
+   "distrito": "Horta-Guinardó",
+   "barrio": "el Carmel",
+   "lat": "41.424852657837064",
+   "lon": "2.157362406279243",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dilluns de 12.00 h a 14.00 h Entrada Gratuïta",
+   "descripcion": "Barna Sabor Trubača és un col·lectiu musical amb base a Barcelona que reinterpreta la tradició balcànica des d'una mirada mediterrània, connectant l'energia de les Brass Bands romanís amb la cultura festiva de carrer.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.3_CV_BARNA_SABOR_TRUBACA.optimized.395a1bc8.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 3,
+   "motivos": [
+    "categoría de agenda +2",
+    "con imagen +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-28",
+     "lugar": "Inici i fi: Via Júlia, 68",
+     "id": "99400791434"
+    },
+    {
+     "inicio": "2026-12-29",
+     "lugar": "Itinerari musical amb inici i final al c. Indústria / Freser",
+     "id": "99400791243"
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "99400791353",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"El Quinto Gros!\"",
+   "inicio": "2026-12-28",
+   "fin": "2027-01-02",
+   "dias": 1,
+   "lugar": "Inici i fi: Pl. de Frederic Soler",
+   "direccion": "Plaça de Frederic Soler 0",
+   "distrito": "Sarrià-Sant Gervasi",
+   "barrio": "Sant Gervasi - la Bonanova",
+   "lat": "41.4052815861545",
+   "lon": "2.138215826500107",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dissabte de 12.00 h a 14.00 h Entrada Gratuïta",
+   "descripcion": "El Quinto Gros! és un únic vehicle itinerant, únic i original: un quadricicle coronat per una cabina des d'on un DJ posa música en directe tot el recorregut, que arrossega un remolc equipat amb un autèntic bombo de loteria. Música i joc popular es fusionen en un mateix carruatge que recorre els carrers de la ciutat portant l'esperit de la festa allà on va, sorprenent vianants i comerciants al seu pas.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/El_Quinto_Gros.optimized.5bb003de.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 4,
+   "motivos": [
+    "categoría de agenda +2",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-28",
+     "lugar": "Inici i fi: Pl. del Virrei Amat",
+     "id": "99400791443"
+    },
+    {
+     "inicio": "2026-12-29",
+     "lugar": "Inici: Pl. de la Pomera   Final: Pg. de Fabra i Puig amb c. de Concepció Arenal",
+     "id": "99400791452"
+    },
+    {
+     "inicio": "2026-12-30",
+     "lugar": "Inici: C. de Pablo Iglesias, 113   Final: C. de Pablo Iglesias, 116",
+     "id": "99400791440"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "99400791266",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"Fail Again Ensemble\"",
+   "inicio": "2026-12-28",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "Inici i fi: Pl. de Fort Pienc",
+   "direccion": "Plaça de Fort Pienc 1",
+   "distrito": "Eixample",
+   "barrio": "el Fort Pienc",
+   "lat": "41.39616666614798",
+   "lon": "2.182359542904561",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dilluns de 12.00 h a 14.00 h Entrada Gratuïta",
+   "descripcion": "Fail Again Ensemble és un projecte musical i performatiu d'improvisació contemporània, creat a finals de 2025, que treballa amb instruments acústics de vent, metall i percussió per intervenir en espais diversos i en col·laboració interdisciplinària. La proposta articula composicions escrites i obertes amb el llenguatge del Soundpainting, permetent la creació musical en temps real i l'adaptació a cada context específic.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.6_CV_FAIL_AGAIN_ENSEMBLE.optimized.b6fd9223.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "con imagen +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-29",
+     "lugar": "Inici: Av. de Gaudí, 76   Final: C. de Còrsega, 589",
+     "id": "99400791267"
+    },
+    {
+     "inicio": "2026-12-28",
+     "lugar": "Inici: Av. de la República Argentina, 278   Final: Pg. de Sant Gervasi, 50",
+     "id": "99400791366"
+    },
+    {
+     "inicio": "2026-12-31",
+     "lugar": "Inici i fi: Pl. de Santa Madrona",
+     "id": "99400791325"
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "99400791209",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle itinerant \"Voodoo Jazz Band\"",
+   "inicio": "2026-12-28",
+   "fin": "2026-12-30",
+   "dias": 1,
+   "lugar": "Inici: Rbla. del Raval, amb itinerari pels carrers del barri del Raval Sud",
+   "direccion": "Rambla del Raval 1",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37980702810626",
+   "lon": "2.1685044213322566",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dimecres de 18.00 h a 20.00 h Entrada Gratuïta",
+   "descripcion": "La Voodoo Jazz Band és una banda que neix a Barcelona el 2018, emmarcada dins dels estils New Orleans i Swing de la primera meitat del segle XX. El seu enfocament principal és l'autenticitat en el so, harmonies i arranjaments, mantenint alhora una personalitat pròpia. El nom de la banda s'inspira en les tradicions màgico-religioses portades per les persones esclavitzades durant la diàspora africana i incorporades a la cultura popular del sud dels Estats Units.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.4_CV_VOODOO_JAZZ_BAND.optimized.ff834c1f.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 6,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "con imagen +1"
+   ],
+   "pases": [
+    {
+     "inicio": "2026-12-28",
+     "lugar": "Inici: Trav. de Gràcia amb c. de Bailèn   Final: C. del Torrent de les Flors amb trav. de Gràcia",
+     "id": "99400791388"
+    },
+    {
+     "inicio": "2026-12-28",
+     "lugar": "Inici: Trav. de Gràcia amb pg. de Sant Joan   Final: C. de Sicília, 390",
+     "id": "99400791389"
+    },
+    {
+     "inicio": "2026-12-29",
+     "lugar": "Inici: C. de Malats, 17   Final: C. Gran de Sant Andreu, 326",
+     "id": "99400791453"
+    },
+    {
+     "inicio": "2026-12-30",
+     "lugar": "Inici a la Pl. d'Artós i final a la Pl. del Consell de la Vila",
+     "id": "99400791352"
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "99400793582",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Xavi Casellas Quintet\"",
+   "inicio": "2026-12-29",
+   "fin": "2026-12-29",
+   "dias": 1,
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
+   "precios": [
+    "Entrada general: 18 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Dimarts a les 19.00 h i a les 21.00 h Entrada general: 18 € (+ despeses de gestió)",
+   "descripcion": "Xavi Casellas veu i textos · Jaume Vilaseca piano i teclat · Dani Pérez guitarra · Matías Míguez baix · Josep Cordobés bateria \"Vocalese Voyage\" és el nou projecte discogràfic de Xavier Casellas , actualment en procés de llançament, i representa una síntesi madura del seu univers artístic. El disc s'articula al voltant del concepte del vocalese i de la reinterpretació contemporània del jazz vocal, posant l'accent en el relat, la paraula i la interacció amb el grup. El projecte es presenta en format de quintet, amb una formació estable integrada pel pianista Jaume Vilaseca , Dani Pérez a la guitarra, Matías Míguez al baix i Josep Cordobés a la bateria, que acompanyen Casellas en un repertori on la veu dialoga de manera orgànica amb la instrumentació. A Vocalese Voyage , Casellas assumeix el rol de lletrista, posant text a música originalment instrumental i ampliant així el camp expressiu del jazz vocal. El repertori inclou obres de grans figures del jazz contemporani com Brad Mehldau , Kurt Rosenwinkel o Emilio Solla , entre d'altres. El disc es planteja com un viatge artístic cap al futur que connecta tradició i present, i representa un pas decisiu dins del seu desenvolupament crea",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/xavicasellas.optimized.795529e6.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Jazz, blues",
+    "Música",
+    "Jazz i blues"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 8
+  },
+  {
+   "id": "99400701080",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle \"Runners\", a càrrec d'\"Hippana.Maleta\"",
+   "inicio": "2026-12-29",
+   "fin": "2026-12-30",
+   "dias": 2,
+   "lugar": "La Plaça de Catalunya",
+   "direccion": "Plaça de Catalunya 2",
+   "distrito": "Eixample",
+   "barrio": "la Dreta de l'Eixample",
+   "lat": "41.387012550502",
+   "lon": "2.1698476163540947",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions 29 desembre i 30 desembre a les 17.15 h Entrada Gratuïta Durada: 60 min",
+   "descripcion": "Alemanya-Irlanda. Circ Màxima comicitat a partir d'un element tan habitual als gimnasos com dues cintes de córrer. Malabars, manipulació d'objectes, música en viu… i molta velocitat. Dos malabaristes, atrapats en les regles que imposen dues cintes de córrer incansables, es deixen conduir per un músic que les governa com si fossin instruments. D'aquest dispositiu tan simple com sorprenent neix una successió de jocs, proves i situacions inesperades, plena de tensió, ritme i una comicitat grotesca. És Runners , un espectacle de circ vibrant que combina malabars d'alta precisió, manipulació d'objectes, moviment, les lleis de la física i música en directe. Què ens fa moure? Jonas Schiffauer i Alex Allison exploren la velocitat real del temps i la manera com la percebem els éssers humans, i converteixen l'evolució de la marxa humana en matèria escènica. En una cultura cada vegada més immòbil, ells reivindiquen el cos, el gest de llançar i el plaer de jugar. Les cintes acceleren, frenen i alteren l'equilibri dels intèrprets, mentre la composició sonora de Moisés Mas García tradueix cada passa, cada objecte i cada caiguda en notes musicals. El resultat és una celebració enèrgica dels malab",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN1_Runners_Ball_Factory_photo_by_Alex_Allison.optimized.4ba6fc48.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Circ",
+    "Nadal",
+    "Hola Nadal a plaça Catalunya"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca"
+   },
+   "grupo": "Circo",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 9
+  },
+  {
+   "id": "99400566303",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle \"Vibra!\", a càrrec d'Arnau Pérez",
+   "inicio": "2026-12-29",
+   "fin": "2026-12-30",
+   "dias": 2,
+   "lugar": "La Plaça de Catalunya",
+   "direccion": "Plaça de Catalunya 2",
+   "distrito": "Eixample",
+   "barrio": "la Dreta de l'Eixample",
+   "lat": "41.387012550502",
+   "lon": "2.1698476163540947",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions 29 desembre i 30 desembre a les 18.15 h Entrada Gratuïta Durada: 17 min",
+   "descripcion": "Catalunya. Dansa Dansa urbana i contemporània, en una proposta de moviment amb la vibració com a motor que ens convida a acostar-nos als altres d'una manera més lúdica i tendra. El ball en parella torna a seduir les noves generacions en el futur que imagina l'espectacle Vibra! Ens convida a imaginar un futur en el qual dos intèrprets entren en una màquina imaginària que detecta el temps intern de cadascú a través de les vibracions, i crea una atmosfera compartida. A partir d'aquí, els cossos busquen una freqüència comuna: s'apropen, s'allunyen, canvien de direcció i travessen de l'horitzontalitat a la verticalitat en un diàleg físic ple d'impuls i sensibilitat. El motor coreogràfic de la peça és, de fet, la vibració, entesa com la repetició ràpida d'un moviment en sentits oposats. Però aquesta vibració també és sensació, sacsejada i desig de moure's. La dansa urbana i la contemporània serveixen, a Vibra! , per qüestionar la individualitat del present, i proposen una nova manera de trobar-se amb l'altre, més tendra, lúdica i connectada. Una invitació a compartir el gest i el ritme i a deixar-se travessar pel moviment. Firma la proposta Arnau Pérez , coreògraf i ballarí nascut a Blan",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/MAIN1_Vibra-_Elias_Aguirre-_Arnau.optimized.86d1da95.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Dansa",
+    "Nadal",
+    "Hola Nadal a plaça Catalunya"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca"
+   },
+   "grupo": "Danza",
+   "puntos": 5,
+   "motivos": [
+    "categoría de agenda +2",
+    "Eixample +2",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 10
+  },
+  {
+   "id": "99400749777",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Ball de Cap d'Any amb Sílvia Mas",
+   "inicio": "2026-12-30",
+   "fin": "2026-12-30",
+   "dias": 1,
+   "lugar": "Casal de Gent Gran Bascònia",
+   "direccion": "Carrer de Bascònia 42",
+   "distrito": "Sant Andreu",
+   "barrio": "Sant Andreu",
+   "lat": "41.43612220833439",
+   "lon": "2.1870553596811515",
+   "precios": [
+    "Entrada general: 3 €"
+   ],
+   "horario": "Dies Hores Preus Dimecres a les 16.30 h Entrada general: 3 €",
+   "descripcion": "Celebració de Cap d'Any amb música i ball. Es repartirà el raïm per a les campanades.",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Balls populars",
+    "Nadal",
+    "Balls ",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Danza",
+   "puntos": 2,
+   "motivos": [
+    "categoría de agenda +2"
+   ],
+   "pases": [],
+   "n": 11
+  },
+  {
+   "id": "99400793583",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Carlo Muscat\"",
+   "inicio": "2026-12-30",
+   "fin": "2026-12-30",
+   "dias": 1,
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
+   "precios": [
+    "Entrada general: 20 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Dimecres a les 19.00 h i a les 21.00 h Entrada general: 20 € (+ despeses de gestió)",
+   "descripcion": "Carlo Muscat saxòfon · Antonio Mazzei piano · Masa Kamaguchi contrabaix · David Xirgu bateria Carlo Muscat és reconegut com una de les veus més prometedores de l'escena jazzística europea, consolidant-se com a saxofonista, compositor i líder de banda, amb la publicació de vuit àlbums d'estudi sota el seu nom. Torna al Jamboree per presentar la música del seu darrer treball, That's About It , una col·lecció de composicions originals centrada principalment en la tradició de la balada, amb especial atenció al lirisme, l'espai i la interacció mesurada. Concert amb seients sense numerar.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/carlomuscat.optimized.b9cd96e8.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Jazz, blues",
+    "Música",
+    "Jazz i blues"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 12
+  },
+  {
+   "id": "99400728277",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Carlos Núñez\"",
+   "inicio": "2026-12-30",
+   "fin": "2026-12-30",
+   "dias": 1,
+   "lugar": "Palau de la Música Catalana",
+   "direccion": "Carrer del Palau de la Música 2",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.387339989243294",
+   "lon": "2.175165236946862",
+   "precios": [
+    "Entrada general de: 22 a 54 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Dimecres a les 20.30 h Entrada general de: 22 a 54 € (+ despeses de gestió)",
+   "descripcion": "Carlos Núñez torna el 2026 al Festival Mil·lenni per celebrar, un any més, la seva gran festa de la música tradicional al emblemàtic Palau de la Música. Considerat el Jimi Hendrix de la gaita, l'artista presenta un concert que recorre 30 anys de trajectòria, des d'A Irmandade das Estrelas, el disc que va revolucionar la música celta i va marcar un abans i un després en les nostres músiques tradicionals. Una vetllada única per viatjar a través de dècades d'aventures, trobades i connexions sorprenents, i per formar part d'una germandat musical sense fronteres, plena d'emoció, màgia i arrels compartides.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/carlosnunez_1920x1080-e1764937510720-rfpjq11obaol3xs7w93m68ofg9mctcqu2zp0m2np1k.optimized.54fe65ad.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Música folklòrica i ètnica",
+    "Nadal",
+    "Música",
+    "Músiques del món",
+    "Folklòrica i étnica"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://www.festival-millenni.com"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 13
+  },
+  {
+   "id": "99400767051",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Pre-campanades al Casal de gent Gran Can Fàbregas",
+   "inicio": "2026-12-30",
+   "fin": "2026-12-30",
+   "dias": 1,
+   "lugar": "Casal de Gent Gran Can Fàbregas",
+   "direccion": "Plaça de Pere Figuera i Serra 1",
+   "distrito": "Sarrià-Sant Gervasi",
+   "barrio": "Sarrià",
+   "lat": "41.39941923306262",
+   "lon": "2.1230151731334868",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dimecres a les 11.30 h Entrada Gratuïta",
+   "descripcion": "Celebració especial per donar la benvinguda al 2026 abans que ningú!",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Menjars populars",
+    "Nadal"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca/"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 2,
+   "motivos": [
+    "categoría de agenda +2"
+   ],
+   "pases": [],
+   "n": 14
+  },
+  {
+   "id": "99400330263",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Barcelona Cap d’Any 2027",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "Avinguda Reina Maria Cristina",
+   "direccion": "Avinguda de la Reina Maria Cristina 1",
+   "distrito": "Sants-Montjuïc",
+   "barrio": "el Poble-sec",
+   "lat": "41.373032576568356",
+   "lon": "2.1510148596954752",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dijous de 23.50 h a 00.10 h Entrada Gratuïta",
+   "descripcion": "La força de la col·lectivitat és el fil conductor de l'espectacle que tanca l'any i n'obre un de nou. Serà un viatge visual i sonor pel món en el qual el so d'instruments d'arreu del món, una espectacular coreografia de drons i la pirotècnia celebraran la força de la col·lectivitat. Voleu canviar d'any en bona companyia? El 31 de desembre, música, pirotècnia i coreografies de drons s'uneixen per donar la benvinguda al 2027 amb un espectacle que convida a celebrar la ciutat i les persones que en formen part. Perquè la força de la col·lectivitat és el fil conductor d'una proposta que combinarà la música amb un espectacle de drons i pirotècnia. La banda sonora original proposa un viatge d'allò més gran a allò més petit: des de la immensitat de l'univers fins als carrers i places de Barcelona. Sonoritats simfòniques, electrònica, veus blanques i instruments d'arrel, com la tenora, dialoguen en un relat que combina contemplació i energia festiva. Les campanades marquen el pas a una celebració de la força de la col·lectivitat, amb imatges inspirades en rotllanes, sardanes i castells. Una ocasió per compartir el raïm, descobrir una proposta artística que lliga tradició i contemporaneïtat ",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/01._MAIN1_CapdAny2025_PhotoXaviTorrent_.optimized.362281fa.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Festes de Cap d'Any",
+    "Festes de cap d'any",
+    "Focs d'artifici",
+    "Nadal",
+    "Populars, actes",
+    "Cultura Popular",
+    "Festes de cap d'Any",
+    "Festes populars",
+    "Piromusicals, focs d'artifici",
+    "Més cultura",
+    "Festes populars i diades"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal/ca/"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 4,
+   "motivos": [
+    "categoría de agenda +2",
+    "Sants-Montjuïc +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 15
+  },
+  {
+   "id": "99400725538",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Brindis pel 2027",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "Mercat Lesseps",
+   "direccion": "Carrer de Verdi 200",
+   "distrito": "Gràcia",
+   "barrio": "la Salut",
+   "lat": "41.40913237323212",
+   "lon": "2.1520583716061497",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dijous a les 12.00 h Entrada Gratuïta",
+   "descripcion": "Acte de comiat de l'any adreçat a paradistes i clientela.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Nadal_Lesseps_26.optimized.e24eba6a.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Menjars populars",
+    "Nadal",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "http://www.barcelona.cat/nadal"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 4,
+   "motivos": [
+    "categoría de agenda +2",
+    "Gràcia +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 16
+  },
+  {
+   "id": "99400331286",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Festa de Cap d'Any a la Sala Moog",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "",
+   "direccion": "C Arc del Teatre 3",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37810263291218",
+   "lon": "2.1750205741124047",
+   "precios": [
+    "Entrada general de: 20 a 45 € Consumició NO inclosa. Accés limitat a l’aforament de la Sala. Majors de 18 anys."
+   ],
+   "horario": "Dies Hores Preus Observacions Dijous A partir de les 01.00 h Entrada general de: 20 a 45 € Consumició NO inclosa. Accés limitat a l’aforament de la Sala. Majors de 18 anys. Nit de dijous a divendres",
+   "descripcion": "SALA 1: MOOG New Year's Eve: Vitalic + Uroz SALA 2: VILLAROSA Rorschach",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/vitalic-1.optimized.c3396be5.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Discjockeys",
+    "Festes de Cap d'Any",
+    "Festes a discoteques",
+    "Festes de cap d'any",
+    "Nadal",
+    "Revetlles",
+    "Cultura Popular",
+    "Festes de cap d'Any",
+    "Música",
+    "Més cultura"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://moogbarcelona.com/esdeveniment/new-years-eve-vitalic-uroz/",
+    "Web": "http://www.barcelona.cat/nadal"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 17
+  },
+  {
+   "id": "99400197136",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Festa de Cap d'Any al Carpe Diem Lounge Club Barcelona",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "",
+   "direccion": "Passeig Marítim de la Barceloneta - Oriol Bohigas 32",
+   "distrito": "Ciutat Vella",
+   "barrio": "la Barceloneta",
+   "lat": "41.38346152967782",
+   "lon": "2.195232897771743",
+   "precios": [
+    "Entrada general de: 60 a 90 € (inclou 2 consumicions)"
+   ],
+   "horario": "Dies Hores Preus Observacions Dijous d'01.00 h a 06.00 h Entrada general de: 60 a 90 € (inclou 2 consumicions) Nit de dijous a divendres",
+   "descripcion": "",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/webBG-2.optimized.bfbbb958.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cultura Popular",
+    "Festes de Cap d'Any",
+    "Festes a discoteques",
+    "Festes de cap d'any",
+    "Menjars populars",
+    "Nadal",
+    "Revetlles",
+    "Festes de cap d'Any",
+    "Més cultura"
+   ],
+   "enlaces": {
+    "Web": "http://www.barcelona.cat/nadal",
+    "Web venda d'entrades": "https://cdlcbarcelona.com/fin-de-ano/"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 18
+  },
+  {
+   "id": "99400148433",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Festa de Cap d'Any al Jamboree",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
+   "precios": [
+    "Entrada general de: 30 a 40 € Entrada \" Countdown 2027 \": de 40 a 50 € Cap d’Any amb l’equip de Jamboree: campanades, raïms, cotilló i cava. Accés des de les 23 h."
+   ],
+   "horario": "Dies Hores Preus Observacions Dijous a les 23.59 h Entrada general de: 30 a 40 € Entrada \" Countdown 2027 \": de 40 a 50 € Cap d’Any amb l’equip de Jamboree: campanades, raïms, cotilló i cava. Accés des de les 23 h. Nit de dijous a divendres",
+   "descripcion": "El Cap d'Any se celebra a la pista de ball del Jamboree! Després de les campanades, la nit continua al cor de Barcelona amb una festa per acomiadar l'any com cal i donar la benvinguda al que comença envoltats de música, ritme i ganes de ballar. Vine amb els amics, deixa't portar per la música i prepara't per començar l'any a la pista de ball d'una de les sales més emblemàtiques de Barcelona",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/web-jamboree.optimized.09a6a827.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Música enregistrada, discomòbil, karaoke",
+    "Festes de Cap d'Any",
+    "Festes a discoteques",
+    "Festes de cap d'any",
+    "Nadal",
+    "Revetlles",
+    "Cultura Popular",
+    "Festes de cap d'Any",
+    "Música",
+    "Més cultura"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/agenda/",
+    "Web": "http://www.barcelona.cat/nadal"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 19
+  },
+  {
+   "id": "99400770877",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "L’Home dels Nassos arriba a La Casa!",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "La Casa dels Entremesos-Centre de Producció i Difusió de Cultura Popular Tradicional de Barcelona",
+   "direccion": "Pl Beates 2",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.38618258446462",
+   "lon": "2.1768765066106854",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dijous a les 11.00 h Entrada Gratuïta",
+   "descripcion": "Aparició de l'Home dels nassos i cercavila per acomiadar l'any, des de La Casa dels Entremesos i amb el seu seguici d'animals de l'Arca de Noè i els grallers La Pessigolla 11.00 h – PLAÇA DE LES BEATES: Aparició de l'Home dels Nassos 11.10 h – ESCALES DE LA CATEDRAL: Fotografies 11.30 h – PLAÇA SANT JAUME: Acte Centenari de l'Arca de Noè 12.00 h – PLAÇA DEL TEATRE: Xocolatada 12.15 h – PLAÇA SANT JAUME: Activitats musicals infantils 13.00 h – PLAÇA SANT JAUME: Actes a plaça 16.00 h – Tret de sortida de la Cursa dels Nassos Organitza: Arca de Noè Col·labora: La Casa dels Entremesos – La Sansi.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/IMG_4351_1.optimized.9bdfe5fa.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Cercaviles",
+    "Menjars populars",
+    "Nadal",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "enlaces": {
+    "Web": "https://lacasadelsentremesos.cat/l%E2%80%99home-dels-nassos"
+   },
+   "grupo": "Fiestas y tradiciones",
+   "puntos": 6,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "con imagen +1"
+   ],
+   "pases": [],
+   "n": 20
+  },
+  {
+   "id": "99400283826",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Sopar i ball de Cap d'Any al Foment Hortenc",
+   "inicio": "2026-12-31",
+   "fin": "2026-12-31",
+   "dias": 1,
+   "lugar": "",
+   "direccion": "C Alt de Mariner 15",
+   "distrito": "Horta-Guinardó",
+   "barrio": "Horta",
+   "lat": "41.43100927363023",
+   "lon": "2.159483634861552",
+   "precios": [
+    "Entrada general de: 15 a 38 € A partir de les 23:30 h: - Socis: 28 € - No socis: 38 € - Menors 18 anys: 18 € (inclou raïm, cava, cotilló, consumició i ganyips) A partir de les 00:00 h: - Socis: 25 € - No socis: 35 € - Menors 18 anys: 15 € (inclou cotilló, consumició i ganyips)"
+   ],
+   "horario": "Dies Hores Preus Observacions Dijous a les 23.30 h Entrada general de: 15 a 38 € A partir de les 23:30 h: - Socis: 28 € - No socis: 38 € - Menors 18 anys: 18 € (inclou raïm, cava, cotilló, consumició i ganyips) A partir de les 00:00 h: - Socis: 25 € - No socis: 35 € - Menors 18 anys: 15 € (inclou cotilló, consumició i ganyips) Venda d’entrades exclusivament presencial",
+   "descripcion": "Prepareu-vos per acomiadar el 2026 i començar l'any nou amb la millor energia! Al Foment Hortenc us espera una nit plena de festa, ball i bona música amb DJ JORB, cotilló, cava, raïm i moltes ganes de passar-ho bé! Venda d'entrades a partir del 16 de desembre a les 19 h",
+   "imagen": null,
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Balls populars",
+    "Festes de Cap d'Any",
+    "Festes de cap d'any",
+    "Menjars populars",
+    "Nadal",
+    "Balls ",
+    "Festes de cap d'Any",
+    "Cultura Popular",
+    "Més cultura"
+   ],
+   "enlaces": {
+    "Instagram": "https://www.instagram.com/fomenthortenc",
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Danza",
+   "puntos": 2,
+   "motivos": [
+    "categoría de agenda +2"
+   ],
+   "pases": [],
+   "n": 21
+  },
+  {
+   "id": "99400793584",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Dida Pelled\"",
+   "inicio": "2027-01-01",
+   "fin": "2027-01-02",
+   "dias": 2,
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
+   "precios": [
+    "Entrada general: 28 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Divendres i dissabte a les 19.00 h i a les 20.30 h Entrada general: 28 € (+ despeses de gestió)",
+   "descripcion": "Dida Pelled guitarra i veu · Jorge Rossy bateria · Shai Maestro piano · Jorge Roeder baix La guitarrista, cantant i compositora Dida Pelled , establerta a Brooklyn, té instint de narradora i un sentit juganer i entremaliat del gènere. Tant si interpreta un estàndard de jazz, un blues intens i vibrant o una composició pròpia que pren un gir inesperat, sap tenir el públic a la butxaca. El 2026 va publicar dos discos amb la mateixa banda de luxe, formada per Sullivan Fortner, Tony Scherr i Kenny Wollesen : el blueser I Wish You Would i I Wish I Was A Single Girl Again, una col·lecció d'estàndards i composicions pròpies que va ser escollida Àlbum de la Setmana a FIP i va rebre una qualificació de ★★★★★ a Soul Bag. Després d'esgotar les entrades al Café Central de Madrid i al Duc des Lombards de París, torna a Espanya per inaugurar l'any al Jamboree amb un trio.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/didapelled.optimized.205e451d.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Jazz, blues",
+    "Música",
+    "Jazz i blues"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 8,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 22
+  },
+  {
+   "id": "99400793586",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Los buenos valedores\"",
+   "inicio": "2027-01-02",
+   "fin": "2027-01-02",
+   "dias": 1,
+   "lugar": "Jamboree 3",
+   "direccion": "Plaça Reial 18",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.379790742572375",
+   "lon": "2.1751625816640954",
+   "precios": [
+    "Entrada general: 20 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Dissabte a les 21.30 h Entrada general: 20 € (+ despeses de gestió)",
+   "descripcion": "Kevin Sabariego veu i guitarra elèctrica · Carlos Oliva veu i guitarra flamenca · Héctor Martín guitarra elèctrica · Marc Trías percussió La guitarra flamenca es troba amb la guitarra llatina i convida també la guitarra americana per renovar el concepte del trio de cançó romàntica , una formació molt estimada a mitjan segle XX. La banda reivindica el format petit i proper , celebra les bones melodies i defensa la guitarra com a companya de viatge. El seu repertori revisita els gèneres que han donat veu a les històries d'amor i desamor al llarg de les dècades: bolero, rumba, chachachá, swing, rancheres i cuplets , portats a la Barcelona actual amb un estil directe i honest. El 2023 publiquen el seu primer LP, \"Alma Podrida\" , molt ben rebut per la crítica i destacat a Radio 3 (RNE), iniciant una gira pel circuit local i estatal i omplint sales de petit format. El 2025 presenten el seu segon treball, \"Apuntes para una luna de miel\" , un EP editat en vinil de 10'' i presentat a Mèxic.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/buenosvaledores.optimized.5aabc216.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Música"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 8,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 23
+  },
+  {
+   "id": "99400791202",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Espectacle musical \"Bóssalo\"",
+   "inicio": "2027-01-02",
+   "fin": "2027-01-02",
+   "dias": 1,
+   "lugar": "Plaça Reial",
+   "direccion": "Plaça Reial 1",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.380019177059026",
+   "lon": "2.1748753895046096",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dissabte de 12.00 h a 13.00 h Entrada Gratuïta",
+   "descripcion": "Bóssalo és un trio professional de música bossanova de format acústic. La seva música és càlida i agradable, ideal per realitzar concerts íntims i propers. Aquesta proposta musical aposta per apropar la cultura catalana i la brasilera oferint un repertori basat en temes propis de bossanova i samba en català. També inclouen temes clàssics del gènere com Garota de Ipanema, Flor de Lis o Mas Que Nada, versionant figures com João Gilberto, Antonio Jobim o Elis Regina.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/1.10_CV_BOSSALO.optimized.e9457a14.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Nadal",
+    "Música"
+   ],
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "grupo": "Música",
+   "puntos": 7,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 24
+  },
+  {
+   "id": "99400793587",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"Gustav Lundgren Trio feat Jorge Rossy\"",
+   "inicio": "2027-01-03",
+   "fin": "2027-01-03",
+   "dias": 1,
+   "lugar": "Jamboree",
+   "direccion": "Plaça Reial 17",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.37973531200141",
+   "lon": "2.1752857129194934",
+   "precios": [
+    "Entrada general: 16 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Diumenge a les 19.00 h i a les 21.00 h Entrada general: 16 € (+ despeses de gestió)",
+   "descripcion": "Jorge Rossy bateria · Camil Arcarazo baix · Gustav Lundgren guitarra Aquest trio compta amb noms molt destacats del jazz actual, representant tres generacions diferents: el bateria català Jorge Rossy (Brad Mehldau Trio), el baixista català Camil Arcarazo (Bill McHenry, Gregory Hutchinson, etc.) i el guitarrista suec Gustav Lundgren (Chris Cheek &amp; Doug Weiss). La música és una barreja d'estàndards i composicions de Gustav Lundgren .",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/gustav.optimized.f1c5c04d.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Concerts",
+    "Pop, jazz, rock, tecno",
+    "Jazz, blues",
+    "Música",
+    "Jazz i blues"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 8,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 25
+  },
+  {
+   "id": "99400793589",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Concert \"La Big Barra Band\"",
+   "inicio": "2027-01-03",
+   "fin": "2027-01-03",
+   "dias": 1,
+   "lugar": "Jamboree 3",
+   "direccion": "Plaça Reial 18",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Barri Gòtic",
+   "lat": "41.379790742572375",
+   "lon": "2.1751625816640954",
+   "precios": [
+    "Entrada general: 18 € (+ despeses de gestió)"
+   ],
+   "horario": "Dies Hores Preus Diumenge a les 19.00 h i a les 20.30 h Entrada general: 18 € (+ despeses de gestió)",
+   "descripcion": "Direcció: Mario Roldán · Saxos: Toni Pola, Pau Figuera, Cristina Salmerón, Jose Luis Villanueva, Germán Vilallonga · Trombons: Francesc Rodriguez, Jordi Figuera, Josep Camprubí, Nuria Domenech · Trompetes: Antonio Rodriguez, Xavi Puig, Jordi Pons, Josep Maria Puig · Piano: Jordi Valls · Bateria: Jordi Roca · Baix: Jordi Portet · Guitarra: David Marcos · Veu: Hoochie Coochie Sonia La Big Barra Band és una agrupació que reviu l'esperit de les grans bandes de jazz dels anys '40 i '50. Aquest cop amb un repertori que inclou clàssics ben coneguts del Nadal com \" Jingle Bell Rock \", \" Santa Claus is coming to town \" i \" All I want for Christmas is you \" entre d'altres, combinats amb temes de swing molt coneguts i per tots els públics. La força del directe dels i les 17 músics, ofereixen un espectacle vibrant i ple d'energia. Fundada el 2018 a Sant Quirze del Vallès, aquesta big band ha portat la seva música a diversos escenaris, oferint una experiència única als amants del jazz, swing, latin i funk.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/bigbarra.optimized.bc8c8291.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Música",
+    "Concerts",
+    "Nadal"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://jamboreejazz.com/"
+   },
+   "grupo": "Música",
+   "puntos": 8,
+   "motivos": [
+    "categoría de agenda +2",
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 26
+  },
+  {
+   "id": "99400789822",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'L’Escola d’Arquitectura de Barcelona en la definició de la vida quotidiana a la ciutat (1875 -1925)'",
+   "inicio": "2026-09-18",
+   "fin": "2027-01-11",
+   "dias": 116,
+   "lugar": "Museu Marítim de Barcelona",
+   "direccion": "Avinguda de les Drassanes 1",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37598140054483",
+   "lon": "2.176059209800324",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Cada dia Horaris especials 24 i 31 de desembre Tancat : 25 i 26 de desembre, i l’ 1 i el 6 de gener de 10.00 h a 20.00 h Entrada Gratuïta 24 desembre i 31 desembre de 10.00 h a 15.00 h",
+   "descripcion": "Aquesta proposta expositiva i audiovisual aprofundeix en la configuració i transformació de la vida quotidiana a Barcelona des de la industrialització de finals del segle XIX fins a l'actualitat. El relat es construeix a partir d'una col·lecció seleccionada d'obres i escrits del professorat de l'ETSAB, elaborant una mirada crítica sobre la materialització de l'habitar a través de l'arquitectura, l'urbanisme i el paisatge. Per la singularitat de l'escenari on s'exposa la recerca, la posada en escena destaca les obres i els textos relacionats amb el mar. Aquesta exposició forma part de les activitats de Barcelona Capital Internacional de l'Arquitectura 2026.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/662804-76082_uri.optimized.64d7692f.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Arquitectura",
+    "Història",
+    "Arquitectura i urbanisme",
+    "Història i arqueologia"
+   ],
+   "enlaces": {
+    "Web": "https://www.mmb.cat/exposicions/lescola-darquitectura-de-barcelona-en-la-definicio-de-la-vida-quotidiana-a-la-ciutat-1875-1925/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 27
+  },
+  {
+   "id": "99400789821",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'Cossos d’aigua. Cartografies d’un metabolisme líquid'",
+   "inicio": "2026-10-19",
+   "fin": "2027-01-17",
+   "dias": 91,
+   "lugar": "Museu Marítim de Barcelona",
+   "direccion": "Avinguda de les Drassanes 1",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37598140054483",
+   "lon": "2.176059209800324",
+   "precios": [
+    "Entrada Gratuïta",
+    "Entrada general: 10 € Reduïda: : 5 € - Majors de 65 anys - Estudiants (- 25 anys)amb carnet d' estudiant -Persones amb situació d'atur (amb acreditació) -Persones amb un grau de discapacitat igual o superior al 33% i un acompanyant - Carnet de Biblioteques de Barcelona - Socis de l'ONCE - Carnet Jove - Personal al servei dels ens constitutius del Consorci de les Drassanes Reduïda: 8 € - Grups de + 10 persones - Families nombroses o monoparental amb acreditació Gratuïta: - Diumenges a partir de les 15 h - Membres Amics Museu Marítim - Membres de l'ICOM - Membres de l'ICCM - Membres Associació Museòlegs Catalunya - Menors 17 anys - 12 de febrer (Santa Eulàlia) - 18 de maig (Dia Internacional dels Museus) - 24 de setembre (La Mercè) Entrada conjunta Museu Marítim + Les Golondrinas - General: 18€ - Reduïda: de 13 a 5 €"
+   ],
+   "horario": "Dies Hores Preus Observacions Cada dia Horaris especials 24 i 31 de desembre Tancat : 25 i 26 de desembre, i l’ 1 i el 6 de gener de 10.00 h a 20.00 h Entrada general: 10 € Reduïda: : 5 € - Majors de 65 anys - Estudiants (- 25 anys)amb carnet d' estudiant -Persones amb situació d'atur (amb acreditació) -Persones amb un grau de discapacitat igual o superior al 33% i un acompanyant - Carnet de Bibli",
+   "descripcion": "L'exposició Cossos d'aigua. Cartografies d'un metabolisme líquid és resultat d'un projecte conjunt entre l'MMB i el Panoràmic.Festival de Cinema, Fotografia i més per la 10ª edició del festival Panoràmic. El Panoràmic File forma part d'un programa expositiu aixoplugat pel Panoràmic.Festival de Cinema, Fotografia i més, que posa en valor el fons fotogràfic de l'MMB, gràcies a l'artista contemporania Marina Planas. En aquest projecte, la Marina reflexiona sobre l'impacte del transport i del consum global en els oceans, així com en la resta del planeta i en tots els seus habitants. A partir d'imatges de l'Arxiu del Consorci de les Drassanes Reials i Museu Marítim de Barcelona, l'artista construeix constel·lacions visuals que recorren la història del transport marítim des de finals del segle xix fins a l'actualitat i mostren la transformació de les costes i dels oceans, convertits progressivament en espais turístics i de consum. Planas posa el focus en l'acidificació dels oceans, provocada en gran part pels sistemes econòmics globalitzats actuals. Aquest procés ha alterat els ecosistemes marins i ha posat en risc nombroses espècies, però també afecta directament els nostres propis coss",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/663082-76082_uri.optimized.b6b06b0c.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Història i arqueologia",
+    "Història"
+   ],
+   "enlaces": {
+    "Web": "https://www.mmb.cat/exposicions/cossos-daigua/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 28
+  },
+  {
+   "id": "99400772128",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició \"Heat Shimmer, Hips Quiver, Open Smother, Lipped Lover\"",
+   "inicio": "2026-10-22",
+   "fin": "2027-01-17",
+   "dias": 88,
+   "lugar": "La Capella",
+   "direccion": "C Hospital 56",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.38108882045489",
+   "lon": "2.169811612088293",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus De dimarts a dissabte de 12.00 h a 20.00 h Entrada Gratuïta Diumenges i festius. Tancat 25 i 26 de desembre d'11.00 h a 14.00 h",
+   "descripcion": "Heat Shimmer, Hips Quiver, Open Smother, Lipped Lover proposa una aproximació comissarial basada en el diàleg entre el treball performatiu i instal·latiu de Noela Covelo Velasco i Estanis Comella , en conversa amb la pràctica textual de Quim Pujol i la producció escenogràfica d' Alejandro Andújar . El procés expositiu pren forma a partir d'una recerca compartida en què l'escenografia, el text i la performance operen com a catalitzadors. L'espai no s'entén com a contenidor, sinó com a estructura dramatúrgica capaç d'activar el cos, la veu i el gest, i obrir estrats de treball, recerca i formalització. La col·laboració permet desplegar substrats que posen en relació metodologia i obra, procés i resultat, amb un èmfasi en les condicions de producció i pensament que sostenen cadascun dels projectes respectius. Margot E. Cuevas (Barcelona, 1995) és comissària independent i historiadora de l'art. La seva pràctica comissarial combina recerca i producció, amb una atenció especial als contextos independents i als processos de nova creació, sovint a través d'exposicions individuals i de l'acompanyament. És fundadora de Raccoon Projects (l'Hospitalet, 2021), un espai de recerca comissarial co",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Heat_Shimmer.optimized.b2ba118d.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Instal.lacions",
+    "Performances",
+    "Instal·lacions"
+   ],
+   "enlaces": {
+    "Web": "https://www.lacapella.barcelona/ca/programacio/exposicions/heat-shimmer-hips-quiver-open-smother-lipped-lover"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 29
+  },
+  {
+   "id": "99400789511",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'Un elefant al jardí', de Sylvie Bussières",
+   "inicio": "2026-10-22",
+   "fin": "2027-01-10",
+   "dias": 81,
+   "lugar": "Sala d'Exposicions",
+   "direccion": "Plaça de Pons i Clerch 2",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.38690413684719",
+   "lon": "2.1818238508442707",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Període Dies Hores Preus Del 22 octubre a l'1 novembre De dilluns a dissabte de 10.00 h a 19.00 h Entrada Gratuïta Diumenge i festius de 10.00 h a 14.00 h Del 2 al 18 de novembre De dilluns a divendres de 10.00 h a 19.00 h Del 19 novembre al 10 gener De dilluns a dissabte Diumenge i festius de 10.00 h a 14.00 h",
+   "descripcion": "Un elefant al jardí pren com a punt de partida una imatge del fons de Leopoldo Plasencia , conservat a l'Arxiu Fotogràfic de Barcelona, en què un elefant allarga la trompa per arribar als cacauets que li ofereix una dona. Aquesta escena insòlita, carregada d'un absurd poètic, inspira Sylvie Bussières a desenvolupar un projecte al voltant dels elements florals, que reivindica la contemplació de la natura, els moments de quietud i el moviment latent. Bussières treballa amb el corpus fotogràfic que Plasencia va realitzar per als parcs i jardins municipals de Barcelona entre 1950 i 1970, una documentació rigorosa de la riquesa vegetal d'aquests espais. Sobre les seves fotografies analògiques en blanc i negre, l'artista intervé en els contorns dels elements florals, els dota de profunditat i els allibera dels seus límits formals, transformant les imatges fixes en formes dinàmiques. Les noves obres connecten així passat i present i evoquen la vulnerabilitat, el canvi i la imprevisibilitat de la natura. L'exposició forma part de la secció Panoràmic Arxius del Festival Panoràmic , dedicada a la revisió i relectura dels arxius fotogràfics com a espais de memòria, interpretació i creació con",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/WhatsApp_Image_2026-10-22_at_09.16.29.optimized.650bfbaa.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Fotografia"
+   ],
+   "enlaces": {
+    "Web": "https://ajuntament.barcelona.cat/arxiumunicipal/arxiufotografic/ca/exposicions/un-elefant-al-jardi-sylvie-bussieres"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 30
+  },
+  {
+   "id": "99400788834",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició \"Boom Crash Candy Crush\"",
+   "inicio": "2026-10-28",
+   "fin": "2027-01-31",
+   "dias": 96,
+   "lugar": "Centre d'Arts Santa Mònica",
+   "direccion": "Carrer la Rambla 7",
+   "distrito": "Ciutat Vella",
+   "barrio": "el Raval",
+   "lat": "41.37725882473504",
+   "lon": "2.175614994736913",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus De dimarts a diumenge i festius. TANCAT: 25 i 26 de desembre, 1 i 6 de gener d'11.00 h a 20.30 h Entrada Gratuïta Dies 24 i 31 de desembre d'11.00 h a 17.00 h",
+   "descripcion": "El bucle de compulsió és una estratègia comunament utilitzada en el disseny de videojocs per instaurar patrons de comportament addictius en els usuaris. Aquests bucles estan dissenyats per produir un conjunt de recompenses neuroquímiques, com l'alliberament de dopamina , l'hormona de la felicitat. Llançada l'any 2012, Candy Crush és una de les apps de jocs més popular de la història. Amb més de 3.600 milions de descàrregues i uns retorns econòmics estratosfèrics, Candy Crush no només s'ha convertit en una part fonamental dels paisatges de transició contemporanis, des de vagons de metro a sales d'espera, sinó que és un agent actiu de la seva formació: la disciplina del cos a través de patrons repetitius del moviment dels dits, la inclinació de la columna o l'orientació forçada de la mirada, combinada amb microdosis de dopamina, crea coreografies inadvertidament col·lectives que omplen tota mena d'espais urbans on la pausa hauria de ser imperativa. Lluny de ser un paisatge anecdòtic, aquest esforç col·lectiu s'ha convertit en un camp d'assimilació de lògiques neoliberals i militars increïblement efectiu, el qual xoca frontalment amb l'estètica de cascades infinites de caramels brilla",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/boom_crash.optimized.ec73a924.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions"
+   ],
+   "enlaces": {
+    "Web": "https://www.santamonica.cat/ca/exposicions-i-activitats/exposicions/2026/boom-crash-candy-crush"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 31
+  },
+  {
+   "id": "99400789442",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'Kintos', de Fermín Sales",
+   "inicio": "2026-10-28",
+   "fin": "2027-01-10",
+   "dias": 75,
+   "lugar": "Centre de les Arts Lliures",
+   "direccion": "Carrer de Flassaders 40",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.385220679624325",
+   "lon": "2.1823673277242173",
+   "precios": [
+    "Entrada Gratuïta Cal reserva prèvia"
+   ],
+   "horario": "Dies Hores Preus Dimarts de 16.00 h a 20.00 h Entrada Gratuïta Cal reserva prèvia De dimecres a dissabte d'11.00 h a 21.30 h Diumenge d'11.00 h a 18.00 h",
+   "descripcion": "Cada any, molts pobles de Catalunya, País Valencià i més enllà, celebren la festa dels quintos: un ritual que marca el pas de la joventut a l'adultesa. Kintos pren com a punt de partida aquest costum per aproximar-se a les formes de poder, pertinença, violència i representació que travessen les comunitats rurals. La instal·lació desplega un conjunt d'imatges en moviment, sons, textos i accions que intervenen els codis de la festa, desplaçant-los del seu context habitual i obrint-los a noves lectures. Allò que es repeteix any rere any apareix fragmentat, alterat i reconfigurat, fent visibles les tensions que habiten qualsevol ritual col·lectiu: entre cohesió i exclusió, celebració i norma, memòria i canvi. Lluny d'una aproximació nostàlgica, Kintos proposa una experiència que convida a reconsiderar la tradició com un espai viu, travessat per conflictes, contradiccions i possibilitats de transformació. AVÍS DE CONTINGUT: L'exposició inclou referències a violències tant explícites com simbòliques. Algunes peces contenen imatges de nuesa i de violència cap als animals. Aquestes imatges provenen de material d'arxiu i cap animal ha patit a propòsit del projecte.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/ef302700-d0fa-5892-2eca-bb63e6a3df88.optimized.2ee964fb.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Instal.lacions",
+    "Instal·lacions"
+   ],
+   "enlaces": {
+    "Web": "https://fundaciojoanbrossa.cat/arxiu-exposicions/kintos/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 32
+  },
+  {
+   "id": "99400789931",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició 'La Guerra Continua. Helnwein i Goya'",
+   "inicio": "2026-11-06",
+   "fin": "2027-02-07",
+   "dias": 94,
+   "lugar": "Museu Europeu d'Art Modern",
+   "direccion": "Carrer de la Barra de Ferro 5",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.38494355675254",
+   "lon": "2.18032338969291",
+   "precios": [
+    "Entrada general : 13 € Entrada Reduïda : 10 € Estudiants Persones amb discapacitat Majors de 65 anys Descomptes: Carnet biblioteques ICOM Barcelona Card Carnet Jove Bus turístic Targeta Fnac Subscriptors de La Vanguardia Carnet TR3SC Socis RACC Entrada Gratuïta Nens fins als 10 anys"
+   ],
+   "horario": "Dies Hores Preus Dimarts, dimecres, dijous i diumenge d'11:00 h a 19:00 h Entrada general : 13 € Entrada Reduïda : 10 € Estudiants Persones amb discapacitat Majors de 65 anys Descomptes: Carnet biblioteques ICOM Barcelona Card Carnet Jove Bus turístic Targeta Fnac Subscriptors de La Vanguardia Carnet TR3SC Socis RACC Entrada Gratuïta Nens fins als 10 anys Divendres i dissabte d'11.00 h a 20.00 h",
+   "descripcion": "El MEAM presenta La Guerra Continua , un diàleg inèdit entre dos mestres separats per dos segles: Francisco de Goya i Gottfried Helnwein. Davant dels uns vuitanta aiguaforts de ' Els desastres de la guerra' , realitzats entre 1810 i 1816, Helnwein respon amb la seva sèrie homònima, iniciada el 2007, un cicle de pintures i tècniques mixtes sobre la violència, l'explotació i la destrucció de la infància. Entre la cruesa de Goya i la teatralitat de Helnwein, l'exposició interroga la nostra mirada en l'era digital, saturada d'imatges que no deixen fora cap perversió. Quan és legítim representar l'horror? Què passa quan la violència es converteix en pur espectacle? Goya ho va arriscar tot en temps de la Inquisició. Per a Helnwein és una necessitat interior. Helnwein incorpora elements del còmic, nenes manga i personatges com l'Ànec Donald o el Mickey Mouse en escenes hiperrealistes que ens atrapen «amb els ulls oberts». Una cita imprescindible amb l'art que incomoda, commou i ens recorda que existeixen aliats en esperit.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/Captura_de_pantalla_2026-11-03_121042.optimized.59ea3e29.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Pintura",
+    "Dibuix i pintura"
+   ],
+   "enlaces": {
+    "Web": "https://www.meam.es/ca/exhibitions/164/la-guerra-continua-helnwein-i-goya.html"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 5,
+   "motivos": [
+    "Ciutat Vella +3",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 33
+  },
+  {
+   "id": "99400788483",
+   "fuente": "agenda-diaria-ampliada",
+   "nombre": "Exposició performativa \"ELPIS (o un pessebre d’avui)\", de Irene Vicente Salas",
+   "inicio": "2026-12-30",
+   "fin": "2027-01-03",
+   "dias": 5,
+   "lugar": "Centre de les Arts Lliures",
+   "direccion": "Carrer de Flassaders 40",
+   "distrito": "Ciutat Vella",
+   "barrio": "Sant Pere, Santa Caterina i la Ribera",
+   "lat": "41.385220679624325",
+   "lon": "2.1823673277242173",
+   "precios": [
+    "Entrada general: 18 € Entrada anticipada: 15 €"
+   ],
+   "horario": "Dies Hores Preus Observacions Dimecres, dijous i dissabte a les 19.30 h Entrada general: 18 € Entrada anticipada: 15 € Durada: 2 hores Diumenge a les 12.00 h",
+   "descripcion": "Un pessebre vivent és un seguit d'escenes d'espera latent: l'espera d'un naixement, l'espera per a fer una ofrena, l'espera de l'arribada, l'espera de l'adoració, l'espera de la benedicció, l'espera d'un messies… un poble sencer esperant el gran esdeveniment. Esperar de la paraula esperançar. Quina espera accionem avui? Com és una espera esperançadora en uns nadals del barri del Born de Barcelona? Qui son els personatges que avui representen aquest pessebre? On ens col·locaríem nosaltres? ELPIS (o un pessebre d'avui) contemporanitza aquest retaule d'escenes vives i actives i el col·loca a l'avui més nostre possible.",
+   "imagen": "https://estatics-nasia.dtibcn.cat/nasia-pro/media/elpis.optimized.4d49108c.jpg",
+   "imagen_licencia": null,
+   "imagen_autor": null,
+   "categorias": [
+    "Exposicions",
+    "Performances"
+   ],
+   "enlaces": {
+    "Web venda d'entrades": "https://fundaciojoanbrossa.cat/arxiu-arts-en-viu/subterrania-live-set/"
+   },
+   "grupo": "Exposiciones",
+   "puntos": 6,
+   "motivos": [
+    "Ciutat Vella +3",
+    "venta/reserva online +1",
+    "con imagen +1",
+    "fin de semana +1"
+   ],
+   "pases": [],
+   "n": 34
+  }
+ ]
+}
