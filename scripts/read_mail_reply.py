@@ -138,7 +138,32 @@ def leer_buzon(registro):
     return mensajes
 
 
+def prueba():
+    """Modo de prueba (MODO_PRUEBA=1): comprueba que llega el correo de docs/elegir/prueba.html.
+
+    Busca en las últimas 48 h los correos con la etiqueta [rtmy-agenda:prueba] y aplica las mismas reglas
+    (dominio permitido, parseo de números). Solo lee: no comenta ni publica nada. En el registro (público)
+    escribe solo el dominio del remitente, la hora y los números leídos.
+    """
+    from datetime import timedelta
+    ahora = datetime.now(timezone.utc)
+    registro = {"semana": "prueba", "msgid": "<sin-msgid>",
+                "enviado": (ahora - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "cierre": ahora.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    validos = list(range(1, 100))
+    mensajes = leer_buzon(registro)
+    vistos = [m for m in mensajes if "[rtmy-agenda:prueba]" in (m.get("asunto") or "")]
+    for m in vistos:
+        r = seleccion.parsear(primera_parte(m["cuerpo"]), set(validos))
+        print(json.dumps({"fecha": str(m["fecha"]), "dominio": m["dominio"],
+                          "dominio_permitido": m["dominio"] in PERMITIDOS, "lectura": r}, ensure_ascii=False))
+    res = elegir_respuesta(mensajes, registro, validos)
+    print("PRUEBA:", len(vistos), "correo(s) con la etiqueta;", json.dumps({**res, "fecha": str(res.get("fecha", ""))}, ensure_ascii=False))
+
+
 def main():
+    if os.environ.get("MODO_PRUEBA") == "1":
+        prueba(); return
     issues = json.loads(gh_api(f"repos/{REPO}/issues?labels=agenda-semanal&state=open&per_page=5"))
     issues = [i for i in issues if "pull_request" not in i]
     if not issues:

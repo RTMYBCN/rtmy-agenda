@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "15 7 * * 5"   # viernes 07:15 UTC (08:15 en Barcelona en invierno, 09:15 en verano), antes de la tarea de las 09:42
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: "1 = solo comprobar el correo de la página de prueba (no comenta ni publica)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -22,4 +27,5 @@ jobs:
         env:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           GH_TOKEN: ${{ github.token }}
+          MODO_PRUEBA: ${{ github.event.inputs.prueba }}
         run: python scripts/read_mail_reply.py
