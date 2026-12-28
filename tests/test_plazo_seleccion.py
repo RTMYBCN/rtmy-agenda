@@ -160,6 +160,66 @@ class LectorTests(unittest.TestCase):
         r = rmr.elegir_respuesta([msg(utc(2026, 12, 11, 11, 25), REG["msgid"], cuerpo)], REG, VALIDOS)
         self.assertEqual((r["estado"], r["numeros"]), ("valida", [3]))
 
+    def test_correo_desde_la_pagina_se_casa_por_la_etiqueta_del_asunto(self):
+        m = {"fecha": utc(2026, 12, 11, 11, 25), "dominio": "ricetomeetyou.fun", "refs": set(),
+             "asunto": "Selección agenda 14–20 dic [rtmy-agenda:2026-12-14]", "cuerpo": "3, 7, 12"}
+        r = rmr.elegir_respuesta([m], REG, VALIDOS)
+        self.assertEqual((r["estado"], r["numeros"]), ("valida", [3, 7, 12]))
+
+    def test_etiqueta_de_otra_semana_no_cuenta(self):
+        m = {"fecha": utc(2026, 12, 11, 11, 25), "dominio": "ricetomeetyou.fun", "refs": set(),
+             "asunto": "Selección agenda [rtmy-agenda:2026-12-21]", "cuerpo": "3, 7"}
+        self.assertEqual(rmr.elegir_respuesta([m], REG, VALIDOS)["estado"], "sin_respuesta")
+
+    def test_etiqueta_correcta_desde_otro_dominio_no_cuenta(self):
+        m = {"fecha": utc(2026, 12, 11, 11, 25), "dominio": "gmail.com", "refs": set(),
+             "asunto": "[rtmy-agenda:2026-12-14]", "cuerpo": "3, 7"}
+        self.assertEqual(rmr.elegir_respuesta([m], REG, VALIDOS)["estado"], "sin_respuesta")
+
+
+class PaginaSeleccionTests(unittest.TestCase):
+    def test_pagina_lista_todos_los_eventos_y_lleva_la_etiqueta(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(notify, "ROOT", Path(tmp)):
+            (Path(tmp) / "data" / "shortlists").mkdir(parents=True)
+            src = ROOT / "data" / "shortlists" / "2026-12-28.json"
+            (Path(tmp) / "data" / "shortlists" / "2026-12-28.json").write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+            out = notify.pagina_seleccion("2026-12-28")
+            texto = out.read_text(encoding="utf-8")
+        n = len(json.loads(src.read_text(encoding="utf-8"))["eventos"])
+        self.assertEqual(texto.count("type='checkbox'"), n)
+        self.assertIn("[rtmy-agenda:2026-12-28]", texto)
+        self.assertIn("mailto:info@ricetomeetyou.fun", texto)
+
+
+class ComentariosIssueTests(unittest.TestCase):
+    def _sel(self, comentarios):
+        import selection_from_issue as sfi
+        issue = [{"number": 9, "title": "x", "html_url": "https://x", "body": "- [x] **2** · a\n<!-- rtmy-agenda:2026-12-28 -->"}]
+        llamadas = iter([json.dumps(issue), json.dumps(comentarios)])
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(sfi, "gh_api", lambda *a: next(llamadas)), \
+                mock.patch.object(sfi, "ROOT", Path(tmp)), mock.patch.object(sys, "argv", ["x"]), \
+                mock.patch("builtins.print"):
+            (Path(tmp) / "data" / "shortlists").mkdir(parents=True)
+            (Path(tmp) / "data" / "shortlists" / "2026-12-28.json").write_text(
+                (ROOT / "data" / "shortlists" / "2026-12-28.json").read_text(encoding="utf-8"), encoding="utf-8")
+            sfi.main()
+            return json.loads((Path(tmp) / "data" / "selections" / "2026-12-28.json").read_text(encoding="utf-8"))
+
+    def test_comentario_de_un_desconocido_no_cuenta(self):
+        r = self._sel([{"body": "5, 6", "user": {"type": "User", "login": "otro"}, "author_association": "NONE"}])
+        self.assertEqual((r["origen"], r["seleccionados"]), ("casillas", [2]))
+
+    def test_comentario_del_propietario_manda(self):
+        r = self._sel([{"body": "5, 6", "user": {"type": "User", "login": "RTMYBCN"}, "author_association": "OWNER"}])
+        self.assertEqual((r["origen"], r["seleccionados"]), ("comentario", [5, 6]))
+
+    def test_seleccion_por_email_del_bot_manda(self):
+        r = self._sel([{"body": "Selección recibida por email: 7, 8", "user": {"type": "Bot", "login": "github-actions[bot]"},
+                        "author_association": "NONE"}])
+        self.assertEqual((r["origen"], r["seleccionados"]), ("comentario", [7, 8]))
+
 
 def cuerpo_html(m):
     """Texto HTML decodificado del correo (el original va en quoted-printable)."""
@@ -209,6 +269,7 @@ class EnvioTests(unittest.TestCase):
         self.assertEqual(reg["cierre"], "2026-12-11T08:00:00Z")
         self.assertEqual(FakeSMTP.enviados[0]["Message-ID"], reg["msgid"])
         self.assertIn("Tienes hasta vie 11 dic a las 09:00", cuerpo_html(FakeSMTP.enviados[0]))
+        self.assertIn(notify.url_pagina_seleccion("2026-12-14"), cuerpo_html(FakeSMTP.enviados[0]))
 
     def test_retraso_22h34_el_correo_anuncia_sabado(self):
         reg = notify.mail_shortlist("2026-12-14", "https://x", [], ahora=utc(2026, 12, 10, 21, 34, 20))

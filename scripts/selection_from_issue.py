@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "RTMYBCN/rtmy-agenda"
+AUTORIZADOS = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 
 def gh_api(path, *args):
@@ -37,14 +38,16 @@ def main():
 
     marcados = sorted({int(n) for n in re.findall(r"^- \[[xX]\] \*\*(\d+)\*\*", issue["body"], re.M)})
     origen = "casillas"
-    # Alternativa: un comentario de Leo con los números ("1, 4, 7" o "1 4 7"). Manda el último que haya.
+    # Alternativa: un comentario de Leo (propietario o colaborador) con los números ("1, 4, 7" o "1 4 7"). Manda el último que haya.
     comentarios = json.loads(gh_api(f"repos/{REPO}/issues/{issue['number']}/comments?per_page=100"))
     for c in reversed(comentarios):
         texto = (c.get("body") or "").strip()
         if c.get("user", {}).get("type") == "Bot":
-            if not texto.startswith("Selección recibida por email:"):
+            if c.get("user", {}).get("login") != "github-actions[bot]" or not texto.startswith("Selección recibida por email:"):
                 continue
             texto = texto.split(":", 1)[1].strip()
+        elif c.get("author_association") not in AUTORIZADOS:
+            continue                      # el repositorio es público: un comentario de cualquiera no cuenta
         if re.fullmatch(r"[\d\s,;.y\-]+", texto) and re.search(r"\d", texto):
             marcados = sorted({int(n) for n in re.findall(r"\d+", texto)})
             origen = "comentario"

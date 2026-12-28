@@ -38,11 +38,14 @@ jobs:
           python scripts/shortlist.py
           echo "WEEK=$(cat /tmp/week.txt)" >> "$GITHUB_ENV"
 
+      - name: Página de selección para el móvil
+        run: python scripts/notify.py pagina-seleccion "$WEEK"
+
       - name: Guardar datos
         run: |
           git config user.name "rtmy-agenda-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/
+          git add data/ docs/elegir/
           git diff --cached --quiet || git commit -m "datos: preselección semana $WEEK"
           git pull --rebase -q origin main
           git push
@@ -56,6 +59,15 @@ jobs:
           URL=$(gh issue create --title "Agenda · semana del $WEEK" --body-file /tmp/issue.md --label agenda-semanal)
           echo "ISSUE_URL=$URL" >> "$GITHUB_ENV"
           echo "$URL"
+
+      - name: Esperar a que la página de selección esté publicada
+        run: |
+          URL="https://rtmybcn.github.io/rtmy-agenda/elegir/$WEEK.html"
+          for i in $(seq 1 30); do
+            if curl -fsS -o /dev/null "$URL"; then echo "Publicada: $URL"; exit 0; fi
+            sleep 20
+          done
+          echo "::warning::La página $URL aún no responde; el correo sale igualmente (también se puede responder con números)."
 
       - name: Email con el enlace
         env:

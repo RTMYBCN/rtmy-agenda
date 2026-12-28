@@ -24,9 +24,19 @@ Repositorio: RTMYBCN/rtmy-agenda · Web: /esp/agenda-barcelona y /eng/whats-on-b
 ## Pasos
 1. Prepara el repositorio (clonado en el directorio de trabajo) y comprueba `gh auth status`.
 2. Antes de decidir nada, comprueba el plazo: `plazo.estado(ahora, cierre, hay_seleccion_valida, ya_publicada)` (cierre = registro `rtmy-agenda-envio` del issue, calculado desde el envío real). Si devuelve `esperar`, **no comentes ni publiques**: reprograma la ejecución para el cierre. Si devuelve `publicada`, termina. Solo con `publicar` o `sin_seleccion` (tras el cierre) continúa.
+   **Antes de leer la selección, pasa el buzón al issue** (GitHub retrasa horas las tareas programadas, así que
+   no esperes a la del viernes): lanza el lector y espera a que termine.
+   `gh api -X POST repos/RTMYBCN/rtmy-agenda/actions/workflows/mail-reply.yml/dispatches -f ref=main`
+   Después consulta `gh api "repos/RTMYBCN/rtmy-agenda/actions/workflows/mail-reply.yml/runs?per_page=1"` cada
+   30–60 s hasta que la ejecución creada tras tu llamada tenga `status: completed`. Si su `conclusion` no es
+   `success` o no termina en 15 minutos, no concluyas «sin selección»: es un fallo (ver «Si algo falla»).
+   Leo elige desde la página `https://rtmybcn.github.io/rtmy-agenda/elegir/<lunes>.html` (o respondiendo al correo);
+   las dos vías llegan al issue como comentario «Selección recibida por email: …».
    `python3 scripts/selection_from_issue.py` → lee las casillas marcadas en el issue abierto con etiqueta
    `agenda-semanal`. **Si hay varias selecciones (casillas, comentarios con números, "Selección recibida por email:"),
    manda la más reciente, sin combinarlas**: es la que el script devuelve. No hagas intersecciones ni uniones. Guarda `data/selections/<lunes>.json` y muestra los datos de cada evento elegido.
+   Solo cuentan los comentarios del propietario o colaboradores del repositorio y los del bot con «Selección recibida
+   por email:»; el script ignora los demás (el repositorio es público).
    - Si no hay ninguna casilla marcada: comenta en el issue "No se ha marcado ningún evento; esta semana no se
      publica nada nuevo." (con `gh api .../issues/<n>/comments`) y termina (no cierres el issue).
 3. Para cada evento elegido: busca en la web (varias búsquedas si hace falta) y confirma fecha, hora, lugar, precio y

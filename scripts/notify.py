@@ -2,6 +2,7 @@
 
 Uso:
   python scripts/notify.py issue-body <lunes>        → escribe el cuerpo del issue en /tmp/issue.md
+  python scripts/notify.py pagina-seleccion <lunes>  → escribe docs/elegir/<lunes>.html (página para elegir desde el móvil)
   python scripts/notify.py mail-shortlist <lunes> <url_issue>
   python scripts/notify.py mail-published
 
@@ -102,6 +103,110 @@ def issue_body(week):
     print("/tmp/issue.md")
 
 
+PAGES = "https://rtmybcn.github.io/rtmy-agenda"
+SELECCION_TAG = "[rtmy-agenda:{}]"   # va en el asunto del correo que sale de la página de selección
+
+
+def url_pagina_seleccion(week):
+    return f"{PAGES}/elegir/{week}.html"
+
+
+def pagina_seleccion(week):
+    """Página estática (GitHub Pages) para elegir eventos desde el móvil, sin iniciar sesión en GitHub.
+
+    No envía nada por sí misma: el botón abre el correo del teléfono con un mensaje ya escrito a
+    info@ricetomeetyou.fun (asunto con la etiqueta de la semana, cuerpo solo con los números).
+    Ese correo lo recoge read_mail_reply.py con las mismas reglas que una respuesta normal.
+    """
+    d = shortlist(week)
+    ws = date.fromisoformat(week); we = ws + timedelta(days=6)
+    titulo = f"Agenda RTMY · {ws.day} {MESES[ws.month-1]} – {we.day} {MESES[we.month-1]}"
+    asunto = f"Selección agenda {ws.day} {MESES[ws.month-1]} – {we.day} {MESES[we.month-1]} {SELECCION_TAG.format(week)}"
+    bloques, grupo = [], None
+    for e in d["eventos"]:
+        g = "Exposiciones" if e["grupo"] == "Exposiciones" else "Eventos de la semana"
+        if g != grupo:
+            if grupo is not None:
+                bloques.append("</div>")
+            bloques.append(f"<h2>{g}</h2><div class='lista'>")
+            grupo = g
+        url = enlace(e)
+        lugar = " · ".join(x for x in (e.get("lugar"), e.get("distrito")) if x)
+        extra = f" (+{len(e['pases'])} pases más)" if e.get("pases") else ""
+        precio = "; ".join(e["precios"])[:70] or "—"
+        web = (f" <a href='{html.escape(url, quote=True)}' target='_blank' rel='noopener'>web</a>") if url else ""
+        bloques.append(
+            f"<label class='ev'><input type='checkbox' value='{e['n']}'>"
+            f"<span class='num'>{e['n']}</span><span class='txt'><b>{html.escape(e['nombre'] or '')}</b>"
+            f"<small>{html.escape(rango(e))} · {html.escape(lugar)}{html.escape(extra)}</small>"
+            f"<small>{html.escape(precio)} · <i>{html.escape(e['grupo'] or '')}</i>{web}</small></span></label>")
+    if grupo is not None:
+        bloques.append("</div>")
+    pagina = f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>{html.escape(titulo)}</title>
+<style>
+:root{{--g:#741C1C;--c:#FBF7EE;--a:#EFE4CC;--t:#241512;--m:#7A6A63}}
+*{{box-sizing:border-box}} body{{margin:0;font-family:-apple-system,Helvetica,Arial,sans-serif;color:var(--t);background:var(--c)}}
+main{{max-width:720px;margin:0 auto;padding:20px 16px 140px}}
+h1{{color:var(--g);font-size:22px;margin:0 0 6px}} h2{{font-size:17px;margin:24px 0 8px}}
+p{{margin:0 0 12px;line-height:1.45}} .m{{color:var(--m);font-size:14px}}
+.lista{{display:flex;flex-direction:column;gap:8px}}
+.ev{{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid var(--a);border-radius:12px;padding:12px;cursor:pointer;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}}
+.ev:has(input:checked){{border-color:var(--g);background:#F6E2E0}}
+.ev input{{width:26px;height:26px;margin:2px 0 0;flex:none;accent-color:var(--g)}}
+.num{{font-weight:700;color:var(--g);min-width:22px}} .txt{{display:flex;flex-direction:column;gap:3px}}
+.txt small{{color:var(--m);font-size:13px}} a{{color:var(--g)}}
+.barra{{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--a);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}}
+.barra div{{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:8px}}
+.btn{{display:block;text-align:center;background:var(--g);color:#fff;border:0;border-radius:999px;padding:14px;font-size:16px;font-weight:700;text-decoration:none}}
+.btn[aria-disabled=true]{{opacity:.4;pointer-events:none}} #sel{{font-size:14px}}
+.sec{{background:none;border:0;color:var(--g);font-size:14px;text-decoration:underline;padding:0}}
+</style></head><body><main>
+<h1>{html.escape(titulo)}</h1>
+<p>Toca los eventos que quieres publicar y pulsa <b>Enviar selección</b>. Se abrirá tu correo con un mensaje ya escrito a info@ricetomeetyou.fun: solo tienes que enviarlo desde tu cuenta @ricetomeetyou.fun.</p>
+<p class="m">Cuenta lo último que envíes antes del plazo que indica el correo de la agenda. Si el correo no se abre, copia los números y responde con ellos al correo de la agenda.</p>
+{''.join(bloques)}
+</main>
+<div class="barra"><div>
+<span id="sel">Ningún evento elegido</span>
+<a id="enviar" class="btn" aria-disabled="true" href="#">Enviar selección</a>
+<button id="copiar" class="sec" type="button">Copiar los números</button>
+</div></div>
+<script>
+(function(){{
+  var asunto = {json.dumps(asunto, ensure_ascii=False)};
+  var cajas = Array.prototype.slice.call(document.querySelectorAll('.ev input'));
+  var sel = document.getElementById('sel'), enviar = document.getElementById('enviar');
+  function numeros(){{ return cajas.filter(function(c){{return c.checked;}}).map(function(c){{return c.value;}}); }}
+  function pintar(){{
+    var n = numeros();
+    sel.textContent = n.length ? ('Elegidos (' + n.length + '): ' + n.join(', ')) : 'Ningún evento elegido';
+    enviar.setAttribute('aria-disabled', n.length ? 'false' : 'true');
+    enviar.href = n.length ? ('mailto:info@ricetomeetyou.fun?subject=' + encodeURIComponent(asunto) +
+      '&body=' + encodeURIComponent(n.join(', '))) : '#';
+  }}
+  cajas.forEach(function(c){{ c.addEventListener('change', pintar); }});
+  document.getElementById('copiar').addEventListener('click', function(){{
+    var t = numeros().join(', ');
+    if (!t) return;
+    if (navigator.clipboard) {{ navigator.clipboard.writeText(t).then(function(){{ sel.textContent = 'Copiado: ' + t; }}); }}
+    else {{ window.prompt('Copia los números:', t); }}
+  }});
+  pintar();
+}})();
+</script>
+</body></html>
+"""
+    out = ROOT / "docs" / "elegir" / f"{week}.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(pagina, encoding="utf-8")
+    print(out)
+    return out
+
+
 ENVIO_MARK = "<!-- rtmy-agenda-envio: {} -->"
 
 
@@ -127,6 +232,7 @@ def mail_shortlist(week, url, comentarios_issue=(), ahora=None):
     limite = plazo.cierre(envio)
     limite_txt = f"{f(limite.date().isoformat())} a las {limite:%H:%M} (hora de Barcelona)"
     d = shortlist(week)
+    pagina = url_pagina_seleccion(week)
     ws = date.fromisoformat(week); we = ws + timedelta(days=6)
     filas = "".join(
         f"<li><b>{e['n']}</b> · {html.escape(e['nombre'] or '')} <span style='color:#7A6A63'>— {html.escape(rango(e))} · "
@@ -135,11 +241,13 @@ def mail_shortlist(week, url, comentarios_issue=(), ahora=None):
     body = f"""<div style="font-family:Helvetica,Arial,sans-serif;color:#241512;max-width:640px">
 <h2 style="color:#741C1C;margin:0 0 8px">Agenda de Barcelona · {ws.day}–{we.day} {MESES[we.month-1]}</h2>
 <p>Hay <b>{len(d['eventos'])} propuestas</b> (de {d['stats']['total']} eventos de esa semana).</p>
-<p><a href="{url}" style="display:inline-block;background:#741C1C;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Elegir eventos en GitHub</a></p>
-<p><b>Desde el móvil, lo más fácil: responde a este email solo con los números</b> que quieres publicar, por ejemplo <b>1, 4, 7, 12</b>.</p>
-<p style="color:#7A6A63">También puedes marcarlos en GitHub. Tienes hasta {limite_txt}. Lo que marques se comprueba, se traduce y se publica solo.</p>
+<p><a href="{pagina}" style="display:inline-block;background:#741C1C;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold">Elegir eventos</a></p>
+<p>Se abre una página con la lista: toca los que quieras y pulsa <b>Enviar selección</b>. No hace falta iniciar sesión en ningún sitio.</p>
+<p>También puedes <b>responder a este email solo con los números</b>, por ejemplo <b>1, 4, 7, 12</b>.</p>
+<p style="color:#7A6A63">Tienes hasta {limite_txt}. Lo que elijas se comprueba, se traduce y se publica solo. (Si prefieres GitHub, la lista también está <a href="{url}" style="color:#741C1C">en el issue</a>; allí las casillas solo funcionan con la sesión de GitHub iniciada.)</p>
 <ol style="padding-left:18px;line-height:1.5">{filas}</ol></div>"""
-    txt = f"Elige los eventos de la semana del {ws.day} al {we.day} {MESES[we.month-1]}: {url}\n"
+    txt = (f"Elige los eventos de la semana del {ws.day} al {we.day} {MESES[we.month-1]}: {pagina}\n"
+           f"O responde a este correo solo con los números (por ejemplo 1, 4, 7, 12). Tienes hasta {limite_txt}.\n")
     msgid = send(subject, body, txt)
     if msgid is None:
         return None
@@ -162,6 +270,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "issue-body":
         issue_body(sys.argv[2])
+    elif cmd == "pagina-seleccion":
+        pagina_seleccion(sys.argv[2])
     elif cmd == "mail-shortlist":
         # Envía, y después deja en el issue el registro del envío (Message-ID, hora real y plazo).
         url = sys.argv[3]

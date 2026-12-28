@@ -4,7 +4,8 @@ Se ejecuta en GitHub Actions (el buzón no es accesible desde las sesiones de Cl
 - IMAP de Hostinger: imap.hostinger.com, SSL 993, usuario info@ricetomeetyou.fun, contraseña SMTP_PASSWORD.
 - Solo LEE: abre el buzón en modo lectura y no marca, mueve ni borra nada.
 - Casa la respuesta con el correo enviado de ESA semana por su Message-ID (In-Reply-To / References),
-  no por el asunto: así una lista de otra semana con los mismos números no cuenta.
+  o, si viene de la página de selección (docs/elegir/<lunes>.html), por la etiqueta exacta
+  "[rtmy-agenda:<lunes>]" del asunto. Así una lista de otra semana con los mismos números no cuenta.
 - Solo cuenta lo recibido entre el envío real y el cierre del plazo (scripts/plazo.py).
 - Elige la última respuesta VÁLIDA (scripts/seleccion.py). Si hay tokens ambiguos o fuera de rango,
   no publica una selección parcial: deja un comentario pidiendo aclaración (una sola vez).
@@ -76,7 +77,7 @@ def _ids(valor):
 
 
 def elegir_respuesta(mensajes, registro, validos):
-    """Función pura. mensajes: dicts {fecha (aware), dominio, refs (set de <msgid>), cuerpo}.
+    """Función pura. mensajes: dicts {fecha (aware), dominio, refs (set de <msgid>), asunto, cuerpo}.
 
     Devuelve {"estado": "valida"|"ambiguo"|"sin_respuesta", ...} con la última respuesta válida
     dentro de la ventana [envío, cierre] que responde al correo de esta semana.
@@ -84,10 +85,11 @@ def elegir_respuesta(mensajes, registro, validos):
     envio = datetime.strptime(registro["enviado"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     cierre = datetime.strptime(registro["cierre"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     msgid = registro["msgid"]
+    etiqueta = f"[rtmy-agenda:{registro['semana']}]"
     mejor = None
     ultima_ambigua = None
     for m in mensajes:
-        if msgid not in m["refs"]:
+        if msgid not in m["refs"] and etiqueta not in (m.get("asunto") or ""):
             continue                                    # otra lista/semana u otro correo
         if m["dominio"] not in PERMITIDOS:
             continue                                    # remitente no autorizado
