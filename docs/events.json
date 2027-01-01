@@ -1,8 +1,9 @@
 {
- "generado": "2026-12-05T17:43+01:00",
+ "generado": "2027-01-01T14:49+01:00",
  "semanas": [
   "2026-12-14",
-  "2026-12-21"
+  "2026-12-21",
+  "2027-01-04"
  ],
  "atribucion": "Open Data BCN (Ajuntament de Barcelona), CC BY 4.0",
  "eventos": [
@@ -71,6 +72,38 @@
    "id": "2026-12-14-31"
   },
   {
+   "n": 18,
+   "categoria": "exposicion",
+   "inicio": "2026-11-07",
+   "fin": "2027-02-20",
+   "hora": {
+    "es": "Lun, 16–20 h; mar–vie, 10–13:30 h y 16–20 h; sáb, 10–13:30 h",
+    "en": "Mon, 4–8 pm; Tue–Fri, 10 am–1:30 pm and 4–8 pm; Sat, 10 am–1:30 pm"
+   },
+   "lugar": {
+    "es": "Casa de la Barceloneta 1761",
+    "en": "Casa de la Barceloneta 1761"
+   },
+   "direccion": {
+    "es": "C/ de Sant Carles, 6",
+    "en": "C/ de Sant Carles, 6"
+   },
+   "precio": {
+    "es": "Entrada libre",
+    "en": "Free"
+   },
+   "url": "https://barcelona.cat/barcelonacultura/en/detail/casa-de-la-barceloneta-1761_99400283214",
+   "es": {
+    "titulo": "La Barceloneta en 1960, por Xavier Agramont",
+    "descripcion": "Fotografías inéditas en gran formato de un sábado cualquiera de 1960 en la Barceloneta: el puerto, las calles llenas de vida y los merenderos a pie de playa. Las acompaña un paisaje sonoro creado para la muestra, en una casa del barrio a pocos minutos del mar."
+   },
+   "en": {
+    "titulo": "La Barceloneta in 1960, by Xavier Agramont",
+    "descripcion": "Large-format, previously unseen photographs of an ordinary Saturday in 1960 in La Barceloneta: the port, busy streets and the old beachside eateries. A soundscape made for the show goes with them, in a neighbourhood house a few minutes from the sea."
+   },
+   "id": "2027-01-04-18"
+  },
+  {
    "n": 28,
    "categoria": "exposicion",
    "inicio": "2026-11-20",
@@ -135,548 +168,132 @@
    "id": "2026-12-21-30"
   },
   {
-   "n": 1,
+   "n": 2,
    "categoria": "musica",
-   "inicio": "2026-12-14",
-   "fin": "2026-12-14",
+   "inicio": "2027-01-04",
+   "fin": "2027-01-04",
    "hora": {
-    "es": "21:00",
-    "en": "9 pm"
+    "es": "19:30",
+    "en": "7:30 pm"
    },
    "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
+    "es": "Gran Teatre del Liceu",
+    "en": "Gran Teatre del Liceu"
    },
    "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
+    "es": "La Rambla, 51-59",
+    "en": "La Rambla, 51-59"
    },
    "precio": {
-    "es": "De 17 a 72 €",
-    "en": "€17–72"
+    "es": "De 15 a 262 €",
+    "en": "€15–262"
    },
-   "url": "https://www.palaumusica.cat/en/tribute-to-luciano-pavarotti-with-the-orquestra-simfonica-del-valles_1630512",
+   "url": "https://liceubarcelona.cat/en/concert-dany-nou-2027",
    "es": {
-    "titulo": "Homenaje a Luciano Pavarotti",
-    "descripcion": "La Orquestra Simfònica del Vallès repasa en unos 90 minutos las arias y dúos de ópera que Pavarotti hizo célebres, dentro de La Nit de l'ARA 2026. Una buena excusa para conocer por dentro el Palau de la Música, joya modernista y Patrimonio Mundial."
+    "titulo": "Concierto de Año Nuevo del Liceu",
+    "descripcion": "La orquesta y el coro del Liceu, con Jonathan Nott a la batuta, empiezan el año con arias de Puccini, Verdi y Händel, la obertura de «El murciélago» y villancicos de Britten y Bach. Cantan la soprano Ermonela Jaho, el tenor Freddie De Tommaso y el contratenor Jakub Józef Orliński, a cinco minutos a pie del Raval."
    },
    "en": {
-    "titulo": "Tribute to Luciano Pavarotti",
-    "descripcion": "The Orquestra Simfònica del Vallès revisits the opera arias and duets Pavarotti made famous, in a 90-minute concert that is part of La Nit de l'ARA 2026. A great reason to step inside the Palau de la Música, a UNESCO-listed modernista gem."
+    "titulo": "Liceu New Year's Concert",
+    "descripcion": "The Liceu orchestra and chorus, led by Jonathan Nott, open the year with arias by Puccini, Verdi and Handel, the Fledermaus overture and Christmas music by Britten and Bach. Soprano Ermonela Jaho, tenor Freddie De Tommaso and countertenor Jakub Józef Orliński sing, five minutes' walk from the Raval."
    },
-   "id": "2026-12-14-1"
+   "id": "2027-01-04-2"
   },
   {
    "n": 4,
    "categoria": "musica",
-   "inicio": "2026-12-15",
-   "fin": "2026-12-15",
+   "inicio": "2027-01-06",
+   "fin": "2027-01-06",
    "hora": {
-    "es": "19:00",
-    "en": "7 pm"
+    "es": "12:00",
+    "en": "12 pm"
    },
    "lugar": {
-    "es": "Oratori de Sant Felip Neri",
-    "en": "Oratori de Sant Felip Neri"
+    "es": "Palau de la Generalitat (Pati dels Tarongers o Galeria Gòtica)",
+    "en": "Palau de la Generalitat (Orange Tree Courtyard or Gothic Gallery)"
    },
    "direccion": {
-    "es": "Pl. de Sant Felip Neri, 5",
-    "en": "Pl. de Sant Felip Neri, 5"
+    "es": "Plaça de Sant Jaume",
+    "en": "Plaça de Sant Jaume"
    },
    "precio": {
-    "es": "22 €",
-    "en": "€22"
+    "es": "Entrada libre con inscripción previa (aforo limitado)",
+    "en": "Free with advance registration (limited capacity)"
    },
-   "url": "https://www.palaumusica.cat/en/nascent-light-advent-and-christmas_1623698",
+   "url": "https://documents.dadesobertes.gencat.cat/concerts-carillo/docs/2026_2027_Programa_temporada.pdf",
    "es": {
-    "titulo": "Bach al órgano: Adviento y Navidad",
-    "descripcion": "Juan de la Rubia, organista titular de la Sagrada Família, sigue su integral de la obra para órgano de Bach con un programa dedicado al Adviento y la Navidad. Suena en el nuevo órgano del oratorio de Sant Felip Neri, en una de las plazas más bonitas del Gòtic."
+    "titulo": "Concierto de Reyes del carillón de la Generalitat",
+    "descripcion": "El día de Reyes, las campanas del carillón del Palau de la Generalitat tocan un programa que va de Pachelbel y Bach a Karl Jenkins. Lo escuchas desde el patio o la galería gótica de un palacio que rara vez abre al público; apúntate antes, es gratis pero las plazas son pocas."
    },
    "en": {
-    "titulo": "Bach on the organ: Advent and Christmas",
-    "descripcion": "Juan de la Rubia, principal organist at the Sagrada Família, continues his complete Bach organ cycle with an Advent and Christmas programme. It is played on the new organ of the Sant Felip Neri oratory, on one of the loveliest squares in the Gothic Quarter."
+    "titulo": "Three Kings' Day carillon concert at the Generalitat",
+    "descripcion": "On Three Kings' Day the carillon bells of the Palau de la Generalitat play a programme running from Pachelbel and Bach to Karl Jenkins. You listen from the courtyard or the Gothic gallery of a palace that rarely opens its doors; sign up in advance, as it is free but places are limited."
    },
-   "id": "2026-12-14-4"
-  },
-  {
-   "n": 3,
-   "categoria": "musica",
-   "inicio": "2026-12-15",
-   "fin": "2026-12-15",
-   "hora": {
-    "es": "20:00",
-    "en": "8 pm"
-   },
-   "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
-   },
-   "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
-   },
-   "precio": {
-    "es": "De 18 a 68 €",
-    "en": "€18–68"
-   },
-   "url": "https://www.palaumusica.cat/en/el-pessebre-by-pau-casals_1587247",
-   "es": {
-    "titulo": "«El pessebre», de Pau Casals",
-    "descripcion": "El oratorio de Navidad que Pau Casals dedicó a la paz, con el Cor Madrigal y la Franz Schubert Filharmonia dirigidos por Edmon Colomer. Un clásico de las fiestas en Cataluña, en el año del 150 aniversario del nacimiento del compositor."
-   },
-   "en": {
-    "titulo": "Pau Casals' «El pessebre»",
-    "descripcion": "Pau Casals' Christmas oratorio, written as a plea for peace, performed by Cor Madrigal and the Franz Schubert Filharmonia under Edmon Colomer. A Catalan holiday classic, staged in the 150th anniversary year of the composer's birth."
-   },
-   "id": "2026-12-14-3"
+   "id": "2027-01-04-4"
   },
   {
    "n": 6,
-   "categoria": "calle",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-20",
-   "hora": {
-    "es": "Varios pases (p. ej. 16 dic, 18–20 h, Rambla del Raval)",
-    "en": "Several performances (e.g. 16 Dec, 6–8 pm, Rambla del Raval)"
-   },
-   "lugar": {
-    "es": "Calles de varios barrios",
-    "en": "Streets across several neighbourhoods"
-   },
-   "direccion": {
-    "es": "Inicio el 16 dic: Rambla del Raval",
-    "en": "Starts 16 Dec: Rambla del Raval"
-   },
-   "precio": {
-    "es": "Gratis",
-    "en": "Free"
-   },
-   "url": "https://www.barcelona.cat/nadal",
-   "es": {
-    "titulo": "Voodoo Jazz Band por las calles",
-    "descripcion": "Una banda barcelonesa de jazz de Nueva Orleans y swing de los años 20 y 30 que recorre la ciudad tocando en la calle. El miércoles 16 sale de la Rambla del Raval; el resto de la semana pasa por Sants, Poblenou, Gràcia y otros barrios."
-   },
-   "en": {
-    "titulo": "Voodoo Jazz Band street parade",
-    "descripcion": "A Barcelona band playing New Orleans jazz and 1920s–30s swing as it marches through the streets. On Wednesday the 16th it sets off from the Rambla del Raval; the rest of the week it visits Sants, Poblenou, Gràcia and other neighbourhoods."
-   },
-   "id": "2026-12-14-6"
-  },
-  {
-   "n": 8,
-   "categoria": "calle",
-   "inicio": "2026-12-17",
-   "fin": "2026-12-19",
-   "hora": {
-    "es": "Varios pases",
-    "en": "Several performances"
-   },
-   "lugar": {
-    "es": "Calles de varios barrios",
-    "en": "Streets across several neighbourhoods"
-   },
-   "direccion": {
-    "es": "Pcta. de l'Oca (17), C. del Tajo 71 (18), C. de Sardenya 273 y C. de Sant Jordi 6 (19)",
-    "en": "Pcta. de l'Oca (17th), C. del Tajo 71 (18th), C. de Sardenya 273 and C. de Sant Jordi 6 (19th)"
-   },
-   "precio": {
-    "es": "Gratis",
-    "en": "Free"
-   },
-   "url": "https://www.barcelona.cat/nadal",
-   "es": {
-    "titulo": "Fail Again Ensemble",
-    "descripcion": "Un colectivo de viento, metal y percusión que improvisa en plena calle guiado por soundpainting, un lenguaje de gestos para dirigir música en tiempo real. Cada pase es distinto y se adapta al lugar."
-   },
-   "en": {
-    "titulo": "Fail Again Ensemble",
-    "descripcion": "A wind, brass and percussion collective improvising in the street, directed through soundpainting, a sign language for composing music live. Every performance is different and shaped by the place."
-   },
-   "id": "2026-12-14-8"
-  },
-  {
-   "n": 10,
    "categoria": "musica",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-18",
-   "hora": {
-    "es": "19:00",
-    "en": "7 pm"
-   },
-   "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
-   },
-   "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
-   },
-   "precio": {
-    "es": "De 28 a 88 €",
-    "en": "€28–88"
-   },
-   "url": "https://www.palaumusica.cat/en/collegium-vocale-gent-herreweghe_1624035",
-   "es": {
-    "titulo": "Oratorio de Navidad de Bach, con Herreweghe",
-    "descripcion": "Philippe Herreweghe y el Collegium Vocale Gent, referencias mundiales en Bach, interpretan las cantatas 1, 2, 3 y 6 del Oratorio de Navidad. Probablemente el concierto navideño más destacado de la semana."
-   },
-   "en": {
-    "titulo": "Bach's Christmas Oratorio with Herreweghe",
-    "descripcion": "Philippe Herreweghe and Collegium Vocale Gent, world-class Bach specialists, perform cantatas 1, 2, 3 and 6 of the Christmas Oratorio. Arguably the standout Christmas concert of the week."
-   },
-   "id": "2026-12-14-10"
-  },
-  {
-   "n": 13,
-   "categoria": "musica",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-19",
-   "hora": {
-    "es": "18:30",
-    "en": "6:30 pm"
-   },
-   "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
-   },
-   "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
-   },
-   "precio": {
-    "es": "De 22 a 68 €",
-    "en": "€22–68"
-   },
-   "url": "https://www.palaumusica.cat/en/waltz-and-dance-festival_1623783",
-   "es": {
-    "titulo": "Festival de valses y danzas",
-    "descripcion": "El tradicional concierto navideño de la Orquestra Simfònica del Vallès: valses y polcas de los Strauss y danzas de todo el mundo, con un toque de humor. El Palau ofrece también un pack visita + concierto."
-   },
-   "en": {
-    "titulo": "Waltz and Dance Festival",
-    "descripcion": "The Orquestra Simfònica del Vallès' traditional holiday concert: Strauss waltzes and polkas plus dances from around the world, with a touch of humour. The Palau also sells a tour + concert package."
-   },
-   "id": "2026-12-14-13"
-  },
-  {
-   "n": 16,
-   "categoria": "musica",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-19",
-   "hora": {
-    "es": "22:30",
-    "en": "10:30 pm"
-   },
-   "lugar": {
-    "es": "Los Tarantos",
-    "en": "Los Tarantos"
-   },
-   "direccion": {
-    "es": "Plaça Reial, 17",
-    "en": "Plaça Reial, 17"
-   },
-   "precio": {
-    "es": "Desde 30 € (+ gastos)",
-    "en": "From €30 (+ fees)"
-   },
-   "url": "https://tarantosbarcelona.com/es/eventos/zambomba-flamenca",
-   "es": {
-    "titulo": "Zambomba flamenca en Los Tarantos",
-    "descripcion": "La zambomba es la Navidad a la andaluza: villancicos con cante, baile y palmas. Costi el Chato la trae al tablao más veterano de Barcelona, en la Plaça Reial, para una noche de fiesta flamenca."
-   },
-   "en": {
-    "titulo": "Flamenco Zambomba at Los Tarantos",
-    "descripcion": "A zambomba is Christmas Andalusian-style: carols sung with flamenco song, dance and clapping. Costi el Chato brings it to Barcelona's oldest flamenco venue, on Plaça Reial, for a festive night."
-   },
-   "id": "2026-12-14-16"
-  },
-  {
-   "n": 19,
-   "categoria": "fiestas",
-   "inicio": "2026-12-19",
-   "fin": "2026-12-21",
-   "hora": {
-    "es": "Pases de 10 min entre las 19:00 y las 21:00 (en inglés: 19:30, 20:15 y 21:00)",
-    "en": "10-min sessions between 7 and 9 pm (in English: 7:30, 8:15 and 9 pm)"
-   },
-   "lugar": {
-    "es": "Sagrada Família, fachada del Nacimiento",
-    "en": "Sagrada Família, Nativity Façade"
-   },
-   "direccion": {
-    "es": "C/ de la Marina (fachada del Nacimiento)",
-    "en": "C/ de la Marina (Nativity Façade side)"
-   },
-   "precio": {
-    "es": "Gratis",
-    "en": "Free"
-   },
-   "url": "https://sagradafamilia.org/-/nadal-a-la-sagrada-familia",
-   "es": {
-    "titulo": "La fachada del Nacimiento se ilumina",
-    "descripcion": "Durante tres noches, luz, música y una narración recorren las escenas que Gaudí esculpió en la fachada del Nacimiento. Hay pases en catalán, castellano e inglés, y se ve desde la calle."
-   },
-   "en": {
-    "titulo": "The Nativity Façade lights up",
-    "descripcion": "For three nights, light, music and narration bring to life the scenes Gaudí carved on the Nativity façade. Sessions run in Catalan, Spanish and English, and you watch from the street."
-   },
-   "id": "2026-12-14-19"
-  },
-  {
-   "n": 22,
-   "categoria": "musica",
-   "inicio": "2026-12-20",
-   "fin": "2026-12-20",
-   "hora": {
-    "es": "18:30",
-    "en": "6:30 pm"
-   },
-   "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
-   },
-   "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
-   },
-   "precio": {
-    "es": "De 25 a 58 €",
-    "en": "€25–58"
-   },
-   "url": "https://www.palaumusica.cat/en/la-nit-de-nadal-by-joan-lamote-de-grignon_1623736",
-   "es": {
-    "titulo": "«La Nit de Nadal», de Lamote de Grignon",
-    "descripcion": "Un oratorio navideño catalán de principios del siglo XX, con orquesta, solistas y cuatro coros, incluidos dos infantiles. Se completa con la Suite Nadalenca de Guinovart."
-   },
-   "en": {
-    "titulo": "Lamote de Grignon's «La Nit de Nadal»",
-    "descripcion": "A Catalan Christmas oratorio from the early 1900s, with orchestra, soloists and four choirs, two of them children's choirs. Rounded off with Guinovart's Christmas Suite."
-   },
-   "id": "2026-12-14-22"
-  },
-  {
-   "n": 8,
-   "categoria": "fiestas",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": {
-    "es": "18:00",
-    "en": "6 pm"
-   },
-   "lugar": {
-    "es": "Torre del Suro (Taller Sant Camil), Guinardó",
-    "en": "Torre del Suro (Taller Sant Camil), Guinardó"
-   },
-   "direccion": {
-    "es": "C/ d'Ercilla, 57 (acceso por el Passatge Ercilla / Garriga Roca)",
-    "en": "C/ d'Ercilla, 57 (entrance via Passatge Ercilla / Garriga Roca)"
-   },
-   "precio": {
-    "es": "Gratis, sin inscripción",
-    "en": "Free, no booking needed"
-   },
-   "url": "https://www.pessebrevivent.cat/inici",
-   "es": {
-    "titulo": "Belén viviente en la Torre del Suro",
-    "descripcion": "La 33.ª edición de un belén viviente inclusivo, hecho por las personas del Taller Sant Camil. Recorres a pie escenas bíblicas y oficios antiguos repartidos por el jardín y el bosque de una torre modernista que solo abre al público para esta ocasión."
-   },
-   "en": {
-    "titulo": "Living nativity at the Torre del Suro",
-    "descripcion": "The 33rd edition of an inclusive living nativity, created by the people of the Taller Sant Camil. You stroll past biblical scenes and old trades set out in the garden and woods of a modernista tower that opens to the public only for this occasion."
-   },
-   "id": "2026-12-21-8"
-  },
-  {
-   "n": 4,
-   "categoria": "musica",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": {
-    "es": "19:00",
-    "en": "7 pm"
-   },
-   "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
-   },
-   "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
-   },
-   "precio": {
-    "es": "De 22 a 35 €",
-    "en": "€22–35"
-   },
-   "url": "https://www.palaumusica.cat/en/a-nocte-temporis-van-mechelen_1624038",
-   "es": {
-    "titulo": "Navidad barroca con A Nocte Temporis",
-    "descripcion": "El tenor Reinoud van Mechelen dirige su conjunto A Nocte Temporis y a cuatro jóvenes solistas en un programa de Bach, Händel y Rameau, en el concierto de Navidad de la Fundació Salvat. Barroco luminoso bajo la claraboya modernista del Palau."
-   },
-   "en": {
-    "titulo": "A baroque Christmas with A Nocte Temporis",
-    "descripcion": "Tenor Reinoud van Mechelen leads his ensemble A Nocte Temporis and four young soloists through Bach, Handel and Rameau at the Fundació Salvat Christmas concert. Bright baroque music under the Palau's famous stained-glass skylight."
-   },
-   "id": "2026-12-21-4"
-  },
-  {
-   "n": 3,
-   "categoria": "musica",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
-   "hora": {
-    "es": "19:00 y 20:30",
-    "en": "7 pm and 8:30 pm"
-   },
-   "lugar": {
-    "es": "Jamboree",
-    "en": "Jamboree"
-   },
-   "direccion": {
-    "es": "Plaça Reial, 18",
-    "en": "Plaça Reial, 18"
-   },
-   "precio": {
-    "es": "25 €",
-    "en": "€25"
-   },
-   "url": "https://jamboreejazz.com/evento/viatge-pel-jazz-una-experiencia-des-de-louis-armstrong-a-rosalia-3/",
-   "es": {
-    "titulo": "De Louis Armstrong a Rosalía, en clave de jazz",
-    "descripcion": "Canciones de siempre y éxitos recientes, de «Georgia on My Mind» a Rosalía, reinventados como jazz en el Jamboree, en plena Plaça Reial. Quiénes tocan es un secreto hasta que suben al escenario."
-   },
-   "en": {
-    "titulo": "From Louis Armstrong to Rosalía, played as jazz",
-    "descripcion": "Timeless standards and recent hits, from «Georgia on My Mind» to Rosalía, reworked as jazz at the Jamboree, right on Plaça Reial. Who is playing stays a secret until the band walks on stage."
-   },
-   "id": "2026-12-21-3"
-  },
-  {
-   "n": 2,
-   "categoria": "musica",
-   "inicio": "2026-12-21",
-   "fin": "2026-12-21",
+   "inicio": "2027-01-07",
+   "fin": "2027-01-07",
    "hora": {
     "es": "20:00",
     "en": "8 pm"
    },
    "lugar": {
-    "es": "Teatre Apolo",
-    "en": "Teatre Apolo"
+    "es": "Teatre d'El Centre (Gràcia)",
+    "en": "Teatre d'El Centre (Gràcia)"
    },
    "direccion": {
-    "es": "Av. del Paral·lel, 59",
-    "en": "Av. del Paral·lel, 59"
+    "es": "C/ de Ros de Olano, 9",
+    "en": "C/ de Ros de Olano, 9"
    },
    "precio": {
-    "es": "Desde 50 €",
-    "en": "From €50"
+    "es": "13 € (socios 8 €)",
+    "en": "€13 (members €8)"
    },
-   "url": "https://teatreapolo.com/cartelera/diego-el-cigala-aurora/",
+   "url": "https://elcentregracia.cat/event/jazz-clas-concert-toni-sola-quartet/",
    "es": {
-    "titulo": "Diego El Cigala presenta «Aurora»",
-    "descripcion": "El Cigala sale de gira por el mundo por primera vez en veinte años con su nuevo disco, «Aurora». Noventa minutos de flamenco con guitarra, cajón, piano, contrabajo y baile, con escapadas al bolero y al son cubano."
+    "titulo": "Toni Solà Quartet",
+    "descripcion": "El saxo tenor Toni Solà, una de las voces del jazz en Barcelona, toca con su cuarteto un repertorio de swing y blues con sonido cálido y potente. Hora y media de concierto en el teatro de un centro cultural de Gràcia con más de un siglo de historia."
    },
    "en": {
-    "titulo": "Diego El Cigala brings «Aurora» to Barcelona",
-    "descripcion": "Diego El Cigala is on his first world tour in twenty years, presenting his new album «Aurora». Ninety minutes of flamenco with guitar, cajón, piano, double bass and dance, plus a few turns into bolero and Cuban son."
+    "titulo": "Toni Solà Quartet",
+    "descripcion": "Tenor saxophonist Toni Solà, one of the key voices of Barcelona jazz, plays swing and blues with his quartet, all warm, full-bodied sound. An hour and a half of music in the theatre of a Gràcia cultural centre with more than a century of history."
    },
-   "id": "2026-12-21-2"
+   "id": "2027-01-04-6"
   },
   {
-   "n": 13,
+   "n": 12,
    "categoria": "musica",
-   "inicio": "2026-12-23",
-   "fin": "2026-12-23",
+   "inicio": "2027-01-10",
+   "fin": "2027-01-10",
    "hora": {
-    "es": "20:30",
-    "en": "8:30 pm"
+    "es": "17:00",
+    "en": "5 pm"
    },
    "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
+    "es": "Gran Teatre del Liceu",
+    "en": "Gran Teatre del Liceu"
    },
    "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
+    "es": "La Rambla, 51-59",
+    "en": "La Rambla, 51-59"
    },
    "precio": {
-    "es": "De 26 a 52 €",
-    "en": "€26–52"
+    "es": "De 15 a 290 €",
+    "en": "€15–290"
    },
-   "url": "https://www.palaumusica.cat/en/sant-andreu-jazz-band_1616261",
+   "url": "https://www.liceubarcelona.cat/en/pecheurs-de-perles",
    "es": {
-    "titulo": "Sant Andreu Jazz Band: 20 años",
-    "descripcion": "La big band juvenil que dirige Joan Chamorro celebra sus veinte años recorriendo la historia de las grandes orquestas de jazz, del swing en adelante. Con Èlia Bastida al violín entre los invitados."
+    "titulo": "«Les pêcheurs de perles», de Bizet, en versión concierto",
+    "descripcion": "Marc Minkowski y Les Musiciens du Louvre traen la ópera de Bizet sin escenografía, para que toda la atención vaya a la música. El tenor Pene Pati canta a Nadir y el Cor de Cambra del Palau de la Música se encarga de los coros, en una tarde de domingo en la Rambla."
    },
    "en": {
-    "titulo": "Sant Andreu Jazz Band turns 20",
-    "descripcion": "Joan Chamorro's youth big band marks its 20th anniversary with a journey through the great jazz orchestras, from swing onwards. Violinist Èlia Bastida is among the guests."
+    "titulo": "Bizet's «Les pêcheurs de perles» in concert",
+    "descripcion": "Marc Minkowski and Les Musiciens du Louvre bring Bizet's opera to the Liceu without staging, so the music takes centre stage. Tenor Pene Pati sings Nadir and the Palau de la Música Chamber Choir takes the choruses, on a Sunday afternoon on the Rambla."
    },
-   "id": "2026-12-21-13"
-  },
-  {
-   "n": 16,
-   "categoria": "musica",
-   "inicio": "2026-12-25",
-   "fin": "2026-12-26",
-   "hora": {
-    "es": "19:00",
-    "en": "7 pm"
-   },
-   "lugar": {
-    "es": "Plaça de Catalunya (Festival de Navidad)",
-    "en": "Plaça de Catalunya (Christmas festival)"
-   },
-   "direccion": {
-    "es": "Plaça de Catalunya",
-    "en": "Plaça de Catalunya"
-   },
-   "precio": {
-    "es": "Gratis",
-    "en": "Free"
-   },
-   "url": "https://www.barcelona.cat/nadal/ca/nadal-la-placa-de-catalunya",
-   "es": {
-    "titulo": "Hip Horns Brass Collective en Plaça de Catalunya",
-    "descripcion": "Una brass band de tres generaciones de músicos barceloneses que mezcla funk, rap y el sonido de las bandas de Nueva Orleans. Una hora de concierto al aire libre en el escenario navideño de la plaza, para sacudirte el frío."
-   },
-   "en": {
-    "titulo": "Hip Horns Brass Collective at Plaça de Catalunya",
-    "descripcion": "A brass band spanning three generations of Barcelona musicians, mixing funk, rap and the New Orleans brass sound. An hour-long open-air concert on the square's Christmas stage, the perfect way to shake off the cold."
-   },
-   "id": "2026-12-21-16"
-  },
-  {
-   "n": 17,
-   "categoria": "musica",
-   "inicio": "2026-12-26",
-   "fin": "2026-12-26",
-   "hora": {
-    "es": "19:00",
-    "en": "7 pm"
-   },
-   "lugar": {
-    "es": "Palau de la Música Catalana",
-    "en": "Palau de la Música Catalana"
-   },
-   "direccion": {
-    "es": "C/ Palau de la Música, 4-6",
-    "en": "C/ Palau de la Música, 4-6"
-   },
-   "precio": {
-    "es": "De 28 a 78 €",
-    "en": "€28–78"
-   },
-   "url": "https://www.palaumusica.cat/en/sant-esteve-concert_1623843",
-   "es": {
-    "titulo": "Concierto de Sant Esteve con el Orfeó Català",
-    "descripcion": "El 26 de diciembre es fiesta en Cataluña, y el Palau la celebra juntando a todos los coros del Orfeó Català. Villancicos catalanes, Bach y el estreno de una cantata dedicada a la paz."
-   },
-   "en": {
-    "titulo": "Sant Esteve concert with the Orfeó Català",
-    "descripcion": "26 December is a holiday in Catalonia, and the Palau celebrates it by bringing together all the Orfeó Català choirs. Catalan carols, Bach and the premiere of a new cantata about peace."
-   },
-   "id": "2026-12-21-17"
+   "id": "2027-01-04-12"
   }
  ]
 }

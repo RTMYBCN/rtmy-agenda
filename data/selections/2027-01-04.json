@@ -1,0 +1,288 @@
+{
+ "semana": "2027-01-04",
+ "issue": 7,
+ "origen": "comentario",
+ "seleccionados": [
+  2,
+  3,
+  4,
+  6,
+  12,
+  13,
+  15,
+  17,
+  18,
+  19
+ ],
+ "eventos": [
+  {
+   "n": 2,
+   "nombre": "Concert d’Any Nou del Gran Teatre del Liceu",
+   "inicio": "2027-01-04",
+   "fin": "2027-01-04",
+   "dias": 1,
+   "lugar": "Gran Teatre del Liceu",
+   "direccion": "C la Rambla 51",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada general de: 15 a 262 €"
+   ],
+   "horario": "Dies Hores Preus Observacions Dilluns a les 19.30 h Entrada general de: 15 a 262 € Informació sobre abonaments i descomptes a la web i taquilles del teatre",
+   "descripcion": "Àries i cançons de Nadal, cors d'òpera i fragments simfònics Un ritual contemporani en què tradició, emoció i excel·lència artística conflueixen en un mateix gest. Per segon any consecutiu, i implantant-se com un concert tradicional d'Any Nou a casa nostra, l'Orquestra i el Cor del Liceu, amb Jonathan Nott com a nou director titular al capdavant, ens recorden que l'art sonor és potser la forma més pura de transcendència. Amb aquest esperit de comunió i esperança, el Gran Teatre del Liceu torna a celebrar-lo i reafirma així la voluntat de convertir-se en una referència del calendari musical, un ritual contemporani en què tradició, emoció i excel·lència artística conflueixen en un mateix gest. Després de l'impacte i la força simbòlica de la seva primera edició, aquest concert consolida una aliança artística d'alt valor. En aquesta ocasió, Jonathan Nott, reconegut per la seva elegància gestual, el seu valor espiritual de la música i el profund coneixement del repertori universal, posarà la seva batuta al servei d'un concert de gran sensibilitat a través d'un programa que fa brillar la riquesa del bel canto, la solemnitat del repertori simfònic i l'esperit lluminós propi d'aquestes dat",
+   "enlaces": {
+    "Web venda d'entrades": "https://www.liceubarcelona.cat/ca/concert-any-nou-2026",
+    "Venda d'entrades": "934 859 913"
+   },
+   "categorias": [
+    "Concerts",
+    "Música clàssica",
+    "Òpera",
+    "Música Clàssica",
+    "Nadal",
+    "Música",
+    "Clàssica",
+    "Òpera i sarsuela"
+   ],
+   "grupo": "Música",
+   "pases": []
+  },
+  {
+   "n": 3,
+   "nombre": "Espectacle itinerant \"Voodoo Jazz Band\"",
+   "inicio": "2027-01-04",
+   "fin": "2027-01-04",
+   "dias": 1,
+   "lugar": "Inici: Av. de Mistral, 12   Final: Av. de Mistral amb c. de Floridablanca",
+   "direccion": "Avinguda de Mistral 10",
+   "distrito": "Eixample",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dilluns de 18.00 h a 20.00 h Entrada Gratuïta",
+   "descripcion": "La Voodoo Jazz Band és una banda que neix a Barcelona el 2018, emmarcada dins dels estils New Orleans i Swing de la primera meitat del segle XX. El seu enfocament principal és l'autenticitat en el so, harmonies i arranjaments, mantenint alhora una personalitat pròpia. El nom de la banda s'inspira en les tradicions màgico-religioses portades per les persones esclavitzades durant la diàspora africana i incorporades a la cultura popular del sud dels Estats Units.",
+   "enlaces": {
+    "Web": "https://www.barcelona.cat/nadal"
+   },
+   "categorias": [
+    "Cercaviles",
+    "Nadal",
+    "Música",
+    "Cercaviles, cavalcades i rues",
+    "Cultura Popular"
+   ],
+   "grupo": "Fiestas y tradiciones",
+   "pases": []
+  },
+  {
+   "n": 4,
+   "nombre": "Concert extraordinari de Reis del carilló del Palau de la Generalitat",
+   "inicio": "2027-01-06",
+   "fin": "2027-01-06",
+   "dias": 1,
+   "lugar": "Edifici Palau de la Generalitat",
+   "direccion": "Pl Sant Jaume 4",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Observacions Dimecres a les 12:00 h Entrada Gratuïta Per poder accedir al Palau de la Generalitat a escoltar els concerts de carilló és imprescindible fer una inscripció prèvia i gratuïta mitjançant el formulari que trobareu a: presidencia.gencat.cat/carillo o bé trucant al 012",
+   "descripcion": "MÚSICA BRILLANT De Pachelbel a Jenkins J. Pachelbel, J. S. Bach, F. Chelleri, M. Albéniz, V. Bou, P. Ventura. E. Morera. A. de Klerk* i K. Jenkins",
+   "enlaces": {
+    "Web inscripcions": "http://www.gencat.cat/presidencia/carillo",
+    "Web": "http://www.barcelona.cat/nadal"
+   },
+   "categorias": [
+    "Concerts",
+    "Nadal",
+    "Música",
+    "Cultura Popular"
+   ],
+   "grupo": "Música",
+   "pases": []
+  },
+  {
+   "n": 6,
+   "nombre": "Concert Jazz Class: Toni Solà Quartet",
+   "inicio": "2027-01-07",
+   "fin": "2027-01-07",
+   "dias": 1,
+   "lugar": "Centre Moral i Instructiu de Gràcia",
+   "direccion": "Carrer de Ros de Olano 9",
+   "distrito": "Gràcia",
+   "precios": [
+    "Entrada general: 13 €"
+   ],
+   "horario": "Dies Hores Preus Dijous a les 20.00 h Entrada general: 13 €",
+   "descripcion": "Toni Solà és un referent del saxo tenor dins el panorama jazzístic. Caracteritzat el seu eclecticisme,es mou pels diferents estils de la música d'arrel negra,fent gala d'un so molt personal i molt poderòs inspirat en grans saxofonites tenors com Gene Ammons, Illinois Jaquet, Dexter Gordon i Sonny Rollins. Al marge de la seva tasca com a músic de TV al costat d'Andreu Buenafuente amb el que ha treballat en més de 1.300 programes de 1995 a 2012, així com la seva trajectòria professional com a músic de sessió als estudis de gravació, Toni Solà ha desenvolupat una fructífera carrera en el món del jazz que l'ha dut a treballar amb músics de renom internacional com:Scott Hamilton, Gene \"Mightyflea\" Conners, Bobby Durham, Rob Bargad, Grant Stewart, Charmin Michelle, Harry Allen, Jesper Thilo ,Jesse Davis, Ronald Baker, Michele Hendricks, Sylvia Howard, Tony Lakatos, Tony Middleton, Valery Ponomarev, Champian Fulton, Pee Wee Ellis, Marc Fosset, Dany Doriz, Pierre Boussaguet, Darryl Hall i Jean Pierre Derouardentre d'altres. Amb nou discs com a líder, una de les seves composicions \"Night Sounds Blues\", apareix en una important escena de la película \"From Paris with love\" protagonitzada per ",
+   "enlaces": {
+    "Web venda d'entrades": "https://elcentregracia.cat/event/jazz-clas-concert-toni-sola-quartet/"
+   },
+   "categorias": [
+    "Jazz i blues",
+    "Concerts",
+    "Música",
+    "Pop, jazz, rock, tecno",
+    "Jazz, blues"
+   ],
+   "grupo": "Música",
+   "pases": []
+  },
+  {
+   "n": 12,
+   "nombre": "Òpera versió concert \"Les pêcheurs de perles\", de Georges Bizet",
+   "inicio": "2027-01-10",
+   "fin": "2027-01-10",
+   "dias": 1,
+   "lugar": "Gran Teatre del Liceu",
+   "direccion": "C la Rambla 51",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada general de: 15 a 290 €"
+   ],
+   "horario": "Dies Hores Preus Observacions 10 gener a les 17.00 h Entrada general de: 15 a 290 € Informació sobre abonaments i descomptes a la web i taquilles del teatre",
+   "descripcion": "Les pêcheurs de perles —joia prematura de Georges Bizet— és una d'aquestes creacions en què l'exotisme romàntic es transforma en una metàfora del desig, de l'amistat i de la fragilitat humana. En aquesta ocasió, Marc Minkowski i els seus Musiciens del Louvre retornen la partitura al seu perfil més líric i contemplatiu. Minkowski, mestre en ressituar el repertori francès en la seva veritable essència, desplega una lectura calidoscòpica i transparent, feta de colors que respiren, de respiracions que esdevenen fraseig, d'un pols orquestral que suggereix tant la calma de les aigües com el vertigen de les passions soterrades. La seva manera de fer —precisa, viva, sempre atenta a la paraula musical— converteix aquesta versió en una exploració del que és intangible i que Bizet va saber capturar: el moment en què l'amor i el deure, el jurament i el desig, es trenquen mútuament com onades contra la roca. Aquest paisatge emocional pren vida gràcies a un trio protagonista d'una intensitat inhabitual. Pene Pati, amb la seva elegància natural i un timbre de llum, encarna un Nadir que canta des de l'ànima, amb aquella mescla de vulnerabilitat i ardor que converteix \"Je crois entendre encore\" en ",
+   "enlaces": {
+    "Web venda d'entrades": "https://www.liceubarcelona.cat/",
+    "Venda d'entrades": "934 859 913"
+   },
+   "categorias": [
+    "Concerts",
+    "Música",
+    "Clàssica",
+    "Òpera i sarsuela",
+    "Òpera",
+    "Música clàssica"
+   ],
+   "grupo": "Música",
+   "pases": []
+  },
+  {
+   "n": 13,
+   "nombre": "Exposició \"Heat Shimmer, Hips Quiver, Open Smother, Lipped Lover\"",
+   "inicio": "2026-10-22",
+   "fin": "2027-01-17",
+   "dias": 88,
+   "lugar": "La Capella",
+   "direccion": "C Hospital 56",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus De dimarts a dissabte de 12.00 h a 20.00 h Entrada Gratuïta Diumenges i festius. Tancat 25 i 26 de desembre d'11.00 h a 14.00 h",
+   "descripcion": "Heat Shimmer, Hips Quiver, Open Smother, Lipped Lover proposa una aproximació comissarial basada en el diàleg entre el treball performatiu i instal·latiu de Noela Covelo Velasco i Estanis Comella , en conversa amb la pràctica textual de Quim Pujol i la producció escenogràfica d' Alejandro Andújar . El procés expositiu pren forma a partir d'una recerca compartida en què l'escenografia, el text i la performance operen com a catalitzadors. L'espai no s'entén com a contenidor, sinó com a estructura dramatúrgica capaç d'activar el cos, la veu i el gest, i obrir estrats de treball, recerca i formalització. La col·laboració permet desplegar substrats que posen en relació metodologia i obra, procés i resultat, amb un èmfasi en les condicions de producció i pensament que sostenen cadascun dels projectes respectius. Margot E. Cuevas (Barcelona, 1995) és comissària independent i historiadora de l'art. La seva pràctica comissarial combina recerca i producció, amb una atenció especial als contextos independents i als processos de nova creació, sovint a través d'exposicions individuals i de l'acompanyament. És fundadora de Raccoon Projects (l'Hospitalet, 2021), un espai de recerca comissarial co",
+   "enlaces": {
+    "Web": "https://www.lacapella.barcelona/ca/programacio/exposicions/heat-shimmer-hips-quiver-open-smother-lipped-lover"
+   },
+   "categorias": [
+    "Exposicions",
+    "Instal.lacions",
+    "Performances",
+    "Instal·lacions"
+   ],
+   "grupo": "Exposiciones",
+   "pases": []
+  },
+  {
+   "n": 15,
+   "nombre": "Exposició \"Boom Crash Candy Crush\"",
+   "inicio": "2026-10-28",
+   "fin": "2027-01-31",
+   "dias": 96,
+   "lugar": "Centre d'Arts Santa Mònica",
+   "direccion": "Carrer la Rambla 7",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus De dimarts a diumenge i festius. TANCAT: 25 i 26 de desembre, 1 i 6 de gener d'11.00 h a 20.30 h Entrada Gratuïta Dies 24 i 31 de desembre d'11.00 h a 17.00 h",
+   "descripcion": "El bucle de compulsió és una estratègia comunament utilitzada en el disseny de videojocs per instaurar patrons de comportament addictius en els usuaris. Aquests bucles estan dissenyats per produir un conjunt de recompenses neuroquímiques, com l'alliberament de dopamina , l'hormona de la felicitat. Llançada l'any 2012, Candy Crush és una de les apps de jocs més popular de la història. Amb més de 3.600 milions de descàrregues i uns retorns econòmics estratosfèrics, Candy Crush no només s'ha convertit en una part fonamental dels paisatges de transició contemporanis, des de vagons de metro a sales d'espera, sinó que és un agent actiu de la seva formació: la disciplina del cos a través de patrons repetitius del moviment dels dits, la inclinació de la columna o l'orientació forçada de la mirada, combinada amb microdosis de dopamina, crea coreografies inadvertidament col·lectives que omplen tota mena d'espais urbans on la pausa hauria de ser imperativa. Lluny de ser un paisatge anecdòtic, aquest esforç col·lectiu s'ha convertit en un camp d'assimilació de lògiques neoliberals i militars increïblement efectiu, el qual xoca frontalment amb l'estètica de cascades infinites de caramels brilla",
+   "enlaces": {
+    "Web": "https://www.santamonica.cat/ca/exposicions-i-activitats/exposicions/2026/boom-crash-candy-crush"
+   },
+   "categorias": [
+    "Exposicions"
+   ],
+   "grupo": "Exposiciones",
+   "pases": []
+  },
+  {
+   "n": 17,
+   "nombre": "Exposició 'La Guerra Continua. Helnwein i Goya'",
+   "inicio": "2026-11-06",
+   "fin": "2027-02-07",
+   "dias": 94,
+   "lugar": "Museu Europeu d'Art Modern",
+   "direccion": "Carrer de la Barra de Ferro 5",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada general : 13 € Entrada Reduïda : 10 € Estudiants Persones amb discapacitat Majors de 65 anys Descomptes: Carnet biblioteques ICOM Barcelona Card Carnet Jove Bus turístic Targeta Fnac Subscriptors de La Vanguardia Carnet TR3SC Socis RACC Entrada Gratuïta Nens fins als 10 anys"
+   ],
+   "horario": "Dies Hores Preus Dimarts, dimecres, dijous i diumenge d'11:00 h a 19:00 h Entrada general : 13 € Entrada Reduïda : 10 € Estudiants Persones amb discapacitat Majors de 65 anys Descomptes: Carnet biblioteques ICOM Barcelona Card Carnet Jove Bus turístic Targeta Fnac Subscriptors de La Vanguardia Carnet TR3SC Socis RACC Entrada Gratuïta Nens fins als 10 anys Divendres i dissabte d'11.00 h a 20.00 h",
+   "descripcion": "El MEAM presenta La Guerra Continua , un diàleg inèdit entre dos mestres separats per dos segles: Francisco de Goya i Gottfried Helnwein. Davant dels uns vuitanta aiguaforts de ' Els desastres de la guerra' , realitzats entre 1810 i 1816, Helnwein respon amb la seva sèrie homònima, iniciada el 2007, un cicle de pintures i tècniques mixtes sobre la violència, l'explotació i la destrucció de la infància. Entre la cruesa de Goya i la teatralitat de Helnwein, l'exposició interroga la nostra mirada en l'era digital, saturada d'imatges que no deixen fora cap perversió. Quan és legítim representar l'horror? Què passa quan la violència es converteix en pur espectacle? Goya ho va arriscar tot en temps de la Inquisició. Per a Helnwein és una necessitat interior. Helnwein incorpora elements del còmic, nenes manga i personatges com l'Ànec Donald o el Mickey Mouse en escenes hiperrealistes que ens atrapen «amb els ulls oberts». Una cita imprescindible amb l'art que incomoda, commou i ens recorda que existeixen aliats en esperit.",
+   "enlaces": {
+    "Web": "https://www.meam.es/ca/exhibitions/164/la-guerra-continua-helnwein-i-goya.html"
+   },
+   "categorias": [
+    "Exposicions",
+    "Pintura",
+    "Dibuix i pintura"
+   ],
+   "grupo": "Exposiciones",
+   "pases": []
+  },
+  {
+   "n": 18,
+   "nombre": "Exposició 'La Barceloneta, 1960. Fotografies de Xavier Agramont'",
+   "inicio": "2026-11-07",
+   "fin": "2027-02-20",
+   "dias": 106,
+   "lugar": "Casa de la Barceloneta 1761",
+   "direccion": "Carrer de Sant Carles 6",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada Gratuïta"
+   ],
+   "horario": "Dies Hores Preus Dilluns de 16.00 h a 20.00 h Entrada Gratuïta De dimarts a divendres de 10.00 h a 13.30 h i de 16.00 h a 20.00 h Dissabte de 10.00 h a 13.30 h",
+   "descripcion": "Aquesta exposició ens convida a endinsar-nos a la Barceloneta de l'any 1960 a través de l'objectiu de Xavier Agramont, un fotògraf poc conegut pel gran públic, però autor d'un arxiu documental extens i de gran valor. Es tracta d'una exposició immersiva, sense pantalles ni intel·ligència artificial, que aposta per la imatge impresa en gran format i un disseny acústic exclusiu. Les fotografies i un paisatge sonor creat expressament per a l'exposició, ens transporten a un barri marcat pel treball al port i a la mar, els carrers plens de vida, els comerços de proximitat i els populars merenderos a peu de platja, com a punts de trobada i convivència. En plena dictadura franquista -mentre el règim intentava projectar una imatge de prosperitat econòmica-, la ciutat vivia sota un estricte control polític i social. Aquesta mostra ofereix un testimoni de la realitat d'un barri obrer, d'habitatges modestos i llibertats retallades, on la cohesió veïnal i la vida compartida a l'espai públic esdevenien una forma de resistència quotidiana. Capturades un dissabte de 1960, les imatges conservades al fons de la Casa de la Barceloneta 1761 revelen la capacitat d'Agramont per immortalitzar gestos, mir",
+   "enlaces": {
+    "Web": "https://casadelabarceloneta1761.barcelona.cat/ca/noticia/154/La-Barceloneta-1960--Fotografies-de-Xavier-Agramont/"
+   },
+   "categorias": [
+    "Exposicions",
+    "Fotografia",
+    "Història",
+    "Història i arqueologia"
+   ],
+   "grupo": "Exposiciones",
+   "pases": []
+  },
+  {
+   "n": 19,
+   "nombre": "Exposició 'Picasso i l’arquitectura'",
+   "inicio": "2026-11-20",
+   "fin": "2027-03-07",
+   "dias": 108,
+   "lugar": "Museu Picasso",
+   "direccion": "Carrer de Montcada 15",
+   "distrito": "Ciutat Vella",
+   "precios": [
+    "Entrada general: 15 € Col·lecció + exposicions temporals Preu online:14 € Entrada reduïda: 7,5 € Persones de 18 a 25 anys (menors de 25 anys) Carnet de Biblioteques de Barcelona Estudiants universitaris degudament acreditats Persones de 65 anys endavant Persones aturades Persones amb targeta rosa reduïda Membres del COAC i de l’Ateneu Barcelonès Les persones titulars del carnet del Bicing gaudeixen d’un 25 % de descompte en el preu l'entrada Caldrà acreditar la condició adduïda . Entrada gratuïta : El 1er diumenge de cada mes Els dijous de 16 h a 19 h Els menors de 18 anys Titulars del Carnet Amic/ga Museu Picasso Persones amb targeta rosa gratuïta Membres de l’ICOM Membres de l’Associació de Museòlegs de Catalunya Guies turístics professionals Titulars de la targeta Acreditativa de discapacitat Persones amb Passi metropolità d'acompanyant d'un discapacitat Els periodistes degudament acreditats Persones amb entrada lliure Apropa Cultura Docents amb carnet de la Generalitat Les visites concertades per cita prèvia de grups universitaris degudament acreditats. Correu electrònic per sol.licitar cita prèvia: museupicasso_reserves@bcn.cat Els visitants menors de 14 anys hauran d’anar sempre acompanyats d’un adult. Caldrà acreditar la condició adduïda. Articket: 38 € Carnet AMIC/GA Museu Picasso: 40 € Individual. Col·lecció + exposició temporal + descomptes + invitacions + programació exclusiva Vàlid durant 1 any. Contacte: museupicasso_amics@bcn.cat Carnet del Museu Picasso: 25 € Individual Col·lecció + exposició temporal Vàlid durant 1 any"
+   ],
+   "horario": "Dies Hores Preus Observacions De dimarts a diumenge Tancat: Tots els dilluns 1 de gener 25 de desembre de 10.00 h a 19.00 h Entrada general: 15 € Col·lecció + exposicions temporals Preu online:14 € Entrada reduïda: 7,5 € Persones de 18 a 25 anys (menors de 25 anys) Carnet de Biblioteques de Barcelona Estudiants universitaris degudament acreditats Persones de 65 anys endavant Persones aturades Pers",
+   "descripcion": "Aquesta exposició explora la relació entre l'obra de Pablo Picasso i l'arquitectura moderna. D'una banda, posa en valor la contribució de Picasso en la creació de l'espai contemporani i, de l'altra, explora la influència determinant de la seva obra en el desenvolupament de l'arquitectura moderna. A través del cubisme, Picasso va revolucionar la representació de l'espai, incorporant noves dimensions de percepció basades en la geometria, la ciència i l'abstracció. El nou llenguatge espacial i plàstic va incorporar recursos com el collage, la fragmentació, la superposició, el muntatge, la translació o la transparència. Aquest nou instrumental de la pintura no només va transformar l'art pictòric, sinó que també va influir en l'arquitectura i en la manera de pensar i projectar l'espai. Tot i que Picasso mai no va construir cap obra arquitectònica, la seva relació amb l'arquitectura és significativa. En diverses ocasions va col·laborar amb arquitectes per crear obres pensades per a espais concrets. En aquesta exposició mostrarem casos com el Guernica , pintat per al pavelló espanyol de l'Exposició Internacional de París de 1937, i els frisos de 1962 per a l'edifici del Col·legi d'Arquite",
+   "enlaces": {
+    "Web": "https://museupicassobcn.cat/actualitat/exposicio/picasso-i-larquitectura"
+   },
+   "categorias": [
+    "Exposicions",
+    "Dibuix i pintura",
+    "Fotografia",
+    "Història i arqueologia",
+    "Història",
+    "Pintura"
+   ],
+   "grupo": "Exposiciones",
+   "pases": []
+  }
+ ]
+}

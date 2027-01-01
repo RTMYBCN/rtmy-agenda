@@ -1,0 +1,115 @@
+{
+ "semana": "2027-01-04",
+ "fuente_datos": "Open Data BCN (Ajuntament de Barcelona), CC BY 4.0 — verificado en webs oficiales por búsqueda",
+ "validado_por_leo": true,
+ "regla_publicacion": "Se publican las fichas con verificación 'ok' o 'revisar' validadas por Leo; lo que no se puede verificar queda fuera.",
+ "fichas": [
+  {
+   "n": 2,
+   "categoria": "musica",
+   "inicio": "2027-01-04",
+   "fin": "2027-01-04",
+   "hora": {"es": "19:30", "en": "7:30 pm"},
+   "lugar": {"es": "Gran Teatre del Liceu", "en": "Gran Teatre del Liceu"},
+   "direccion": {"es": "La Rambla, 51-59", "en": "La Rambla, 51-59"},
+   "precio": {"es": "De 15 a 262 €", "en": "€15–262"},
+   "url": "https://liceubarcelona.cat/en/concert-dany-nou-2027",
+   "es": {
+    "titulo": "Concierto de Año Nuevo del Liceu",
+    "descripcion": "La orquesta y el coro del Liceu, con Jonathan Nott a la batuta, empiezan el año con arias de Puccini, Verdi y Händel, la obertura de «El murciélago» y villancicos de Britten y Bach. Cantan la soprano Ermonela Jaho, el tenor Freddie De Tommaso y el contratenor Jakub Józef Orliński, a cinco minutos a pie del Raval."
+   },
+   "en": {
+    "titulo": "Liceu New Year's Concert",
+    "descripcion": "The Liceu orchestra and chorus, led by Jonathan Nott, open the year with arias by Puccini, Verdi and Handel, the Fledermaus overture and Christmas music by Britten and Bach. Soprano Ermonela Jaho, tenor Freddie De Tommaso and countertenor Jakub Józef Orliński sing, five minutes' walk from the Raval."
+   },
+   "verificacion": {"estado": "revisar", "fuente": "liceubarcelona.cat + bachtrack.com", "nota": "Fecha, hora, programa y reparto confirmados en la web del Liceu; la web no muestra precios: el rango 15–262 € solo aparece en los datos municipales."}
+  },
+  {
+   "n": 4,
+   "categoria": "musica",
+   "inicio": "2027-01-06",
+   "fin": "2027-01-06",
+   "hora": {"es": "12:00", "en": "12 pm"},
+   "lugar": {"es": "Palau de la Generalitat (Pati dels Tarongers o Galeria Gòtica)", "en": "Palau de la Generalitat (Orange Tree Courtyard or Gothic Gallery)"},
+   "direccion": {"es": "Plaça de Sant Jaume", "en": "Plaça de Sant Jaume"},
+   "precio": {"es": "Entrada libre con inscripción previa (aforo limitado)", "en": "Free with advance registration (limited capacity)"},
+   "url": "https://documents.dadesobertes.gencat.cat/concerts-carillo/docs/2026_2027_Programa_temporada.pdf",
+   "es": {
+    "titulo": "Concierto de Reyes del carillón de la Generalitat",
+    "descripcion": "El día de Reyes, las campanas del carillón del Palau de la Generalitat tocan un programa que va de Pachelbel y Bach a Karl Jenkins. Lo escuchas desde el patio o la galería gótica de un palacio que rara vez abre al público; apúntate antes, es gratis pero las plazas son pocas."
+   },
+   "en": {
+    "titulo": "Three Kings' Day carillon concert at the Generalitat",
+    "descripcion": "On Three Kings' Day the carillon bells of the Palau de la Generalitat play a programme running from Pachelbel and Bach to Karl Jenkins. You listen from the courtyard or the Gothic gallery of a palace that rarely opens its doors; sign up in advance, as it is free but places are limited."
+   },
+   "verificacion": {"estado": "ok", "fuente": "Programa oficial de temporada 2026-2027 (documents.dadesobertes.gencat.cat)", "nota": "Inscripción gratuita obligatoria en presidencia.gencat.cat/carillo o en el 012. El programa oficial no menciona partes recitadas."}
+  },
+  {
+   "n": 6,
+   "categoria": "musica",
+   "inicio": "2027-01-07",
+   "fin": "2027-01-07",
+   "hora": {"es": "20:00", "en": "8 pm"},
+   "lugar": {"es": "Teatre d'El Centre (Gràcia)", "en": "Teatre d'El Centre (Gràcia)"},
+   "direccion": {"es": "C/ de Ros de Olano, 9", "en": "C/ de Ros de Olano, 9"},
+   "precio": {"es": "13 € (socios 8 €)", "en": "€13 (members €8)"},
+   "url": "https://elcentregracia.cat/event/jazz-clas-concert-toni-sola-quartet/",
+   "es": {
+    "titulo": "Toni Solà Quartet",
+    "descripcion": "El saxo tenor Toni Solà, una de las voces del jazz en Barcelona, toca con su cuarteto un repertorio de swing y blues con sonido cálido y potente. Hora y media de concierto en el teatro de un centro cultural de Gràcia con más de un siglo de historia."
+   },
+   "en": {
+    "titulo": "Toni Solà Quartet",
+    "descripcion": "Tenor saxophonist Toni Solà, one of the key voices of Barcelona jazz, plays swing and blues with his quartet, all warm, full-bodied sound. An hour and a half of music in the theatre of a Gràcia cultural centre with more than a century of history."
+   },
+   "verificacion": {"estado": "ok", "fuente": "elcentregracia.cat", "nota": ""}
+  },
+  {
+   "n": 12,
+   "categoria": "musica",
+   "inicio": "2027-01-10",
+   "fin": "2027-01-10",
+   "hora": {"es": "17:00", "en": "5 pm"},
+   "lugar": {"es": "Gran Teatre del Liceu", "en": "Gran Teatre del Liceu"},
+   "direccion": {"es": "La Rambla, 51-59", "en": "La Rambla, 51-59"},
+   "precio": {"es": "De 15 a 290 €", "en": "€15–290"},
+   "url": "https://www.liceubarcelona.cat/en/pecheurs-de-perles",
+   "es": {
+    "titulo": "«Les pêcheurs de perles», de Bizet, en versión concierto",
+    "descripcion": "Marc Minkowski y Les Musiciens du Louvre traen la ópera de Bizet sin escenografía, para que toda la atención vaya a la música. El tenor Pene Pati canta a Nadir y el Cor de Cambra del Palau de la Música se encarga de los coros, en una tarde de domingo en la Rambla."
+   },
+   "en": {
+    "titulo": "Bizet's «Les pêcheurs de perles» in concert",
+    "descripcion": "Marc Minkowski and Les Musiciens du Louvre bring Bizet's opera to the Liceu without staging, so the music takes centre stage. Tenor Pene Pati sings Nadir and the Palau de la Música Chamber Choir takes the choruses, on a Sunday afternoon on the Rambla."
+   },
+   "verificacion": {"estado": "revisar", "fuente": "liceubarcelona.cat + bachtrack.com", "nota": "Fecha, hora y versión concierto confirmadas en la web del Liceu; la web no muestra precios: el rango 15–290 € solo aparece en los datos municipales. La web del Liceu da dos nombres distintos para la soprano, por eso no se nombra."}
+  },
+  {
+   "n": 18,
+   "categoria": "exposicion",
+   "inicio": "2026-11-07",
+   "fin": "2027-02-20",
+   "hora": {"es": "Lun, 16–20 h; mar–vie, 10–13:30 h y 16–20 h; sáb, 10–13:30 h", "en": "Mon, 4–8 pm; Tue–Fri, 10 am–1:30 pm and 4–8 pm; Sat, 10 am–1:30 pm"},
+   "lugar": {"es": "Casa de la Barceloneta 1761", "en": "Casa de la Barceloneta 1761"},
+   "direccion": {"es": "C/ de Sant Carles, 6", "en": "C/ de Sant Carles, 6"},
+   "precio": {"es": "Entrada libre", "en": "Free"},
+   "url": "https://barcelona.cat/barcelonacultura/en/detail/casa-de-la-barceloneta-1761_99400283214",
+   "es": {
+    "titulo": "La Barceloneta en 1960, por Xavier Agramont",
+    "descripcion": "Fotografías inéditas en gran formato de un sábado cualquiera de 1960 en la Barceloneta: el puerto, las calles llenas de vida y los merenderos a pie de playa. Las acompaña un paisaje sonoro creado para la muestra, en una casa del barrio a pocos minutos del mar."
+   },
+   "en": {
+    "titulo": "La Barceloneta in 1960, by Xavier Agramont",
+    "descripcion": "Large-format, previously unseen photographs of an ordinary Saturday in 1960 in La Barceloneta: the port, busy streets and the old beachside eateries. A soundscape made for the show goes with them, in a neighbourhood house a few minutes from the sea."
+   },
+   "verificacion": {"estado": "revisar", "fuente": "beteve.cat + barcelona.cat/barcelonacultura", "nota": "Cierre el 20 feb, fotos y paisaje sonoro confirmados en beteve.cat; horario, dirección y gratuidad en la ficha municipal del equipamiento. La fecha de inicio (7 nov) solo aparece en los datos municipales y no se pudo cargar la web propia de la Casa. Horario del 6 ene (festivo) sin confirmar."}
+  }
+ ],
+ "sin_verificar": [
+  {"n": 3, "nombre": "Espectacle itinerant \"Voodoo Jazz Band\" (Av. de Mistral)", "motivo": "Sin fuente oficial con la fecha del 4 de enero ni el recorrido (solo datos municipales y agregadores)."},
+  {"n": 13, "nombre": "Exposició \"Heat Shimmer, Hips Quiver, Open Smother, Lipped Lover\" (La Capella)", "motivo": "No se pudo cargar la web oficial; incluye una parte textual de la que no consta el idioma."},
+  {"n": 15, "nombre": "Exposició \"Boom Crash Candy Crush\" (Santa Mònica)", "motivo": "Ya publicada en la semana del 21 (ficha 25, hasta el 31 ene). No se duplica."},
+  {"n": 17, "nombre": "Exposició 'La Guerra Continua. Helnwein i Goya' (MEAM)", "motivo": "Ya publicada en la semana del 14 (ficha 31, hasta el 7 feb). No se duplica."},
+  {"n": 19, "nombre": "Exposició 'Picasso i l'arquitectura' (Museu Picasso)", "motivo": "Ya publicada en la semana del 21 (ficha 28, hasta el 7 mar). No se duplica."}
+ ]
+}
